@@ -1,0 +1,1168 @@
+/* Warm editorial Light & Dark theme: alabaster paper and charcoal ink with oxblood accent. */
+
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 13.5px;
+
+    /* Core semantic tokens (Light: alabaster paper, crisp card surfaces, charcoal ink, oxblood accent) */
+    -color-canvas: #F8F6F1;
+    -color-surface: #FFFFFF;
+    -color-surface-subtle: #F2EFE8;
+    -color-surface-hover: #ECE7DD;
+    -color-surface-pressed: #E2DBD0;
+    -color-ink: #1C1917;
+    -color-ink-secondary: #44403C;
+    -color-ink-muted: #57534E;
+    -color-prompt: #6E6862;
+    -color-divider: #E5E0D6;
+    -color-border-ctrl: #8C847C;
+    -color-border-hover: #57534E;
+
+    /* Single deliberate accent: muted oxblood-terracotta (WCAG AA >= 7.1:1 on paper/subtle) */
+    -color-accent: #8F2D22;
+    -color-accent-fg: #8F2D22;
+    -color-accent-hover: #742219;
+    -color-accent-pressed: #5D1A12;
+    -color-accent-soft: #F5E7E4;
+    -color-accent-ink: #742219;
+    -color-on-accent: #FFFFFF;
+    -color-selection-non-focused: #57534E;
+
+    /* Functional status pairs (WCAG AA >= 6.7:1) */
+    -color-ok-bg: #EBF5EE;
+    -color-ok-border: #2C7A4B;
+    -color-ok-ink: #1F5E3B;
+    -color-warn-bg: #FDF3E3;
+    -color-warn-border: #B4690E;
+    -color-warn-ink: #7C4A03;
+    -color-fail-bg: #FCECE9;
+    -color-fail-border: #8F2D22;
+    -color-fail-ink: #8F2D22;
+
+    -color-shadow: rgba(28, 25, 23, 0.14);
+
+    /* JavaFX Modena overrides */
+    -fx-base: -color-surface;
+    -fx-background: -color-canvas;
+    -fx-background-color: -color-canvas;
+    -fx-control-inner-background: -color-surface;
+    -fx-control-inner-background-alt: -color-surface-subtle;
+    -fx-accent: -color-accent;
+    -fx-default-button: -color-accent;
+    -fx-focus-color: -color-accent;
+    -fx-faint-focus-color: transparent;
+    -fx-selection-bar: -color-accent;
+    -fx-selection-bar-non-focused: -color-selection-non-focused;
+    -fx-selection-bar-text: -color-on-accent;
+    -fx-cell-hover-color: -color-surface-hover;
+    -fx-text-base-color: -color-ink;
+    -fx-text-background-color: -color-ink;
+    -fx-text-inner-color: -color-ink;
+    -fx-dark-text-color: -color-ink;
+    -fx-mid-text-color: -color-ink-secondary;
+    -fx-light-text-color: -color-on-accent;
+    -fx-prompt-text-fill: -color-prompt;
+    -fx-mark-color: -color-ink;
+    -fx-mark-highlight-color: transparent;
+    -fx-box-border: -color-divider;
+    -fx-text-box-border: -color-border-ctrl;
+    -fx-outer-border: -color-border-ctrl;
+    -fx-inner-border: transparent;
+    -fx-body-color: -color-surface;
+    -fx-shadow-highlight-color: transparent;
+    -fx-hover-base: -color-surface-hover;
+    -fx-pressed-base: -color-surface-pressed;
+}
+
+/* Dark mode: warm obsidian-charcoal with lifted clay-terracotta accent (WCAG AA >= 5.1:1) */
+.root.theme-dark {
+    -color-canvas: #141312;
+    -color-surface: #1E1C1A;
+    -color-surface-subtle: #262320;
+    -color-surface-hover: #302C28;
+    -color-surface-pressed: #3A3530;
+    -color-ink: #F2EFEA;
+    -color-ink-secondary: #D6D0C8;
+    -color-ink-muted: #B5AEA5;
+    -color-prompt: #9C958C;
+    -color-divider: #332F2B;
+    -color-border-ctrl: #7D766D;
+    -color-border-hover: #A69E94;
+
+    /* Dark accent fill pairs >= 5.1:1 with white; accent-fg #E07A6B clears 5.0:1 on dark surfaces. */
+    -color-accent: #A9382B;
+    -color-accent-fg: #E07A6B;
+    -color-accent-hover: #C04435;
+    -color-accent-pressed: #8F2D22;
+    -color-accent-soft: #362320;
+    -color-accent-ink: #F2EFEA;
+    -color-on-accent: #FFFFFF;
+    -color-selection-non-focused: #6E6862;
+
+    -color-ok-bg: #172A20;
+    -color-ok-border: #4EA370;
+    -color-ok-ink: #86D6A5;
+    -color-warn-bg: #2C2214;
+    -color-warn-border: #C99238;
+    -color-warn-ink: #F2C572;
+    -color-fail-bg: #301916;
+    -color-fail-border: #D96B5E;
+    -color-fail-ink: #F29A8E;
+
+    -color-shadow: rgba(0, 0, 0, 0.45);
+    -fx-focus-color: -color-accent-fg;
+}
+
+/* Vector icons inherit ink tone by default and switch cleanly on active/primary controls. */
+
+.ui-icon {
+    -fx-fill: -color-ink-muted;
+}
+
+.button:hover .ui-icon,
+.button:focused .ui-icon {
+    -fx-fill: -color-ink;
+}
+
+.button.nav-btn.active .ui-icon,
+.button.ghost-btn.toggled .ui-icon {
+    -fx-fill: -color-accent-ink;
+}
+
+.button.primary .ui-icon,
+.button:default .ui-icon {
+    -fx-fill: -color-on-accent;
+}
+
+/* Shell Header & Character Identity */
+
+.app-root {
+    -fx-background-color: -color-canvas;
+}
+
+.hero-bar {
+    -fx-background-color: -color-surface;
+    -fx-border-color: transparent transparent -color-divider transparent;
+    -fx-border-width: 0 0 1 0;
+    -fx-padding: 10 18 10 18;
+}
+
+.brand-icon-frame {
+    -fx-background-color: transparent;
+    -fx-background-radius: 7;
+    -fx-padding: 2;
+}
+
+.root.theme-dark .brand-icon-frame {
+    -fx-background-color: -color-ink;
+}
+
+.hero-name {
+    -fx-font-family: "Georgia";
+    -fx-font-size: 19px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -color-ink;
+}
+
+.hero-meta {
+    -fx-font-size: 12px;
+    -fx-text-fill: -color-ink-muted;
+}
+
+.create-strip {
+    -fx-background-color: -color-surface-subtle;
+    -fx-border-color: transparent transparent -color-divider transparent;
+    -fx-border-width: 0 0 1 0;
+    -fx-padding: 10 18 10 18;
+}
+
+.field-label {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -color-ink-secondary;
+}
+
+.status-bar-shell {
+    -fx-background-color: -color-surface;
+    -fx-border-color: -color-divider transparent transparent transparent;
+    -fx-border-width: 1 0 0 0;
+    -fx-padding: 6 18 6 18;
+}
+
+.status-bar {
+    -fx-font-size: 12px;
+    -fx-text-fill: -color-ink-muted;
+    -fx-padding: 0;
+}
+
+.shortcut-hint {
+    -fx-font-family: "Consolas";
+    -fx-font-size: 12px;
+    -fx-text-fill: -color-ink-muted;
+    -fx-background-color: -color-surface-subtle;
+    -fx-background-radius: 4;
+    -fx-padding: 2 7 2 7;
+    -fx-border-color: -color-divider;
+    -fx-border-radius: 4;
+    -fx-border-width: 1;
+}
+
+/* Command trigger pill in header: looks like modern quick-search trigger. */
+
+.button.cmd-trigger-btn {
+    -fx-background-color: -color-border-ctrl, -color-surface-subtle;
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 6, 5;
+    -fx-padding: 0 10 0 10;
+    -fx-min-height: 32;
+    -fx-pref-height: 32;
+    -fx-font-size: 12.5px;
+    -fx-text-fill: -color-ink-secondary;
+    -fx-cursor: hand;
+}
+
+.button.cmd-trigger-btn:hover {
+    -fx-background-color: -color-border-hover, -color-surface-hover;
+    -fx-text-fill: -color-ink;
+}
+
+.button.cmd-trigger-btn:focus-visible {
+    -fx-background-color: -fx-focus-color, -color-surface-subtle;
+    -fx-background-insets: 0, 2;
+}
+
+/* Buttons: refined border contrast, 34px standard hit target, clear hover/pressed/focus states. */
+
+.button {
+    -fx-background-color: -color-border-ctrl, -color-surface;
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 6, 5;
+    -fx-padding: 0 14 0 14;
+    -fx-min-height: 34;
+    -fx-pref-height: 34;
+    -fx-text-fill: -color-ink;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: -color-border-hover, -color-surface-hover;
+}
+
+.button:armed,
+.button:pressed {
+    -fx-background-color: -color-ink, -color-surface-pressed;
+}
+
+.button:focus-visible {
+    -fx-background-color: -fx-focus-color, -color-surface;
+    -fx-background-insets: 0, 2;
+}
+
+.button.primary,
+.button:default {
+    -fx-background-color: -color-accent, -color-accent;
+    -fx-text-fill: -color-on-accent;
+    -fx-font-weight: bold;
+}
+
+.button.primary:hover,
+.button:default:hover {
+    -fx-background-color: -color-accent-hover, -color-accent-hover;
+}
+
+.button.primary:armed,
+.button.primary:pressed,
+.button:default:armed,
+.button:default:pressed {
+    -fx-background-color: -color-accent-pressed, -color-accent-pressed;
+}
+
+.button.primary:focus-visible,
+.button:default:focus-visible {
+    -fx-background-color: -color-ink, -color-surface, -color-accent;
+    -fx-background-insets: 0, 2, 4;
+    -fx-background-radius: 6, 4, 3;
+}
+
+.button.ghost-btn {
+    -fx-background-color: transparent, transparent;
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 6, 5;
+    -fx-padding: 0 9 0 9;
+    -fx-min-height: 32;
+    -fx-pref-height: 32;
+    -fx-text-fill: -color-ink-secondary;
+}
+
+.button.ghost-btn:hover {
+    -fx-background-color: -color-divider, -color-surface-hover;
+    -fx-text-fill: -color-ink;
+}
+
+.button.ghost-btn.toggled {
+    -fx-background-color: -color-accent-soft, -color-accent-soft;
+    -fx-text-fill: -color-accent-ink;
+    -fx-font-weight: bold;
+}
+
+.button.ghost-btn:focus-visible {
+    -fx-background-color: -fx-focus-color, -color-surface;
+    -fx-background-insets: 0, 2;
+}
+
+.button.ghost-btn.toggled:focus-visible {
+    -fx-background-color: -fx-focus-color, -color-accent-soft;
+    -fx-background-insets: 0, 2;
+    -fx-text-fill: -color-accent-ink;
+}
+
+.role-switch {
+    -fx-background-color: -color-border-ctrl, -color-surface-subtle;
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 6, 5;
+    -fx-padding: 3;
+    -fx-min-height: 32;
+    -fx-pref-height: 32;
+    -fx-max-height: 32;
+    -fx-alignment: CENTER;
+}
+
+.button.role-btn {
+    -fx-background-color: transparent, transparent;
+    -fx-background-insets: 0, 0;
+    -fx-background-radius: 3, 3;
+    -fx-padding: 0 10 0 10;
+    -fx-min-height: 26;
+    -fx-pref-height: 26;
+    -fx-max-height: 26;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -color-ink-muted;
+}
+
+.button.role-btn:hover {
+    -fx-background-color: transparent, -color-surface-hover;
+    -fx-text-fill: -color-ink;
+}
+
+.button.role-btn.active {
+    -fx-background-color: -color-accent, -color-accent;
+    -fx-text-fill: -color-on-accent;
+}
+
+.button.role-btn:focus-visible {
+    -fx-background-color: -fx-focus-color, -color-surface;
+    -fx-background-insets: 0, 2;
+}
+
+.button.role-btn.active:focus-visible {
+    -fx-background-color: -color-ink, -color-surface, -color-accent;
+    -fx-background-insets: 0, 2, 4;
+    -fx-background-radius: 6, 4, 3;
+    -fx-text-fill: -color-on-accent;
+}
+
+.button.compact-btn {
+    -fx-padding: 0 11 0 11;
+    -fx-min-height: 29;
+    -fx-pref-height: 29;
+    -fx-font-size: 12px;
+}
+
+.button.toolbar-btn {
+    -fx-padding: 0 11 0 11;
+    -fx-min-height: 32;
+    -fx-pref-height: 32;
+    -fx-font-size: 12.5px;
+}
+
+.button.dice-preset-btn {
+    -fx-padding: 0 10 0 10;
+    -fx-min-height: 29;
+    -fx-pref-height: 29;
+    -fx-font-family: "Consolas";
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.button.active-filter {
+    -fx-background-color: -color-accent-fg, -color-accent-soft;
+    -fx-background-insets: 0, 1.5;
+    -fx-text-fill: -color-accent-ink;
+    -fx-font-weight: bold;
+}
+
+.button.active-filter:focus-visible {
+    -fx-background-color: -fx-focus-color, -color-accent-soft;
+    -fx-background-insets: 0, 2;
+    -fx-text-fill: -color-accent-ink;
+}
+
+.button:disabled {
+    -fx-opacity: 0.45;
+    -fx-cursor: default;
+}
+
+.launcher-row .button {
+    -fx-padding: 0 11 0 11;
+    -fx-min-height: 29;
+    -fx-pref-height: 29;
+    -fx-font-size: 12px;
+}
+
+/* Text inputs and combo boxes share consistent 34px rhythm and 2px focus frame without layout shift. */
+
+.text-field,
+.combo-box-base {
+    -fx-background-color: -color-border-ctrl, -color-surface;
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 6, 5;
+    -fx-min-height: 34;
+    -fx-pref-height: 34;
+    -fx-text-fill: -color-ink;
+}
+
+.combo-box-base {
+    -fx-cursor: hand;
+}
+
+.text-field {
+    -fx-padding: 0 10 0 10;
+}
+
+.text-field:hover,
+.combo-box-base:hover {
+    -fx-background-color: -color-border-hover, -color-surface;
+}
+
+.text-field:focused,
+.combo-box-base:focused,
+.combo-box-base:showing {
+    -fx-background-color: -fx-focus-color, -color-surface;
+    -fx-background-insets: 0, 2;
+}
+
+.text-input {
+    -fx-text-fill: -color-ink;
+    -fx-prompt-text-fill: -color-prompt;
+    -fx-highlight-fill: -color-accent;
+    -fx-highlight-text-fill: -color-on-accent;
+}
+
+.text-area {
+    -fx-background-color: -color-border-ctrl, -color-surface;
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 6, 5;
+    -fx-text-fill: -color-ink;
+}
+
+.text-area:focused {
+    -fx-background-color: -fx-focus-color, -color-surface;
+    -fx-background-insets: 0, 2;
+}
+
+.text-area .content,
+.text-area:focused .content {
+    -fx-background-color: -color-surface;
+    -fx-background-radius: 5;
+    -fx-padding: 10 12 10 12;
+}
+
+.text-area.mono {
+    -fx-font-family: "Consolas";
+    -fx-font-size: 12.5px;
+}
+
+.combo-box-base > .arrow-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0 10 0 6;
+}
+
+.combo-box-base > .arrow-button > .arrow {
+    -fx-background-color: -color-ink-secondary;
+}
+
+.hero-bar .combo-box-base {
+    -fx-min-height: 32;
+    -fx-pref-height: 32;
+}
+
+.combo-box > .list-cell,
+.combo-box > .list-cell:filled:hover,
+.combo-box > .list-cell:filled:selected,
+.combo-box > .list-cell:filled:selected:hover {
+    -fx-background-color: transparent;
+    -fx-padding: 0 0 0 10;
+    -fx-text-fill: -color-ink;
+}
+
+/* Popups float above the canvas, so they carry selective elevation shadow (R-12). */
+
+.combo-box-popup > .list-view,
+.context-menu {
+    -fx-background-color: -color-border-ctrl, -color-surface;
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 8, 7;
+    -fx-padding: 4;
+    -fx-effect: dropshadow(gaussian, -color-shadow, 16, 0, 0, 6);
+}
+
+.list-view {
+    -fx-background-color: -color-border-ctrl, -color-surface;
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 6, 5;
+    -fx-padding: 3;
+}
+
+.list-view:focused {
+    -fx-background-color: -fx-focus-color, -color-surface;
+    -fx-background-insets: 0, 2;
+}
+
+.list-cell {
+    -fx-background-color: transparent;
+    -fx-background-radius: 4;
+    -fx-padding: 7 10 7 10;
+    -fx-text-fill: -color-ink;
+}
+
+.list-cell:filled {
+    -fx-cursor: hand;
+}
+
+.list-cell:filled:hover {
+    -fx-background-color: -color-surface-hover;
+}
+
+.list-cell:filled:selected,
+.list-cell:filled:selected:hover {
+    -fx-background-color: -color-accent;
+    -fx-text-fill: -color-on-accent;
+}
+
+.menu-item {
+    -fx-background-color: transparent;
+    -fx-background-radius: 4;
+    -fx-padding: 6 12 6 12;
+    -fx-cursor: hand;
+}
+
+.menu-item:focused {
+    -fx-background-color: -color-accent;
+}
+
+.menu-item:focused > .label {
+    -fx-text-fill: -color-on-accent;
+}
+
+.tooltip {
+    -fx-background-color: -color-ink;
+    -fx-background-radius: 6;
+    -fx-text-fill: -color-surface;
+    -fx-font-size: 12px;
+    -fx-padding: 6 10 6 10;
+}
+
+/* Check boxes */
+
+.check-box {
+    -fx-cursor: hand;
+    -fx-text-fill: -color-ink;
+}
+
+.check-box > .box {
+    -fx-background-color: -color-border-ctrl, -color-surface;
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 4, 3;
+}
+
+.check-box:hover > .box {
+    -fx-background-color: -color-ink, -color-surface;
+}
+
+.check-box:focused > .box {
+    -fx-background-color: -fx-focus-color, -color-surface;
+    -fx-background-insets: 0, 2;
+}
+
+.check-box:selected > .box {
+    -fx-background-color: -color-accent, -color-accent;
+    -fx-background-insets: 0, 0;
+}
+
+.check-box:selected:focused > .box {
+    -fx-background-color: -color-ink, -color-surface, -color-accent;
+    -fx-background-insets: 0, 2, 4;
+    -fx-background-radius: 4, 3, 2;
+}
+
+.check-box:selected > .box > .mark {
+    -fx-background-color: -color-on-accent;
+    -fx-background-insets: 0;
+}
+
+/* Tabs */
+
+.tab-pane > .tab-header-area {
+    -fx-padding: 0;
+}
+
+.tab-pane > .tab-header-area > .tab-header-background {
+    -fx-background-color: -color-divider, -color-surface;
+    -fx-background-insets: 0, 0 0 1 0;
+}
+
+.tab-pane > .tab-header-area > .headers-region > .tab {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-background-radius: 0;
+    -fx-padding: 8 14 8 14;
+    -fx-cursor: hand;
+}
+
+.tab-pane > .tab-header-area > .headers-region > .tab > .tab-container > .tab-label {
+    -fx-text-fill: -color-ink-muted;
+}
+
+.tab-pane > .tab-header-area > .headers-region > .tab:hover > .tab-container > .tab-label,
+.tab-pane > .tab-header-area > .headers-region > .tab:selected > .tab-container > .tab-label {
+    -fx-text-fill: -color-ink;
+}
+
+.tab-pane > .tab-header-area > .headers-region > .tab:hover {
+    -fx-background-color: -color-surface-hover;
+}
+
+.tab-pane > .tab-header-area > .headers-region > .tab:selected {
+    -fx-background-color: -color-accent-fg, -color-surface;
+    -fx-background-insets: 0, 0 0 2 0;
+}
+
+.tab-pane:focused > .tab-header-area > .headers-region > .tab:selected > .tab-container > .focus-indicator {
+    -fx-border-color: -fx-focus-color;
+    -fx-border-width: 1.5;
+    -fx-border-radius: 4;
+}
+
+.tab-pane > .tab-content-area {
+    -fx-background-color: -color-canvas;
+    -fx-padding: 10 0 0 0;
+}
+
+.hidden-tabs > .tab-header-area {
+    -fx-max-height: 0;
+    -fx-pref-height: 0;
+    -fx-min-height: 0;
+    -fx-padding: 0;
+    visibility: hidden;
+}
+
+.hidden-tabs > .tab-content-area {
+    -fx-background-color: -color-canvas;
+    -fx-padding: 0;
+}
+
+/* Scrolling */
+
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+}
+
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane > .corner {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar > .track {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+}
+
+.scroll-bar > .thumb {
+    -fx-background-color: -color-border-ctrl;
+    -fx-background-insets: 2;
+    -fx-background-radius: 6;
+}
+
+.scroll-bar > .thumb:hover {
+    -fx-background-color: -color-border-hover;
+}
+
+.scroll-bar > .thumb:pressed {
+    -fx-background-color: -color-ink-muted;
+}
+
+.scroll-bar > .increment-button,
+.scroll-bar > .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+.scroll-bar > .increment-button > .increment-arrow,
+.scroll-bar > .decrement-button > .decrement-arrow {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+/* Progress meters */
+
+.progress-bar {
+    -fx-padding: 0;
+    -fx-min-height: 8;
+    -fx-pref-height: 8;
+}
+
+.progress-bar > .track {
+    -fx-background-color: -color-surface-hover;
+    -fx-background-insets: 0;
+    -fx-background-radius: 4;
+}
+
+.progress-bar > .bar {
+    -fx-background-color: -color-accent-fg;
+    -fx-background-insets: 0;
+    -fx-background-radius: 4;
+    -fx-padding: 3;
+}
+
+/* Editorial Section Cards: airy surface card with serif title header over a hairline divider. */
+
+.section-wrapper {
+    -fx-background-color: -color-divider, -color-surface;
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 10, 9;
+}
+
+.section-header {
+    -fx-background-color: transparent;
+    -fx-text-fill: -color-ink;
+    -fx-font-family: "Georgia";
+    -fx-font-size: 14.5px;
+    -fx-font-weight: bold;
+    -fx-padding: 13 18 10 18;
+    -fx-border-color: transparent transparent -color-divider transparent;
+    -fx-border-width: 0 0 1 0;
+}
+
+.section-card {
+    -fx-background-color: transparent;
+    -fx-padding: 14 18 16 18;
+}
+
+/* Empty state card on Dashboard: centered welcoming onboarding surface with clear next actions. */
+
+.empty-state-card {
+    -fx-background-color: -color-divider, -color-surface;
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 12, 11;
+    -fx-padding: 32 36 32 36;
+}
+
+.empty-state-title {
+    -fx-font-family: "Georgia";
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -color-ink;
+}
+
+.empty-state-body {
+    -fx-font-size: 14px;
+    -fx-text-fill: -color-ink-muted;
+}
+
+/* Data grids: clean editorial horizontal rules without heavy outer boxes. */
+
+.data-grid {
+    -fx-background-color: -color-divider, -color-surface;
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 6, 5;
+    -fx-padding: 1;
+}
+
+.grid-head {
+    -fx-background-color: -color-surface-subtle;
+    -fx-text-fill: -color-ink-secondary;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-padding: 8 9 8 9;
+    -fx-border-color: transparent transparent -color-divider transparent;
+    -fx-border-width: 0 0 1 0;
+}
+
+.grid-cell {
+    -fx-background-color: -color-surface;
+    -fx-text-fill: -color-ink;
+    -fx-font-family: "Consolas";
+    -fx-font-size: 12.5px;
+    -fx-padding: 7 9 7 9;
+    -fx-border-color: transparent transparent -color-divider transparent;
+    -fx-border-width: 0 0 1 0;
+}
+
+.grid-cell.alt {
+    -fx-background-color: -color-surface-subtle;
+}
+
+.grid-cell-node {
+    -fx-background-color: -color-surface;
+    -fx-padding: 4 9 4 9;
+    -fx-border-color: transparent transparent -color-divider transparent;
+    -fx-border-width: 0 0 1 0;
+}
+
+.grid-cell-node.alt {
+    -fx-background-color: -color-surface-subtle;
+}
+
+.grid-cell.last-row,
+.grid-cell-node.last-row {
+    -fx-border-width: 0;
+}
+
+.empty-note {
+    -fx-background-color: -color-surface-subtle;
+    -fx-background-radius: 6;
+    -fx-text-fill: -color-ink-muted;
+    -fx-font-style: italic;
+    -fx-padding: 14 16 14 16;
+}
+
+/* Dialogs */
+
+.dialog-pane {
+    -fx-background-color: -color-surface;
+}
+
+.dialog-pane > .header-panel {
+    -fx-background-color: -color-surface-subtle;
+    -fx-border-color: transparent transparent -color-divider transparent;
+    -fx-border-width: 0 0 1 0;
+}
+
+.dialog-pane .graphic-container {
+    visibility: hidden;
+    -fx-padding: 0;
+    -fx-max-width: 0;
+    -fx-pref-width: 0;
+}
+
+/* Command Palette floating modal */
+
+.cmd-palette-root {
+    -fx-background-color: -color-surface;
+    -fx-border-color: -color-border-ctrl;
+    -fx-border-width: 1;
+    -fx-padding: 16;
+}
+
+.cmd-palette-input {
+    -fx-font-size: 15px;
+    -fx-min-height: 40;
+    -fx-pref-height: 40;
+}
+
+.cmd-palette-item-title {
+    -fx-font-size: 13.5px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -color-ink;
+}
+
+.cmd-palette-item-meta {
+    -fx-font-size: 12px;
+    -fx-text-fill: -color-ink-muted;
+}
+
+.list-cell:filled:selected .cmd-palette-item-title,
+.list-cell:filled:selected .cmd-palette-item-meta {
+    -fx-text-fill: -color-on-accent;
+}
+
+/* KPI cards, semantic badges, dice chips, and result cards. */
+
+.kpi-card {
+    -fx-background-color: -color-divider, -color-surface;
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 10, 9;
+    -fx-padding: 14 16 14 16;
+}
+
+.kpi-label {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -color-ink-muted;
+}
+
+.kpi-value {
+    -fx-font-family: "Georgia";
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -color-ink;
+}
+
+.kpi-sub {
+    -fx-font-size: 12px;
+    -fx-text-fill: -color-ink-muted;
+}
+
+.badge {
+    -fx-background-radius: 4;
+    -fx-padding: 3 8 3 8;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.badge-neutral {
+    -fx-background-color: -color-divider, -color-surface-subtle;
+    -fx-background-insets: 0, 1;
+    -fx-text-fill: -color-ink-secondary;
+}
+
+.badge-solid {
+    -fx-background-color: -color-accent, -color-accent;
+    -fx-background-insets: 0, 1;
+    -fx-text-fill: -color-on-accent;
+}
+
+.badge-ok {
+    -fx-background-color: -color-ok-border, -color-ok-bg;
+    -fx-background-insets: 0, 1;
+    -fx-text-fill: -color-ok-ink;
+}
+
+.badge-warn {
+    -fx-background-color: -color-warn-border, -color-warn-bg;
+    -fx-background-insets: 0, 1;
+    -fx-text-fill: -color-warn-ink;
+}
+
+.badge-fail {
+    -fx-background-color: -color-fail-border, -color-fail-bg;
+    -fx-background-insets: 0, 1;
+    -fx-text-fill: -color-fail-ink;
+}
+
+.die-chip {
+    -fx-background-color: -color-border-ctrl, -color-surface;
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 5, 4;
+    -fx-padding: 3 9 3 9;
+    -fx-min-width: 30;
+    -fx-alignment: center;
+    -fx-font-family: "Consolas";
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -color-ink;
+}
+
+.result-card {
+    -fx-background-color: -color-divider, -color-surface-subtle;
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 8, 7;
+    -fx-padding: 12 16 12 16;
+}
+
+.result-title {
+    -fx-font-family: "Georgia";
+    -fx-font-size: 13.5px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -color-ink;
+}
+
+.result-body {
+    -fx-font-family: "Consolas";
+    -fx-font-size: 12.5px;
+    -fx-text-fill: -color-ink;
+}
+
+.drawer-body {
+    -fx-background-color: -color-surface-subtle;
+    -fx-border-color: transparent transparent -color-divider transparent;
+    -fx-border-width: 0 0 1 0;
+    -fx-padding: 12 18 12 18;
+}
+
+.group-title {
+    -fx-font-size: 11.5px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -color-ink-muted;
+    -fx-min-width: 150;
+}
+
+/* Left Navigation Rail: grouped destinations, vector icons, collapsible icon-only mode. */
+
+.nav-rail-scroll {
+    -fx-background-color: -color-surface;
+    -fx-border-color: transparent -color-divider transparent transparent;
+    -fx-border-width: 0 1 0 0;
+}
+
+.nav-rail-scroll > .viewport {
+    -fx-background-color: -color-surface;
+}
+
+.nav-rail {
+    -fx-background-color: -color-surface;
+    -fx-padding: 14 10 18 10;
+}
+
+.nav-rail.collapsed {
+    -fx-padding: 14 6 18 6;
+}
+
+.nav-section-label {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -color-ink-muted;
+    -fx-padding: 12 10 4 10;
+}
+
+.button.nav-btn {
+    -fx-background-color: transparent, transparent;
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 7, 6;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 0 10 0 10;
+    -fx-min-height: 35;
+    -fx-pref-height: 35;
+    -fx-font-size: 13px;
+    -fx-text-fill: -color-ink-secondary;
+    -fx-graphic-text-gap: 10;
+}
+
+.button.nav-btn.icon-only {
+    -fx-alignment: CENTER;
+    -fx-padding: 0;
+    -fx-graphic-text-gap: 0;
+}
+
+.button.nav-btn:hover {
+    -fx-background-color: transparent, -color-surface-hover;
+    -fx-text-fill: -color-ink;
+}
+
+.button.nav-btn.active {
+    -fx-background-color: -color-accent-fg, -color-accent-soft;
+    -fx-background-insets: 0, 0 0 0 3;
+    -fx-background-radius: 6, 0 6 6 0;
+    -fx-text-fill: -color-accent-ink;
+    -fx-font-weight: bold;
+}
+
+.button.nav-btn.icon-only.active {
+    -fx-background-color: -color-accent-fg, -color-accent-soft;
+    -fx-background-insets: 0, 1.5;
+    -fx-background-radius: 6, 5;
+}
+
+.button.nav-btn:focus-visible {
+    -fx-background-color: -fx-focus-color, -color-surface-hover;
+    -fx-background-insets: 0, 2;
+}
+
+/* Right Dice Tray */
+
+.dice-tray {
+    -fx-background-color: -color-surface;
+    -fx-border-color: transparent transparent transparent -color-divider;
+    -fx-border-width: 0 0 0 1;
+    -fx-padding: 16 14 16 14;
+}
+
+.tray-spotlight {
+    -fx-background-color: -color-divider, -color-surface-subtle;
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 10, 9;
+    -fx-padding: 14 16 14 16;
+}
+
+.tray-total {
+    -fx-font-family: "Georgia";
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -color-accent-fg;
+}
+
+.tray-feed-item {
+    -fx-background-color: -color-divider, -color-surface;
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 8, 7;
+    -fx-padding: 9 11 9 11;
+}
+
+/* Abilities group header and click-to-roll modifier pills */
+
+.ability-group-cell {
+    -fx-background-color: -color-surface-subtle;
+    -fx-text-fill: -color-ink;
+    -fx-font-family: "Georgia";
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-padding: 7 12 7 12;
+    -fx-border-color: transparent transparent -color-divider transparent;
+    -fx-border-width: 0 0 1 0;
+}
+
+.button.mod-pill-btn {
+    -fx-background-color: -color-accent-fg, -color-surface;
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 5, 4;
+    -fx-padding: 0 9 0 9;
+    -fx-min-height: 27;
+    -fx-pref-height: 27;
+    -fx-font-family: "Consolas";
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -color-accent-ink;
+}
+
+.button.mod-pill-btn:hover {
+    -fx-background-color: -color-accent, -color-accent;
+    -fx-text-fill: -color-on-accent;
+}
+
+.button.mod-pill-btn:armed,
+.button.mod-pill-btn:pressed {
+    -fx-background-color: -color-accent-pressed, -color-accent-pressed;
+    -fx-text-fill: -color-on-accent;
+}
+
+.button.mod-pill-btn:focus-visible {
+    -fx-background-color: -fx-focus-color, -color-surface;
+    -fx-background-insets: 0, 2;
+    -fx-text-fill: -color-accent-ink;
+}
+
+.coin-tile {
+    -fx-background-color: -color-divider, -color-surface-subtle;
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 8, 7;
+    -fx-padding: 10 12 10 12;
+    -fx-alignment: CENTER;
+}
+
+.kv-row {
+    -fx-padding: 6 0 6 0;
+    -fx-border-color: transparent transparent -color-divider transparent;
+    -fx-border-width: 0 0 1 0;
+}
+
+.kv-key {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -color-ink-muted;
+    -fx-min-width: 125;
+}
+
+.kv-val {
+    -fx-font-size: 13px;
+    -fx-text-fill: -color-ink;
+}
