@@ -512,7 +512,7 @@ class PdfTemplateOverlayTest < Minitest::Test
 
     template = File.expand_path('../source/F.A.T.A.L. - Character Sheet.pdf', __dir__)
     raw = character
-    raw['character_details'] = { 'homeland' => 'A' * 100, 'player_name' => 'ABCDEFGHIJKLMNOPQRSTUVWXY', 'religion' => "X\u{1f600}" }
+    raw['character_details'] = { 'homeland' => 'A' * 100, 'player_name' => 'ABCDEFGHIJKLMNOPQRSTUVWXY', 'religion' => "X\u{fdd0}" }
     font_document = Java::OrgApachePdfboxPdmodel::PDDocument.new
     begin
       font = Java::OrgApachePdfboxPdmodelFont::PDType0Font.load(font_document, java.io.File.new(ENV.fetch('FATAL_PDFBOX_TEST_FONT')))
@@ -789,8 +789,8 @@ class PdfTemplateOverlayTest < Minitest::Test
     raw['character_details'] = {
       'player_name' => 'Плеер Имя',
       'homeland' => 'Z' * 100,
-      'religion' => "X\u{1f600}Y Z",
-      'notes' => (1..22).map { |i| "Заметка #{i} X\u{1f600}" }.join("\n")
+      'religion' => "X\u{fdd0}Y Z",
+      'notes' => (1..22).map { |i| "Заметка #{i} X\u{fdd0}" }.join("\n")
     }
     result = Fatal::Export::PdfTemplateOverlay.render(raw, template: template, font: font_path, locale: :ru)
     assert result.pdf.start_with?('%PDF-')
