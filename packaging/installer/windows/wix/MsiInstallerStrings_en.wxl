@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="en-us" Codepage="1252">
+    <String Id="MainFeatureTitle" Value="Main Feature"/>
+    <String Id="DowngradeErrorMessage"
+            Value="A higher version of [ProductName] is already installed. Downgrades are disabled. Setup will now exit."/>
+    <String Id="DisallowUpgradeErrorMessage"
+            Value="A lower version of [ProductName] is already installed. Upgrades are disabled. Setup will now exit."/>
+
+    <String Id="ShortcutPromptDlg_Title" Value="[ProductName] Setup"/>
+    <String Id="ShortcutPromptDlgTitle" Value="{\WixUI_Font_Title}Shortcuts"/>
+    <String Id="ShortcutPromptDlgBannerBitmap" Value="WixUI_Bmp_Banner"/>
+    <String Id="ShortcutPromptDlgDescription" Value="Select shortcuts to create."/>
+    <String Id="ShortcutPromptDlgDesktopShortcutControlLabel" Value="Create desktop shortcut(s)"/>
+    <String Id="ShortcutPromptDlgStartMenuShortcutControlLabel" Value="Create start menu shortcut(s)"/>
+
+    <String Id="InstallDirNotEmptyDlg_Title" Value="[ProductName] Setup"/>
+    <String Id="InstallDirNotEmptyDlgInstallDirExistMessage"
+            Value="The folder [INSTALLDIR] already exists. Would you like to install to that folder anyway?"/>
+
+    <String Id="ContextMenuCommandLabel" Value="Open with [ProductName]"/>
+
+    <String Id="OsConditionMessage"
+            Value="[ProductName] [ProductVersion] is not supported on this version of Windows."/>
+</WixLocalization>

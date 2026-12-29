@@ -1,0 +1,509 @@
+name: Native builds
+
+on:
+  push:
+    branches:
+      - '**'
+    tags:
+      - 'v*.*.*'
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref_type != 'tag' }}
+
+permissions:
+  contents: read
+
+jobs:
+  Validation:
+    name: Validation
+    runs-on: ubuntu-latest
+    outputs:
+      version: ${{ steps.meta.outputs.version }}
+      is_release: ${{ steps.tag.outputs.is_release }}
+      tag: ${{ steps.tag.outputs.tag }}
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: ${{ github.ref_type == 'tag' && 0 || 1 }}
+
+      - name: Validate version, packaging assets, and i18n parity
+        id: meta
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import pathlib
+          import re
+          import sys
+
+          version_path = pathlib.Path("VERSION")
+          if not version_path.is_file():
+              sys.exit("::error::Missing VERSION file")
+          version = version_path.read_text(encoding="utf-8").strip()
+          if not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", version):
+              sys.exit(f"::error::VERSION must match MAJOR.MINOR.PATCH, got: {version}")
+          major, minor, patch = (int(part) for part in version.split("."))
+          if major > 255 or minor > 255 or patch > 65535:
+              sys.exit(f"::error::VERSION exceeds Windows installer limits (255.255.65535): {version}")
+
+          required_files = [
+              "packaging/launcher/FatalLauncher.java",
+              "packaging/build-windows-installer.ps1",
+              "packaging/build-unix-package.sh",
+              "packaging/installer/windows/windows-icon.ico",
+              "packaging/installer/windows/wix/main.wxs",
+              "packaging/installer/windows/wix/MsiInstallerStrings_en.wxl",
+              "packaging/installer/windows/wix/MsiInstallerStrings_ru.wxl",
+              "packaging/installer/windows/wix/installer-wizard-banner.bmp",
+              "packaging/installer/windows/wix/installer-wizard-dialog.bmp",
+              "packaging/installer/macos/macos-icon-1024.png",
+              "packaging/installer/macos/macos-dmg-background.png",
+              "packaging/installer/macos/macos-dmg-background@2x.png",
+              "packaging/installer/linux/linux-icon.png",
+              "source/F.A.T.A.L. - Character Sheet.pdf",
+              "source/F.A.T.A.L. - Character Sheet (RU).pdf",
+          ]
+          missing = [p for p in required_files if not pathlib.Path(p).is_file()]
+          if missing:
+              sys.exit(f"::error::Missing required packaging files: {', '.join(missing)}")
+
+          en = json.loads(pathlib.Path("locales/en.json").read_text(encoding="utf-8"))
+          ru = json.loads(pathlib.Path("locales/ru.json").read_text(encoding="utf-8"))
+          if set(en.keys()) != set(ru.keys()):
+              en_only = sorted(set(en.keys()) - set(ru.keys()))
+              ru_only = sorted(set(ru.keys()) - set(en.keys()))
+              sys.exit(f"::error::i18n key mismatch (en_only={en_only}, ru_only={ru_only})")
+          ph = re.compile(r"%\{([a-zA-Z0-9_]+)\}")
+          for key in sorted(en.keys()):
+              en_ph = sorted(ph.findall(str(en[key])))
+              ru_ph = sorted(ph.findall(str(ru[key])))
+              if en_ph != ru_ph:
+                  sys.exit(f"::error::Placeholder mismatch for {key}: en={en_ph}, ru={ru_ph}")
+
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as out:
+              out.write(f"version={version}\n")
+          print(f"Validated version={version}, assets={len(required_files)}, i18n_keys={len(en)}")
+          PY
+
+      - name: Validate release tag
+        id: tag
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          REF_TYPE: ${{ github.ref_type }}
+          REF_NAME: ${{ github.ref_name }}
+          REF: ${{ github.ref }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+          APP_VERSION: ${{ steps.meta.outputs.version }}
+        run: |
+          set -euo pipefail
+          if [[ "$EVENT_NAME" != "push" || "$REF_TYPE" != "tag" ]]; then
+            echo "is_release=false" >> "$GITHUB_OUTPUT"
+            echo "tag=" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          if [[ ! "$REF_NAME" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "::error::Release tag must strictly match vMAJOR.MINOR.PATCH, got: $REF_NAME"
+            exit 1
+          fi
+
+          if [[ "$DEFAULT_BRANCH" != "main" && "$DEFAULT_BRANCH" != "master" ]]; then
+            echo "::error::Default branch must be main or master, got: $DEFAULT_BRANCH"
+            exit 1
+          fi
+
+          git fetch --no-tags origin "+refs/heads/${DEFAULT_BRANCH}:refs/remotes/origin/${DEFAULT_BRANCH}"
+          tag_commit="$(git rev-parse --verify "${REF}^{commit}")"
+          if ! git merge-base --is-ancestor "$tag_commit" "refs/remotes/origin/${DEFAULT_BRANCH}"; then
+            echo "::error::Tag ${REF_NAME} (${tag_commit}) is not reachable from origin/${DEFAULT_BRANCH}"
+            exit 1
+          fi
+
+          if [[ "${REF_NAME#v}" != "$APP_VERSION" ]]; then
+            echo "::error::Tag version (${REF_NAME#v}) does not match VERSION (${APP_VERSION})"
+            exit 1
+          fi
+
+          echo "is_release=true" >> "$GITHUB_OUTPUT"
+          echo "tag=${REF_NAME}" >> "$GITHUB_OUTPUT"
+
+  Tests:
+    name: Tests
+    needs: [ Validation ]
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      JRUBY_VERSION: '10.1.3.0'
+      JRUBY_DIST_SHA1: '59c9d2f32c8fbba07aae56acb14944835653e592'
+      FATAL_PDFBOX_TEST_FONT: '/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf'
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up JDK 25
+        uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '25'
+
+      - name: Install Unicode font for PDFBox tests
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes fonts-dejavu-core
+
+      - name: Cache JRuby and PDFBox archives
+        uses: actions/cache@v6
+        with:
+          path: .tools/ci-cache
+          key: fatal-ci-jruby-10.1.3.0-pdfbox-3.0.8-cl-1.3.5
+
+      - name: Download and verify JRuby and PDFBox
+        shell: bash
+        run: |
+          set -euo pipefail
+          cache_dir="${PWD}/.tools/ci-cache"
+          jruby_dir="${PWD}/.tools/jruby"
+          pdfbox_dir="${PWD}/.tools/pdfbox"
+          mkdir -p "$cache_dir" "$pdfbox_dir"
+
+          ensure_file() {
+            local url="$1" dest="$2" sha1="$3"
+            if [[ ! -f "$dest" ]] || [[ "$(sha1sum "$dest" | awk '{print $1}')" != "$sha1" ]]; then
+              curl --fail --location --retry 3 --silent --show-error -o "$dest" "$url"
+            fi
+            local actual
+            actual="$(sha1sum "$dest" | awk '{print $1}')"
+            if [[ "$actual" != "$sha1" ]]; then
+              echo "::error::SHA-1 mismatch for ${dest} (expected ${sha1}, got ${actual})"
+              exit 1
+            fi
+          }
+
+          jruby_zip="${cache_dir}/jruby-dist-${JRUBY_VERSION}-bin.zip"
+          ensure_file "https://repo1.maven.org/maven2/org/jruby/jruby-dist/${JRUBY_VERSION}/jruby-dist-${JRUBY_VERSION}-bin.zip" "$jruby_zip" "$JRUBY_DIST_SHA1"
+          rm -rf "$jruby_dir"
+          unzip -q "$jruby_zip" -d "$jruby_dir"
+          jruby_home="${jruby_dir}/jruby-${JRUBY_VERSION}"
+          echo "JRUBY_HOME=${jruby_home}" >> "$GITHUB_ENV"
+
+          jars=(
+            "pdfbox-3.0.8.jar|https://repo1.maven.org/maven2/org/apache/pdfbox/pdfbox/3.0.8/pdfbox-3.0.8.jar|c5d8c0b56aa156d64283f07729215a9938be2e69"
+            "fontbox-3.0.8.jar|https://repo1.maven.org/maven2/org/apache/pdfbox/fontbox/3.0.8/fontbox-3.0.8.jar|e9f4225dc564b212ecdc31d1574f2d0c1dc3ad30"
+            "pdfbox-io-3.0.8.jar|https://repo1.maven.org/maven2/org/apache/pdfbox/pdfbox-io/3.0.8/pdfbox-io-3.0.8.jar|0953f459ebc08048b75afc3e823aea2e0466a01b"
+            "commons-logging-1.3.5.jar|https://repo1.maven.org/maven2/commons-logging/commons-logging/1.3.5/commons-logging-1.3.5.jar|a3fcc5d3c29b2b03433aa2d2f2d2c1b1638924a1"
+          )
+          cp_list=""
+          for item in "${jars[@]}"; do
+            IFS='|' read -r name url sha1 <<< "$item"
+            ensure_file "$url" "${cache_dir}/${name}" "$sha1"
+            cp "${cache_dir}/${name}" "${pdfbox_dir}/${name}"
+            cp_list="${cp_list:+${cp_list}:}${pdfbox_dir}/${name}"
+          done
+          echo "CLASSPATH=${cp_list}" >> "$GITHUB_ENV"
+
+      - name: Run full JRuby test suite and launcher compile check
+        shell: bash
+        run: |
+          set -euo pipefail
+          TMPDIR="$PWD" "${JRUBY_HOME}/bin/jruby" -Itest -e "Dir['test/*_test.rb'].sort.each { |file| require File.expand_path(file) }"
+          mkdir -p "${RUNNER_TEMP}/fatal-launcher-classes"
+          "${JAVA_HOME}/bin/javac" --release 25 -encoding UTF-8 -cp "${JRUBY_HOME}/lib/jruby.jar" -d "${RUNNER_TEMP}/fatal-launcher-classes" packaging/launcher/FatalLauncher.java
+          bash -n packaging/build-unix-package.sh
+
+  Windows:
+    name: ${{ matrix.name }}
+    needs: [ Validation, Tests ]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: Windows x64
+            os: windows-latest
+            artifact-name: fatal-character-sheet-windows-x64
+            artifact-path: |
+              dist/installer/*.msi
+              dist/installer/*-windows.zip
+              dist/installer/*.sha256
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up JDK 25
+        uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '25'
+
+      - name: Cache Windows packaging downloads
+        uses: actions/cache@v6
+        with:
+          path: .tools/packaging-cache
+          key: fatal-pkg-win-jruby-10.1.3.0-jfx-25.0.4-pdfbox-3.0.8-jrubyfx-2.0.0
+
+      - name: Configure Windows WiX 7
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $wix7 = Get-ChildItem "${env:ProgramFiles}\WiX Toolset v7*\bin\wix.exe","${env:ProgramFiles(x86)}\WiX Toolset v7*\bin\wix.exe" -ErrorAction SilentlyContinue |
+                  Sort-Object -Descending -Property FullName |
+                  Select-Object -First 1
+          if (-not $wix7)
+          {
+              dotnet tool update --global wix --version 7.0.1
+              if ($LASTEXITCODE -ne 0)
+              {
+                  exit $LASTEXITCODE
+              }
+              $wixExe = Join-Path $env:USERPROFILE '.dotnet\tools\wix.exe'
+          }
+          else
+          {
+              $wixExe = $wix7.FullName
+          }
+          $wixDir = [IO.Path]::GetDirectoryName($wixExe)
+          & $wixExe eula accept wix7
+          if ($LASTEXITCODE -ne 0)
+          {
+              exit $LASTEXITCODE
+          }
+          & $wixExe extension add -g WixToolset.UI.wixext/7.0.1 WixToolset.Util.wixext/7.0.1
+          if ($LASTEXITCODE -ne 0)
+          {
+              exit $LASTEXITCODE
+          }
+          $wixDir | Out-File -FilePath $env:GITHUB_PATH -Encoding utf8 -Append
+
+      - name: Build Windows installer and portable archive
+        shell: pwsh
+        env:
+          APP_VERSION: ${{ needs.Validation.outputs.version }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          & .\packaging\build-windows-installer.ps1 -Version $env:APP_VERSION -JavaHome $env:JAVA_HOME
+          if ($LASTEXITCODE -ne 0)
+          {
+              exit $LASTEXITCODE
+          }
+
+      - name: Upload Windows artifacts
+        uses: actions/upload-artifact@v7
+        with:
+          name: ${{ matrix.artifact-name }}
+          path: ${{ matrix.artifact-path }}
+          if-no-files-found: error
+
+  Linux:
+    name: ${{ matrix.name }}
+    needs: [ Validation, Tests ]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: Debian x64
+            os: ubuntu-latest
+            pkg_type: deb
+            arch: x64
+            artifact-name: fatal-character-sheet-linux-deb-x64
+            artifact-path: |
+              dist/installer/*.deb
+              dist/installer/*.sha256
+          - name: RPM x64
+            os: ubuntu-latest
+            pkg_type: rpm
+            arch: x64
+            artifact-name: fatal-character-sheet-linux-rpm-x64
+            artifact-path: |
+              dist/installer/*.rpm
+              dist/installer/*.sha256
+          - name: Debian ARM64
+            os: ubuntu-24.04-arm
+            pkg_type: deb
+            arch: arm64
+            artifact-name: fatal-character-sheet-linux-deb-arm64
+            artifact-path: |
+              dist/installer/*.deb
+              dist/installer/*.sha256
+          - name: RPM ARM64
+            os: ubuntu-24.04-arm
+            pkg_type: rpm
+            arch: arm64
+            artifact-name: fatal-character-sheet-linux-rpm-arm64
+            artifact-path: |
+              dist/installer/*.rpm
+              dist/installer/*.sha256
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up JDK 25
+        uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '25'
+
+      - name: Cache Linux packaging downloads
+        uses: actions/cache@v6
+        with:
+          path: .tools/packaging-cache
+          key: fatal-pkg-linux-${{ matrix.arch }}-jruby-10.1.3.0-jfx-25.0.4-pdfbox-3.0.8-jrubyfx-2.0.0
+
+      - name: Install Linux packaging tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes fakeroot rpm xvfb libgtk-3-0 libgl1 libasound2t64 libxtst6 libxxf86vm1
+
+      - name: Build Linux package
+        env:
+          PKG_TYPE: ${{ matrix.pkg_type }}
+          PKG_ARCH: ${{ matrix.arch }}
+          APP_VERSION: ${{ needs.Validation.outputs.version }}
+        run: |
+          set -euo pipefail
+          bash packaging/build-unix-package.sh "$PKG_TYPE" "$PKG_ARCH" "$APP_VERSION"
+
+      - name: Upload Linux package
+        uses: actions/upload-artifact@v7
+        with:
+          name: ${{ matrix.artifact-name }}
+          path: ${{ matrix.artifact-path }}
+          if-no-files-found: error
+
+  macOS:
+    name: ${{ matrix.name }}
+    needs: [ Validation, Tests ]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: macOS ARM64
+            os: macos-latest
+            arch: arm64
+            artifact-name: fatal-character-sheet-macos-arm64
+            artifact-path: |
+              dist/installer/*.dmg
+              dist/installer/*.sha256
+          - name: macOS x64
+            os: macos-15-intel
+            arch: x64
+            artifact-name: fatal-character-sheet-macos-x64
+            artifact-path: |
+              dist/installer/*.dmg
+              dist/installer/*.sha256
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up JDK 25
+        uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '25'
+
+      - name: Cache macOS packaging downloads
+        uses: actions/cache@v6
+        with:
+          path: .tools/packaging-cache
+          key: fatal-pkg-macos-${{ matrix.arch }}-jruby-10.1.3.0-jfx-25.0.4-pdfbox-3.0.8-jrubyfx-2.0.0
+
+      - name: Prepare macOS icon and DMG background
+        run: |
+          set -euo pipefail
+          work="${RUNNER_TEMP}/fatal-installer"
+          iconset="$work/AppIcon.iconset"
+          rm -rf "$work"
+          mkdir -p "$iconset"
+          src="packaging/installer/macos/macos-icon-1024.png"
+          sips -z 16 16     "$src" --out "$iconset/icon_16x16.png" >/dev/null
+          sips -z 32 32     "$src" --out "$iconset/icon_16x16@2x.png" >/dev/null
+          sips -z 32 32     "$src" --out "$iconset/icon_32x32.png" >/dev/null
+          sips -z 64 64     "$src" --out "$iconset/icon_32x32@2x.png" >/dev/null
+          sips -z 128 128   "$src" --out "$iconset/icon_128x128.png" >/dev/null
+          sips -z 256 256   "$src" --out "$iconset/icon_128x128@2x.png" >/dev/null
+          sips -z 256 256   "$src" --out "$iconset/icon_256x256.png" >/dev/null
+          sips -z 512 512   "$src" --out "$iconset/icon_256x256@2x.png" >/dev/null
+          sips -z 512 512   "$src" --out "$iconset/icon_512x512.png" >/dev/null
+          cp "$src" "$iconset/icon_512x512@2x.png"
+          iconutil -c icns "$iconset" -o "$work/AppIcon.icns"
+          tiffutil -cathidpicheck \
+            packaging/installer/macos/macos-dmg-background.png \
+            packaging/installer/macos/macos-dmg-background@2x.png \
+            -out "$work/dmg-background.tiff"
+          brew install create-dmg
+
+      - name: Build branded macOS DMG
+        env:
+          PKG_ARCH: ${{ matrix.arch }}
+          APP_VERSION: ${{ needs.Validation.outputs.version }}
+        run: |
+          set -euo pipefail
+          work="${RUNNER_TEMP}/fatal-installer"
+          MACOS_ICON_PATH="$work/AppIcon.icns" \
+          MACOS_DMG_BG="$work/dmg-background.tiff" \
+          bash packaging/build-unix-package.sh dmg "$PKG_ARCH" "$APP_VERSION"
+
+      - name: Upload macOS DMG
+        uses: actions/upload-artifact@v7
+        with:
+          name: ${{ matrix.artifact-name }}
+          path: ${{ matrix.artifact-path }}
+          if-no-files-found: error
+
+  Release:
+    name: Release
+    needs: [ Validation, Windows, Linux, macOS ]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    if: ${{ github.event_name == 'push' && github.ref_type == 'tag' && needs.Validation.outputs.is_release == 'true' }}
+
+    steps:
+      - name: Download build artifacts
+        uses: actions/download-artifact@v8
+        with:
+          path: dist
+
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ needs.Validation.outputs.tag }}
+        run: |
+          set -euo pipefail
+          if [[ ! "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "::error::Invalid release tag: $TAG"
+            exit 1
+          fi
+          mkdir -p release-assets
+          while IFS= read -r -d '' file; do
+            base="$(basename "$file")"
+            if [[ -e "release-assets/$base" ]]; then
+              echo "::error::Duplicate release asset name: $base"
+              exit 1
+            fi
+            cp "$file" "release-assets/$base"
+          done < <(find dist -type f -print0)
+          shopt -s nullglob
+          assets=(release-assets/*)
+          if (( ${#assets[@]} == 0 )); then
+            echo "::error::No release assets found"
+            exit 1
+          fi
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release upload "$TAG" --repo "$GITHUB_REPOSITORY" --clobber "${assets[@]}"
+          else
+            gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --verify-tag --title "Release ${TAG#v}" --generate-notes "${assets[@]}"
+          fi

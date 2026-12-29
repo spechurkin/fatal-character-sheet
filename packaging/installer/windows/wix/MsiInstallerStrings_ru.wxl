@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="ru-ru" Codepage="1251">
+    <String Id="MainFeatureTitle" Value="Основной компонент"/>
+    <String Id="DowngradeErrorMessage"
+            Value="Более новая версия [ProductName] уже установлена. Откат версии отключён. Установка будет завершена."/>
+    <String Id="DisallowUpgradeErrorMessage"
+            Value="Более старая версия [ProductName] уже установлена. Обновление отключено. Установка будет завершена."/>
+
+    <String Id="ShortcutPromptDlg_Title" Value="Установка [ProductName]"/>
+    <String Id="ShortcutPromptDlgTitle" Value="{\WixUI_Font_Title}Ярлыки"/>
+    <String Id="ShortcutPromptDlgBannerBitmap" Value="WixUI_Bmp_Banner"/>
+    <String Id="ShortcutPromptDlgDescription" Value="Выберите ярлыки для создания."/>
+    <String Id="ShortcutPromptDlgDesktopShortcutControlLabel" Value="Создать ярлык на рабочем столе"/>
+    <String Id="ShortcutPromptDlgStartMenuShortcutControlLabel" Value="Создать ярлык в меню «Пуск»"/>
+
+    <String Id="InstallDirNotEmptyDlg_Title" Value="Установка [ProductName]"/>
+    <String Id="InstallDirNotEmptyDlgInstallDirExistMessage"
+            Value="Папка [INSTALLDIR] уже существует. Всё равно выполнить установку в эту папку?"/>
+
+    <String Id="ContextMenuCommandLabel" Value="Открыть с помощью [ProductName]"/>
+
+    <String Id="OsConditionMessage" Value="[ProductName] [ProductVersion] не поддерживается в этой версии Windows."/>
+</WixLocalization>
