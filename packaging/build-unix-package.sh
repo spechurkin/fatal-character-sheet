@@ -118,7 +118,7 @@ case "${PKG_TYPE}:${ARCH}" in
     JFX_SHAS=(
       "javafx-base:1089fbf456ee109203dc246d0bdecf743f814cf9"
       "javafx-graphics:d3b6c34e0537444cae2cb60b1cd366c387e56246"
-      "javafx-controls:63d3a2e8bc85355d196724959790d58564e999b4"
+      "javafx-controls:63d3a2e8bc85355d196724959790d85564e999b4"
       "javafx-fxml:6ac9efc649a5290dde2e4781d80fe9714525f8ac"
       "javafx-media:9a00db93a8111b166133c1cfb897aaef4b5ad6b9"
     )
