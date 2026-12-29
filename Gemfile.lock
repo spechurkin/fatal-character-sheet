@@ -1,0 +1,16 @@
+GEM
+  remote: https://rubygems.org/
+  specs:
+    jrubyfx (2.0.0-java)
+
+PLATFORMS
+  universal-java
+
+DEPENDENCIES
+  jrubyfx (= 2.0.0)
+
+CHECKSUMS
+  jrubyfx (2.0.0-java) sha256=e42e795a365175238ed5e95f642851af479295f4729318849486e6f95333a91e
+
+BUNDLED WITH
+  4.0.23

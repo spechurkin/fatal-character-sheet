@@ -1,0 +1,296 @@
+{
+  "ale_tankard": {
+    "name": "Ale, tankard of",
+    "category": "beverage",
+    "price_sp": 2,
+    "weight": 2.0,
+    "volume": "1 pint",
+    "alcoholic": true,
+    "page": 416
+  },
+  "beer_tankard": {
+    "name": "Beer, tankard of",
+    "category": "beverage",
+    "price_sp": 1,
+    "weight": 2.0,
+    "volume": "1 pint",
+    "alcoholic": true,
+    "page": 416
+  },
+  "blackberry": {
+    "name": "Blackberry",
+    "category": "food",
+    "price_sp": 1,
+    "weight": 1.0,
+    "ip": "1/1/2",
+    "page": 417
+  },
+  "bread_loaf": {
+    "name": "Bread, loaf",
+    "category": "food",
+    "price_sp": 2,
+    "weight": 0.5,
+    "ip": "2/4/2",
+    "page": 417
+  },
+  "broccoli": {
+    "name": "Broccoli",
+    "category": "food",
+    "price_sp": 1,
+    "weight": 1.0,
+    "ip": "1/1/2",
+    "page": 417
+  },
+  "butter": {
+    "name": "Butter",
+    "category": "food",
+    "price_sp": 20,
+    "weight": 1.0,
+    "ip": "1/1/2",
+    "page": 417
+  },
+  "cabbage": {
+    "name": "Cabbage",
+    "category": "food",
+    "price_sp": 1,
+    "weight": 1.0,
+    "ip": "1/2/2",
+    "page": 417
+  },
+  "carrot": {
+    "name": "Carrot",
+    "category": "food",
+    "price_sp": 1,
+    "weight": 1.0,
+    "ip": "3/2/3",
+    "page": 417
+  },
+  "caviar": {
+    "name": "Caviar",
+    "category": "food",
+    "price_sp": 200,
+    "weight": 1.0,
+    "ip": "-/3/2",
+    "page": 417
+  },
+  "celery": {
+    "name": "Celery",
+    "category": "food",
+    "price_sp": 1,
+    "weight": 1.0,
+    "ip": "1/1/2",
+    "page": 417
+  },
+  "cheese": {
+    "name": "Cheese",
+    "category": "food",
+    "price_sp": 8,
+    "weight": 0.5,
+    "ip": "2/4/3",
+    "page": 417
+  },
+  "cherry": {
+    "name": "Cherry",
+    "category": "food",
+    "price_sp": 1,
+    "weight": 1.0,
+    "ip": "1/1/2",
+    "page": 417
+  },
+  "chestnut": {
+    "name": "Chestnut",
+    "category": "food",
+    "price_sp": 1,
+    "weight": 1.0,
+    "ip": "4/4/2",
+    "page": 417
+  },
+  "egg_chicken": {
+    "name": "Egg, chicken",
+    "category": "food",
+    "price_sp": 1,
+    "weight": 0.0625,
+    "ip": "1/1/1",
+    "page": 417
+  },
+  "fig": {
+    "name": "Fig",
+    "category": "food",
+    "price_sp": 2,
+    "weight": 1.0,
+    "ip": "1/1/2",
+    "page": 417
+  },
+  "fish": {
+    "name": "Fish",
+    "category": "food",
+    "price_sp": 9,
+    "weight": 1.0,
+    "ip": "3/10/3",
+    "page": 417
+  },
+  "grain_horses": {
+    "name": "Grain for horses",
+    "category": "food",
+    "price_sp": 1,
+    "weight": 5.0,
+    "ip": "NA/NA/5",
+    "page": 417
+  },
+  "grape": {
+    "name": "Grape",
+    "category": "food",
+    "price_sp": 1,
+    "weight": 1.0,
+    "ip": "1/1/2",
+    "page": 417
+  },
+  "honey": {
+    "name": "Honey",
+    "category": "food",
+    "price_sp": 2,
+    "weight": 1.0,
+    "ip": "NA/NA/3",
+    "page": 417
+  },
+  "lettuce": {
+    "name": "Lettuce",
+    "category": "food",
+    "price_sp": 1,
+    "weight": 1.0,
+    "ip": "1/2/2",
+    "page": 417
+  },
+  "mead_bottle": {
+    "name": "Mead, bottle of",
+    "category": "beverage",
+    "price_sp": 10,
+    "weight": 3.5,
+    "volume": "0.5 gallon",
+    "alcoholic": true,
+    "page": 416
+  },
+  "meat_chunk": {
+    "name": "Meat, chunk",
+    "category": "food",
+    "price_sp": 7,
+    "weight": 0.5,
+    "ip": "3/5/5",
+    "page": 417
+  },
+  "milk_bucket": {
+    "name": "Milk, bucket of",
+    "category": "beverage",
+    "price_sp": 5,
+    "weight": 7.0,
+    "volume": "1 gallon",
+    "alcoholic": false,
+    "page": 416
+  },
+  "mushrooms": {
+    "name": "Mushrooms",
+    "category": "food",
+    "price_sp": 1,
+    "weight": 1.0,
+    "ip": "1/1/2",
+    "page": 417
+  },
+  "olive": {
+    "name": "Olive",
+    "category": "food",
+    "price_sp": 1,
+    "weight": 1.0,
+    "ip": "1/1/2",
+    "page": 417
+  },
+  "olive_oil": {
+    "name": "Olive oil",
+    "category": "food",
+    "price_sp": 2,
+    "weight": 1.0,
+    "ip": "NA/NA/5",
+    "page": 417
+  },
+  "plum": {
+    "name": "Plum",
+    "category": "food",
+    "price_sp": 1,
+    "weight": 1.0,
+    "ip": "1/1/2",
+    "page": 417
+  },
+  "rape_oil": {
+    "name": "Rape oil",
+    "category": "food",
+    "price_sp": 3,
+    "weight": 0.5,
+    "ip": "NA/NA/5",
+    "page": 417
+  },
+  "rape_plant": {
+    "name": "Rape (Brassica napus)",
+    "category": "food",
+    "price_sp": 2,
+    "weight": 0.5,
+    "ip": "2/4/4",
+    "page": 417
+  },
+  "rapeseed": {
+    "name": "Rapeseed",
+    "category": "food",
+    "price_sp": 1,
+    "weight": 1.0,
+    "ip": "NA/NA/5",
+    "page": 417
+  },
+  "raspberry": {
+    "name": "Raspberry",
+    "category": "food",
+    "price_sp": 1,
+    "weight": 1.0,
+    "ip": "1/1/2",
+    "page": 417
+  },
+  "salt": {
+    "name": "Salt",
+    "category": "food",
+    "price_sp": 5,
+    "weight": 1.0,
+    "ip": "NA/NA/5",
+    "page": 417
+  },
+  "strawberry": {
+    "name": "Strawberry",
+    "category": "food",
+    "price_sp": 1,
+    "weight": 1.0,
+    "ip": "1/1/2",
+    "page": 417
+  },
+  "walnut": {
+    "name": "Walnut",
+    "category": "food",
+    "price_sp": 1,
+    "weight": 1.0,
+    "ip": "4/4/2",
+    "page": 417
+  },
+  "water_bucket": {
+    "name": "Water, bucket of",
+    "category": "beverage",
+    "price_sp": 1,
+    "weight": 8.0,
+    "volume": "1 gallon",
+    "alcoholic": false,
+    "page": 416
+  },
+  "wine_bottle": {
+    "name": "Wine, bottle of",
+    "category": "beverage",
+    "price_sp": 100,
+    "weight": 3.5,
+    "volume": "0.5 gallon",
+    "alcoholic": true,
+    "page": 416
+  }
+}

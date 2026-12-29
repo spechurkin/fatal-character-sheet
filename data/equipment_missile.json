@@ -1,0 +1,292 @@
+{
+  "missile_arrows_12": {
+    "weight": 2,
+    "price_sp": 10,
+    "source_page": 440,
+    "delivery_penalty": null
+  },
+  "missile_bolas": {
+    "weight": 2,
+    "price_sp": 10,
+    "source_page": 440,
+    "delivery_penalty": 20,
+    "attack_type": "SA",
+    "size_inches_rule": "24",
+    "damage_dice": "3d4",
+    "range_rule": "Strength-/5"
+  },
+  "missile_bolts_20": {
+    "weight": 3,
+    "price_sp": 20,
+    "source_page": 440,
+    "delivery_penalty": null
+  },
+  "missile_boomerang": {
+    "weight": 1,
+    "price_sp": 10,
+    "source_page": 440,
+    "delivery_penalty": 10,
+    "attack_type": "A",
+    "size_inches_rule": "18",
+    "damage_dice": "1d6",
+    "range_rule": "Strength-/5"
+  },
+  "missile_bottle": {
+    "weight": 1,
+    "price_sp": 1,
+    "source_page": 440,
+    "delivery_penalty": 10,
+    "attack_type": "SA",
+    "size_inches_rule": "12",
+    "damage_dice": "1d8",
+    "range_rule": "Strength-/10"
+  },
+  "missile_cleaver": {
+    "weight": 2,
+    "price_sp": 10,
+    "source_page": 440,
+    "delivery_penalty": 10,
+    "attack_type": "SA",
+    "size_inches_rule": "12",
+    "damage_dice": "1d10",
+    "range_rule": "Strength-/10"
+  },
+  "missile_dagger": {
+    "weight": 1,
+    "price_sp": 10,
+    "source_page": 440,
+    "delivery_penalty": 10,
+    "attack_type": "A",
+    "size_inches_rule": "11-18",
+    "damage_dice": "1d10",
+    "range_rule": "Strength-/10"
+  },
+  "missile_dart": {
+    "weight": 0.5,
+    "price_sp": 20,
+    "source_page": 440,
+    "delivery_penalty": 5,
+    "attack_type": "A",
+    "size_inches_rule": "18",
+    "damage_dice": "1d8",
+    "range_rule": "Strength-/5"
+  },
+  "missile_flask": {
+    "weight": 1,
+    "price_sp": 1,
+    "source_page": 440,
+    "delivery_penalty": 10,
+    "attack_type": "SA",
+    "size_inches_rule": "72",
+    "damage_dice": "1d4",
+    "range_rule": "Strength-/10"
+  },
+  "missile_grappling_hook": {
+    "weight": 4,
+    "price_sp": 40,
+    "source_page": 440,
+    "delivery_penalty": 40,
+    "attack_type": "SA",
+    "size_inches_rule": "18",
+    "damage_dice": "1d6",
+    "range_rule": "Strength-/10"
+  },
+  "missile_hand_crossbow": {
+    "weight": 7,
+    "price_sp": 180,
+    "source_page": 440,
+    "delivery_penalty": 70,
+    "attack_type": "A",
+    "size_inches_rule": "36",
+    "range_feet": 80,
+    "damage_dice": "2d10+1"
+  },
+  "missile_hatchet": {
+    "weight": 2,
+    "price_sp": 8,
+    "source_page": 440,
+    "delivery_penalty": 20,
+    "attack_type": "SA",
+    "size_inches_rule": "15",
+    "damage_dice": "1d10",
+    "range_rule": "Strength-/10"
+  },
+  "missile_hunting_knife": {
+    "weight": 1,
+    "price_sp": 7,
+    "source_page": 440,
+    "delivery_penalty": 10,
+    "attack_type": "A",
+    "size_inches_rule": "8-12",
+    "damage_dice": "1d8",
+    "range_rule": "Strength-/10"
+  },
+  "missile_hurlbat": {
+    "weight": 4,
+    "price_sp": 20,
+    "source_page": 440,
+    "delivery_penalty": 40,
+    "attack_type": "SA",
+    "size_inches_rule": "22",
+    "damage_dice": "1d20",
+    "range_rule": "Strength-/10"
+  },
+  "missile_javelin": {
+    "weight": 2,
+    "price_sp": 10,
+    "source_page": 440,
+    "delivery_penalty": 20,
+    "attack_type": "SA",
+    "size_inches_rule": "60",
+    "damage_dice": "1d12",
+    "range_rule": "Strength-/4"
+  },
+  "missile_longbow": {
+    "weight": 3,
+    "price_sp": 400,
+    "source_page": 440,
+    "delivery_penalty": 30,
+    "attack_type": "A",
+    "size_inches_rule": "66-79",
+    "range_feet": 100,
+    "damage_dice": "1d20"
+  },
+  "missile_medium_spear": {
+    "weight": 3,
+    "price_sp": 10,
+    "source_page": 441,
+    "delivery_penalty": 30,
+    "attack_type": "SA",
+    "size_inches_rule": "60-84",
+    "damage_dice": "2d10",
+    "range_rule": "Strength-/5"
+  },
+  "missile_oil_bottle": {
+    "weight": 2,
+    "price_sp": 5,
+    "source_page": 440,
+    "delivery_penalty": 20,
+    "attack_type": "SA",
+    "size_inches_rule": "12",
+    "damage_dice": null,
+    "damage_sequence": [
+      "1d20",
+      "1d10"
+    ],
+    "range_rule": "Strength-/10"
+  },
+  "missile_oil_flask": {
+    "weight": 1,
+    "price_sp": 20,
+    "source_page": 440,
+    "delivery_penalty": 10,
+    "attack_type": "SA",
+    "size_inches_rule": "72",
+    "damage_dice": null,
+    "damage_sequence": [
+      "1d8",
+      "1d4"
+    ],
+    "range_rule": "Strength-/10"
+  },
+  "missile_pilum": {
+    "weight": 1,
+    "price_sp": 20,
+    "source_page": 441,
+    "delivery_penalty": 10,
+    "attack_type": "SA",
+    "size_inches_rule": "72-84",
+    "damage_dice": "1d12",
+    "range_rule": "Strength-/4"
+  },
+  "missile_rock": {
+    "weight": 1,
+    "price_sp": null,
+    "source_page": 441,
+    "delivery_penalty": 10,
+    "attack_type": "A",
+    "size_inches_rule": "3",
+    "damage_dice": "1d8",
+    "range_rule": "Strength-/4"
+  },
+  "missile_shortbow": {
+    "weight": 2,
+    "price_sp": 150,
+    "source_page": 440,
+    "delivery_penalty": 20,
+    "attack_type": "A",
+    "size_inches_rule": "48",
+    "range_feet": 60,
+    "damage_dice": "1d12"
+  },
+  "missile_sling": {
+    "weight": 1,
+    "price_sp": null,
+    "source_page": 441,
+    "delivery_penalty": 5,
+    "attack_type": "SA",
+    "size_inches_rule": "24-36",
+    "damage_dice": "1d8+1",
+    "range_rule": "Strength-/2"
+  },
+  "missile_throwing_knife": {
+    "weight": 0.5,
+    "price_sp": 9,
+    "source_page": 440,
+    "delivery_penalty": 5,
+    "attack_type": "A",
+    "size_inches_rule": "<8",
+    "damage_dice": "1d6",
+    "range_rule": "Strength-/5"
+  },
+  "missile_tool_hammer": {
+    "weight": 2,
+    "price_sp": 10,
+    "source_page": 440,
+    "delivery_penalty": 20,
+    "attack_type": "SA",
+    "size_inches_rule": "15",
+    "damage_dice": "1d12",
+    "range_rule": "Strength-/10"
+  },
+  "missile_vial": {
+    "weight": 0.5,
+    "price_sp": 5,
+    "source_page": 441,
+    "delivery_penalty": 5,
+    "attack_type": "SA",
+    "size_inches_rule": "4",
+    "damage_dice": "1d4",
+    "range_rule": "Strength-/5"
+  },
+  "missile_war_hammer": {
+    "weight": 2,
+    "price_sp": 30,
+    "source_page": 440,
+    "delivery_penalty": 20,
+    "attack_type": "SA",
+    "size_inches_rule": "24",
+    "damage_dice": "1d20+2",
+    "range_rule": "Strength-/10"
+  },
+  "missile_weighted_net": {
+    "weight": 10,
+    "price_sp": 5,
+    "source_page": 441,
+    "delivery_penalty": 100,
+    "attack_type": "SA",
+    "size_inches_rule": "120",
+    "damage_dice": null,
+    "range_rule": "Strength-/10"
+  },
+  "missile_wheel_crossbow": {
+    "weight": 14,
+    "price_sp": 250,
+    "source_page": 440,
+    "delivery_penalty": 100,
+    "attack_type": "A",
+    "size_inches_rule": "36",
+    "range_feet": 120,
+    "damage_dice": "3d10+2"
+  }
+}

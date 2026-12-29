@@ -1,0 +1,3062 @@
+{
+  "categories": [
+    {
+      "roll": "001-020",
+      "min": 1,
+      "max": 20,
+      "extraordinary": true,
+      "category": "Alchemical, Elixirs"
+    },
+    {
+      "roll": "021-050",
+      "min": 21,
+      "max": 50,
+      "extraordinary": false,
+      "category": "Alchemical, Oils"
+    },
+    {
+      "roll": "051-070",
+      "min": 51,
+      "max": 70,
+      "extraordinary": false,
+      "category": "Alchemical, Ointments"
+    },
+    {
+      "roll": "071-080",
+      "min": 71,
+      "max": 80,
+      "extraordinary": true,
+      "category": "Alchemical, Philters"
+    },
+    {
+      "roll": "081-150",
+      "min": 81,
+      "max": 150,
+      "extraordinary": false,
+      "category": "Alchemical, Potions"
+    },
+    {
+      "roll": "151-160",
+      "min": 151,
+      "max": 160,
+      "extraordinary": true,
+      "category": "Alchemical, Salves"
+    },
+    {
+      "roll": "161-180",
+      "min": 161,
+      "max": 180,
+      "extraordinary": false,
+      "category": "Apparel, Boots"
+    },
+    {
+      "roll": "181-190",
+      "min": 181,
+      "max": 190,
+      "extraordinary": false,
+      "category": "Apparel, Bracers"
+    },
+    {
+      "roll": "191",
+      "min": 191,
+      "max": 191,
+      "extraordinary": false,
+      "category": "Apparel, Brassieres"
+    },
+    {
+      "roll": "192-220",
+      "min": 192,
+      "max": 220,
+      "extraordinary": false,
+      "category": "Apparel, Cloaks"
+    },
+    {
+      "roll": "221-222",
+      "min": 221,
+      "max": 222,
+      "extraordinary": false,
+      "category": "Apparel, Dresses"
+    },
+    {
+      "roll": "223-240",
+      "min": 223,
+      "max": 240,
+      "extraordinary": false,
+      "category": "Apparel, Girldes"
+    },
+    {
+      "roll": "241-250",
+      "min": 241,
+      "max": 250,
+      "extraordinary": false,
+      "category": "Apparel, Gloves"
+    },
+    {
+      "roll": "251-270",
+      "min": 251,
+      "max": 270,
+      "extraordinary": false,
+      "category": "Apparel, Robes"
+    },
+    {
+      "roll": "271",
+      "min": 271,
+      "max": 271,
+      "extraordinary": false,
+      "category": "Armor, Barding"
+    },
+    {
+      "roll": "272-290",
+      "min": 272,
+      "max": 290,
+      "extraordinary": false,
+      "category": "Armor, Helmets"
+    },
+    {
+      "roll": "291-310",
+      "min": 291,
+      "max": 310,
+      "extraordinary": false,
+      "category": "Armor, Light"
+    },
+    {
+      "roll": "311-330",
+      "min": 311,
+      "max": 330,
+      "extraordinary": false,
+      "category": "Armor, Medium"
+    },
+    {
+      "roll": "331-360",
+      "min": 331,
+      "max": 360,
+      "extraordinary": false,
+      "category": "Armor, Heavy"
+    },
+    {
+      "roll": "361-390",
+      "min": 361,
+      "max": 390,
+      "extraordinary": false,
+      "category": "Armor, Shields"
+    },
+    {
+      "roll": "391",
+      "min": 391,
+      "max": 391,
+      "extraordinary": false,
+      "category": "Canes"
+    },
+    {
+      "roll": "392-405",
+      "min": 392,
+      "max": 405,
+      "extraordinary": false,
+      "category": "Household Items, Bags"
+    },
+    {
+      "roll": "406-415",
+      "min": 406,
+      "max": 415,
+      "extraordinary": false,
+      "category": "Household Items, Beads"
+    },
+    {
+      "roll": "416-417",
+      "min": 416,
+      "max": 417,
+      "extraordinary": false,
+      "category": "Household Items, Braziers"
+    },
+    {
+      "roll": "418-425",
+      "min": 418,
+      "max": 425,
+      "extraordinary": false,
+      "category": "Household Items, Brooms"
+    },
+    {
+      "roll": "426-430",
+      "min": 426,
+      "max": 430,
+      "extraordinary": false,
+      "category": "Household Items, Candles"
+    },
+    {
+      "roll": "431-444",
+      "min": 431,
+      "max": 444,
+      "extraordinary": false,
+      "category": "Household Items, Cauldrons"
+    },
+    {
+      "roll": "445-453",
+      "min": 445,
+      "max": 453,
+      "extraordinary": false,
+      "category": "Household Items, Censers"
+    },
+    {
+      "roll": "454-461",
+      "min": 454,
+      "max": 461,
+      "extraordinary": false,
+      "category": "Household Items, Chalices"
+    },
+    {
+      "roll": "462",
+      "min": 462,
+      "max": 462,
+      "extraordinary": false,
+      "category": "Household Items, Chess Sets"
+    },
+    {
+      "roll": "463-469",
+      "min": 463,
+      "max": 469,
+      "extraordinary": false,
+      "category": "Household Items, Chests"
+    },
+    {
+      "roll": "470-471",
+      "min": 470,
+      "max": 471,
+      "extraordinary": false,
+      "category": "Household Items, Coins"
+    },
+    {
+      "roll": "472-474",
+      "min": 472,
+      "max": 474,
+      "extraordinary": false,
+      "category": "Household Items, Dice"
+    },
+    {
+      "roll": "475-485",
+      "min": 475,
+      "max": 485,
+      "extraordinary": false,
+      "category": "Household Items, Figurines"
+    },
+    {
+      "roll": "486-490",
+      "min": 486,
+      "max": 490,
+      "extraordinary": false,
+      "category": "Household Items, Flagons"
+    },
+    {
+      "roll": "491-495",
+      "min": 491,
+      "max": 495,
+      "extraordinary": false,
+      "category": "Household Items, Goblets"
+    },
+    {
+      "roll": "496-500",
+      "min": 496,
+      "max": 500,
+      "extraordinary": false,
+      "category": "Household Items, Hourglasses"
+    },
+    {
+      "roll": "501-505",
+      "min": 501,
+      "max": 505,
+      "extraordinary": false,
+      "category": "Household Items, Incense"
+    },
+    {
+      "roll": "506-510",
+      "min": 506,
+      "max": 510,
+      "extraordinary": false,
+      "category": "Householf Items, Jars"
+    },
+    {
+      "roll": "511-517",
+      "min": 511,
+      "max": 517,
+      "extraordinary": false,
+      "category": "Household Items, Maps"
+    },
+    {
+      "roll": "518-521",
+      "min": 518,
+      "max": 521,
+      "extraordinary": false,
+      "category": "Household Items, Mirrors"
+    },
+    {
+      "roll": "522-523",
+      "min": 522,
+      "max": 523,
+      "extraordinary": false,
+      "category": "Household Items, Seeds"
+    },
+    {
+      "roll": "524",
+      "min": 524,
+      "max": 524,
+      "extraordinary": false,
+      "category": "Household Items, Spinning Wheels"
+    },
+    {
+      "roll": "525-531",
+      "min": 525,
+      "max": 531,
+      "extraordinary": false,
+      "category": "Household Items, Stones"
+    },
+    {
+      "roll": "532",
+      "min": 532,
+      "max": 532,
+      "extraordinary": false,
+      "category": "Household Items, Tables"
+    },
+    {
+      "roll": "533",
+      "min": 533,
+      "max": 533,
+      "extraordinary": false,
+      "category": "Household Items, Urns"
+    },
+    {
+      "roll": "534-535",
+      "min": 534,
+      "max": 535,
+      "extraordinary": false,
+      "category": "Household Items, Wells"
+    },
+    {
+      "roll": "536-540",
+      "min": 536,
+      "max": 540,
+      "extraordinary": false,
+      "category": "Jewelry, Amulets"
+    },
+    {
+      "roll": "541-542",
+      "min": 541,
+      "max": 542,
+      "extraordinary": false,
+      "category": "Jewelry, Anklets"
+    },
+    {
+      "roll": "543-545",
+      "min": 543,
+      "max": 545,
+      "extraordinary": false,
+      "category": "Jewelry, Bracelets"
+    },
+    {
+      "roll": "546-550",
+      "min": 546,
+      "max": 550,
+      "extraordinary": false,
+      "category": "Jewelry, Brooches"
+    },
+    {
+      "roll": "551-554",
+      "min": 551,
+      "max": 554,
+      "extraordinary": false,
+      "category": "Jewelry, Charms"
+    },
+    {
+      "roll": "555",
+      "min": 555,
+      "max": 555,
+      "extraordinary": false,
+      "category": "Jewelry, Crowns"
+    },
+    {
+      "roll": "556-557",
+      "min": 556,
+      "max": 557,
+      "extraordinary": false,
+      "category": "Jewelry, Earrings"
+    },
+    {
+      "roll": "558-560",
+      "min": 558,
+      "max": 560,
+      "extraordinary": false,
+      "category": "Jewelry, Lockets"
+    },
+    {
+      "roll": "561-570",
+      "min": 561,
+      "max": 570,
+      "extraordinary": false,
+      "category": "Jewelry, Medallions"
+    },
+    {
+      "roll": "571-580",
+      "min": 571,
+      "max": 580,
+      "extraordinary": false,
+      "category": "Jewelry, Necklaces"
+    },
+    {
+      "roll": "581-590",
+      "min": 581,
+      "max": 590,
+      "extraordinary": false,
+      "category": "Jewelry, Pendants"
+    },
+    {
+      "roll": "591-600",
+      "min": 591,
+      "max": 600,
+      "extraordinary": false,
+      "category": "Jewelry, Religious Symbols"
+    },
+    {
+      "roll": "601-630",
+      "min": 601,
+      "max": 630,
+      "extraordinary": false,
+      "category": "Jewelry, Rings"
+    },
+    {
+      "roll": "631-640",
+      "min": 631,
+      "max": 640,
+      "extraordinary": false,
+      "category": "Jewelry, Talismans"
+    },
+    {
+      "roll": "641-650",
+      "min": 641,
+      "max": 650,
+      "extraordinary": false,
+      "category": "Miscellaneous"
+    },
+    {
+      "roll": "651-660",
+      "min": 651,
+      "max": 660,
+      "extraordinary": false,
+      "category": "Musical Instruments"
+    },
+    {
+      "roll": "661-670",
+      "min": 661,
+      "max": 670,
+      "extraordinary": false,
+      "category": "Powders"
+    },
+    {
+      "roll": "671-700",
+      "min": 671,
+      "max": 700,
+      "extraordinary": false,
+      "category": "Rods"
+    },
+    {
+      "roll": "701-715",
+      "min": 701,
+      "max": 715,
+      "extraordinary": false,
+      "category": "Scripture, Books"
+    },
+    {
+      "roll": "716-720",
+      "min": 716,
+      "max": 720,
+      "extraordinary": false,
+      "category": "Scripture, Codexes"
+    },
+    {
+      "roll": "721-730",
+      "min": 721,
+      "max": 730,
+      "extraordinary": false,
+      "category": "Scripture, Grimoires"
+    },
+    {
+      "roll": "731-735",
+      "min": 731,
+      "max": 735,
+      "extraordinary": false,
+      "category": "Scripture, Librams"
+    },
+    {
+      "roll": "736-745",
+      "min": 736,
+      "max": 745,
+      "extraordinary": false,
+      "category": "Scripture, Scrolls"
+    },
+    {
+      "roll": "746-755",
+      "min": 746,
+      "max": 755,
+      "extraordinary": false,
+      "category": "Scripture, Tablets"
+    },
+    {
+      "roll": "756-760",
+      "min": 756,
+      "max": 760,
+      "extraordinary": false,
+      "category": "Scripture, Tomes"
+    },
+    {
+      "roll": "761-788",
+      "min": 761,
+      "max": 788,
+      "extraordinary": false,
+      "category": "Staves"
+    },
+    {
+      "roll": "789",
+      "min": 789,
+      "max": 789,
+      "extraordinary": false,
+      "category": "Torture Devices"
+    },
+    {
+      "roll": "790-800",
+      "min": 790,
+      "max": 800,
+      "extraordinary": false,
+      "category": "Wands"
+    },
+    {
+      "roll": "801-900",
+      "min": 801,
+      "max": 900,
+      "extraordinary": false,
+      "category": "Weapons, Melee"
+    },
+    {
+      "roll": "901-930",
+      "min": 901,
+      "max": 930,
+      "extraordinary": false,
+      "category": "Weapons, Miscellaneous"
+    },
+    {
+      "roll": "931-998",
+      "min": 931,
+      "max": 998,
+      "extraordinary": false,
+      "category": "Weapons, Missile"
+    },
+    {
+      "roll": "999",
+      "min": 999,
+      "max": 999,
+      "extraordinary": true,
+      "category": "Weapons, Sentient"
+    },
+    {
+      "roll": "1000",
+      "min": 1000,
+      "max": 1000,
+      "extraordinary": false,
+      "category": "Weapons, Siege Engines"
+    }
+  ],
+  "named_items": [
+    {
+      "name": "Stronger than Before",
+      "page": 714,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "Whosoever touches"
+    },
+    {
+      "name": "Teleportation",
+      "page": 714,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "Whosoever touches this item"
+    },
+    {
+      "name": "Varicose Veins",
+      "page": 714,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "Whosoever touches this item"
+    },
+    {
+      "name": "Walk on Water",
+      "page": 714,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "Whosoever touches this item"
+    },
+    {
+      "name": "Wet Dream",
+      "page": 714,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "Whosoever touches this item"
+    },
+    {
+      "name": "Wooden Carapace",
+      "page": 714,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "Whosoever touches this"
+    },
+    {
+      "name": "Warning",
+      "page": 715,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "Do not mix alchemical liquids, as"
+    },
+    {
+      "name": "Lust",
+      "page": 717,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "Whosoever imbibes this philter will"
+    },
+    {
+      "name": "Chapter 13",
+      "page": 717,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "Magical Items sexual object for all ogres within 100 feet."
+    },
+    {
+      "name": "Madness",
+      "page": 719,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "Whosoever imbibes this potion"
+    },
+    {
+      "name": "Resistance",
+      "page": 720,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "These boots comfortably fit the"
+    },
+    {
+      "name": "Strength",
+      "page": 721,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "If a male wears these bracers, then"
+    },
+    {
+      "name": "Droopiness",
+      "page": 721,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "Whenever a female wears this"
+    },
+    {
+      "name": "Impregnation",
+      "page": 723,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "This cursed chastity belt will"
+    },
+    {
+      "name": "Consult Chapter 14",
+      "page": 724,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "Treasure to determine the"
+    },
+    {
+      "name": "Strangulation",
+      "page": 725,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "Whosoever wears these"
+    },
+    {
+      "name": "Vision",
+      "page": 727,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "Whosoever wears this helm be-"
+    },
+    {
+      "name": "Vision in Chapter 2",
+      "page": 727,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "Body. Vision in daylight"
+    },
+    {
+      "name": "Gore",
+      "page": 727,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "Whosoever wears this gambeson will"
+    },
+    {
+      "name": "Death",
+      "page": 732,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "Whosoever lights this censer will"
+    },
+    {
+      "name": "Cord Snapping",
+      "page": 738,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "Whosoever wears a shirt"
+    },
+    {
+      "name": "Feast",
+      "page": 739,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "Each time an empty plate or bowl is"
+    },
+    {
+      "name": "Boyfriends",
+      "page": 741,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "This bracelet does not func-"
+    },
+    {
+      "name": "Hunter",
+      "page": 741,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "This bracelet does not function"
+    },
+    {
+      "name": "Charm",
+      "page": 742,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "This charm will bestow good luck"
+    },
+    {
+      "name": "Stones",
+      "page": 742,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "This necklace consists of a leather"
+    },
+    {
+      "name": "Chapter 14",
+      "page": 746,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "Treasure. Following are Extraordinary"
+    },
+    {
+      "name": "Breaking",
+      "page": 746,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "Whosoever wears this magical"
+    },
+    {
+      "name": "Sneezing",
+      "page": 748,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "Whosoever sniffs this powder will"
+    },
+    {
+      "name": "Book of Iboniks",
+      "page": 749,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "Whosoever reads this"
+    },
+    {
+      "name": "This work consists of 4 volumes",
+      "page": 750,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "Goetia,"
+    },
+    {
+      "name": "Heptameron",
+      "page": 751,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "This grimoire functions only"
+    },
+    {
+      "name": "Daemonium",
+      "page": 751,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "This grimoire functions only"
+    },
+    {
+      "name": "Abramelin the Mage",
+      "page": 751,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "This grimoire func-"
+    },
+    {
+      "name": "Chapter 1",
+      "page": 751,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "To know all manner of"
+    },
+    {
+      "name": "Chapter 2",
+      "page": 751,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "To obtain information"
+    },
+    {
+      "name": "Chapter 3",
+      "page": 751,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "To cause any spirit to"
+    },
+    {
+      "name": "Chapter 4",
+      "page": 751,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "For visions."
+    },
+    {
+      "name": "Chapter 5",
+      "page": 751,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "How we may retain fa-"
+    },
+    {
+      "name": "Chapter 6",
+      "page": 751,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "To cause the discovery"
+    },
+    {
+      "name": "Chapter 7",
+      "page": 751,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "To cause the spirits to"
+    },
+    {
+      "name": "Chapter 8",
+      "page": 751,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "To excite tempests."
+    },
+    {
+      "name": "Chapter 9",
+      "page": 751,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "To transform animals"
+    },
+    {
+      "name": "Chapter 10",
+      "page": 751,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "To hinder any magical"
+    },
+    {
+      "name": "Chapter 11",
+      "page": 751,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "To cause all kinds of"
+    },
+    {
+      "name": "Chapter 12",
+      "page": 751,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "To know the Secrets of"
+    },
+    {
+      "name": "Chapter 15",
+      "page": 751,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "For the spirits to bring"
+    },
+    {
+      "name": "Chapter 16",
+      "page": 751,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "To find and take pos-"
+    },
+    {
+      "name": "Chapter 17",
+      "page": 752,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "To fly in the air and"
+    },
+    {
+      "name": "Chapter 18",
+      "page": 752,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "To heal maladies."
+    },
+    {
+      "name": "Chapter 19",
+      "page": 752,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "For every description of"
+    },
+    {
+      "name": "Chapter 20",
+      "page": 752,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "To excite hatred and"
+    },
+    {
+      "name": "Chapter 21",
+      "page": 752,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "To transmogrify oneself"
+    },
+    {
+      "name": "Chapter 22",
+      "page": 752,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "To perform evil."
+    },
+    {
+      "name": "Chapter 23",
+      "page": 752,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "To demolish buildings"
+    },
+    {
+      "name": "Chapter 24",
+      "page": 752,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "To discover thefts."
+    },
+    {
+      "name": "Chapter 25",
+      "page": 752,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "To walk upon or under"
+    },
+    {
+      "name": "Chapter 26",
+      "page": 752,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "To open every kind of"
+    },
+    {
+      "name": "Chapter 27",
+      "page": 752,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "To cause visions to ap-"
+    },
+    {
+      "name": "Chapter 28",
+      "page": 752,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "To have as much gold"
+    },
+    {
+      "name": "Chapter 29",
+      "page": 752,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "To cause armed humans"
+    },
+    {
+      "name": "Chapter 30",
+      "page": 752,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "To cause comedies or"
+    },
+    {
+      "name": "Fullness",
+      "page": 759,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "Any male who touches this short"
+    },
+    {
+      "name": "Bellipotent",
+      "page": 763,
+      "adult": false,
+      "out_of_scope": false,
+      "summary": "If this ram reaches the speed"
+    }
+  ],
+  "ordinary_effects": [
+    {
+      "roll": "001",
+      "min": 1,
+      "max": 1,
+      "name": "The frequency of an effect on the following table is affected by its popularity, spell level, and whether it is ceremonial or chaos magic. Magical effects are more frequent from spells that are popular, low in spell level, and chaos magic. To determine an effect, roll 1d1000 and consult the following table (re-roll duplicates)",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "The frequency of an effect on the following table is affected by its popularity, spell level, and whether it is ceremonial or chaos magic. Magical effects are more frequent from spells that are popular, low in spell level, and chaos magic. To determine an effect, roll 1d1000 and consult the following table (re-roll duplicates): Ablation: Whosoever touches this item is able to reach in and take out the organs of another character with a successful Brawling skill check while in contact."
+    },
+    {
+      "roll": "002",
+      "min": 2,
+      "max": 2,
+      "name": "Acclimation",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Acclimation: Whosoever touches this item acclimates to their environment while in contact."
+    },
+    {
+      "roll": "003-010",
+      "min": 3,
+      "max": 10,
+      "name": "Acidic Touch",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Acidic Touch: Whosoever touches this item takes 1d10 LP acidic damage per round while in contact."
+    },
+    {
+      "roll": "011",
+      "min": 11,
+      "max": 11,
+      "name": "Alchemy",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Alchemy: All metal coins that touch this item turn to gold."
+    },
+    {
+      "roll": "012-020",
+      "min": 12,
+      "max": 20,
+      "name": "Anti-venom",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Anti-venom: Whosoever touches this item is inoculated against natural venom while in contact."
+    },
+    {
+      "roll": "021-025",
+      "min": 21,
+      "max": 25,
+      "name": "Arachnid Feet",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Arachnid Feet: Whosoever touches this item experiences a change in their hands and feet, such that they can climb walls like a spider while in contact."
+    },
+    {
+      "roll": "026-030",
+      "min": 26,
+      "max": 30,
+      "name": "Ascertain Properties",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Ascertain Properties: Whosoever touches this item hears a voice in their head when touching another item that has magical properties while in contact."
+    },
+    {
+      "roll": "031-032",
+      "min": 31,
+      "max": 32,
+      "name": "Augment Charisma",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Augment Charisma: Whosoever touches this item gains 1d6 points in 1 sub-ability of Charisma while in contact."
+    },
+    {
+      "roll": "033-034",
+      "min": 33,
+      "max": 34,
+      "name": "Augment Debauchery",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Augment Debauchery: Whosoever touches this item gains 1d6 Debauchery while in contact."
+    },
+    {
+      "roll": "035-036",
+      "min": 35,
+      "max": 36,
+      "name": "Augment Dexterity",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Augment Dexterity: Whosoever touches this item gains 1d6 points in 1 sub-ability of Dexterity while in contact."
+    },
+    {
+      "roll": "037-038",
+      "min": 37,
+      "max": 38,
+      "name": "Augment Intelligence",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Augment Intelligence: Whosoever touches this item gains 1d6 points in 1 sub-ability of Intelligence while in contact."
+    },
+    {
+      "roll": "039-040",
+      "min": 39,
+      "max": 40,
+      "name": "Augment Magic",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Augment Magic: Whosoever touches this item gains 1d6 MP while in contact."
+    },
+    {
+      "roll": "041-042",
+      "min": 41,
+      "max": 42,
+      "name": "Augment Physique",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Augment Physique: Whosoever touches this item gains 1d6 points in 1 sub-ability of Physique while in contact."
+    },
+    {
+      "roll": "043-044",
+      "min": 43,
+      "max": 44,
+      "name": "Augment Piety",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Augment Piety: Whosoever touches this item gains 1d6 PP while in contact."
+    },
+    {
+      "roll": "045-046",
+      "min": 45,
+      "max": 46,
+      "name": "Augment Vision",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Augment Vision: Whosoever touches this item gains 1d6 Vision while in contact."
+    },
+    {
+      "roll": "047-048",
+      "min": 47,
+      "max": 48,
+      "name": "Augment Wisdom",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Augment Wisdom: Whosoever touches this item gains 1d6 points in 1 sub-ability of Wisdom while in contact."
+    },
+    {
+      "roll": "049-051",
+      "min": 49,
+      "max": 51,
+      "name": "Banish Allergy",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Banish Allergy: Whosoever touches this item loses 1 allergy while in contact."
+    },
+    {
+      "roll": "052",
+      "min": 52,
+      "max": 52,
+      "name": "Banish Disease",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Banish Disease: Whosoever touches this item loses 1 disease while in contact."
+    },
+    {
+      "roll": "053-055",
+      "min": 53,
+      "max": 55,
+      "name": "Banish Intoxication",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Banish Intoxication: Whosoever touches this item becomes sober."
+    },
+    {
+      "roll": "056",
+      "min": 56,
+      "max": 56,
+      "name": "Banish Paralysis",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Banish Paralysis: Whosoever touches this item is cured of paralysis."
+    },
+    {
+      "roll": "057",
+      "min": 57,
+      "max": 57,
+      "name": "Banish Poison",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Banish Poison: Whosoever touches this item is cured of poison."
+    },
+    {
+      "roll": "058-060",
+      "min": 58,
+      "max": 60,
+      "name": "Bestow Aching Back",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Bestow Aching Back: Whosoever touches this item has an aching back while in contact."
+    },
+    {
+      "roll": "061",
+      "min": 61,
+      "max": 61,
+      "name": "Bestow Aeon",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Bestow Aeon: Whosoever touches this item ages several million years and probably dies."
+    },
+    {
+      "roll": "062-064",
+      "min": 62,
+      "max": 64,
+      "name": "Bestow Allergy",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Bestow Allergy: Whosoever touches this item acquires a random allergy while in contact."
+    },
+    {
+      "roll": "065-066",
+      "min": 65,
+      "max": 66,
+      "name": "Bestow Asphyxiation",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Bestow Asphyxiation: Whosoever touches this item must pass a Health sub-ability check at TH 23 or choke to death in accordance with the choking maneuver in Wrestling."
+    },
+    {
+      "roll": "067-070",
+      "min": 67,
+      "max": 70,
+      "name": "Bestow Aura",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Bestow Aura: Whosoever touches this item glows with an aura while in contact. The Aedile determines the color and brightness. Chapter 13: Magical Items Bestow Blindness: Whosoever touches this item becomes permanently blind if they fail a Health subability check at TH 21."
+    },
+    {
+      "roll": "071-072",
+      "min": 71,
+      "max": 72,
+      "name": "Bestow Blistering Boils",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Bestow Blistering Boils: Whosoever touches this item acquires blistering boils as per the spell."
+    },
+    {
+      "roll": "073-076",
+      "min": 73,
+      "max": 76,
+      "name": "Bestow Century",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Bestow Century: Whosoever touches this item ages 100 years and probably dies."
+    },
+    {
+      "roll": "077",
+      "min": 77,
+      "max": 77,
+      "name": "Bestow Deafness",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Bestow Deafness: Whosoever touches this item becomes permanently deaf if they fail a Health subability check at TH 21."
+    },
+    {
+      "roll": "078-79",
+      "min": 78,
+      "max": 79,
+      "name": "Bestow Decade",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Bestow Decade: Whosoever touches this item ages 10 years."
+    },
+    {
+      "roll": "080",
+      "min": 80,
+      "max": 80,
+      "name": "Bestow Disease",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Bestow Disease: Whosoever touches this item acquires a random disease."
+    },
+    {
+      "roll": "081-083",
+      "min": 81,
+      "max": 83,
+      "name": "Bestow Earache",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Bestow Earache: Whosoever touches this item acquires an earache and suffers -3d10 to all Sound skill checks while in contact."
+    },
+    {
+      "roll": "084-086",
+      "min": 84,
+      "max": 86,
+      "name": "Bestow Greater Harm",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Bestow Greater Harm: Whosoever touches this item suffers 2d20 LP of damage."
+    },
+    {
+      "roll": "087-090",
+      "min": 87,
+      "max": 90,
+      "name": "Bestow Harm",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Bestow Harm: Whosoever touches this item suffers 2d8 LP of damage."
+    },
+    {
+      "roll": "091-110",
+      "min": 91,
+      "max": 110,
+      "name": "Bestow Headache",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Bestow Headache: Whosoever touches this item acquires a headache while in contact."
+    },
+    {
+      "roll": "111",
+      "min": 111,
+      "max": 111,
+      "name": "Bestow Ingrown Nail",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Bestow Ingrown Nail: Whosoever touches this item acquires an ingrown nail while in contact."
+    },
+    {
+      "roll": "112",
+      "min": 112,
+      "max": 112,
+      "name": "Bestow Intoxication",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Bestow Intoxication: Whosoever touches this item feels as though they drank 1d6 glasses of mead."
+    },
+    {
+      "roll": "113-115",
+      "min": 113,
+      "max": 115,
+      "name": "Bestow Leprosy",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Bestow Leprosy: Whosoever touches this item acquires Leprosy if they fail a Health sub-ability check at TH 26, as per the spell."
+    },
+    {
+      "roll": "116-117",
+      "min": 116,
+      "max": 117,
+      "name": "Bestow Lesser Harm",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Bestow Lesser Harm: Whosoever touches this item suffers 1d10 LP of damage."
+    },
+    {
+      "roll": "118-150",
+      "min": 118,
+      "max": 150,
+      "name": "Bestow Loss of Appetite",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Bestow Loss of Appetite: Whosoever touches this item will not eat for 1d10 days. See the spell description for more details."
+    },
+    {
+      "roll": "151-153",
+      "min": 151,
+      "max": 153,
+      "name": "Bestow Millennium",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Bestow Millennium: Whosoever touches this item ages 1,000 years."
+    },
+    {
+      "roll": "154",
+      "min": 154,
+      "max": 154,
+      "name": "Bestow Muteness",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Bestow Muteness: Whosoever touches this item becomes permanently mute if they fail a Health subability check at TH 21."
+    },
+    {
+      "roll": "155-156",
+      "min": 155,
+      "max": 156,
+      "name": "Bestow Numbness",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Bestow Numbness: Whosoever touches this item becomes numb in the body part that touched the item for 1d100 rounds."
+    },
+    {
+      "roll": "157-162",
+      "min": 157,
+      "max": 162,
+      "name": "Bestow Paralysis",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Bestow Paralysis: Whosoever touches this item becomes paralyzed. See the spell description."
+    },
+    {
+      "roll": "163-170",
+      "min": 163,
+      "max": 170,
+      "name": "Bestow Sniffles",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Bestow Sniffles: Whosoever touches this item gets the sniffles while in contact."
+    },
+    {
+      "roll": "171",
+      "min": 171,
+      "max": 171,
+      "name": "Bestow Toothache",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Bestow Toothache: Whosoever touches this item acquires a toothache while in contact."
+    },
+    {
+      "roll": "172",
+      "min": 172,
+      "max": 172,
+      "name": "Bestow Tooth-Rot",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Bestow Tooth-Rot: Whosoever touches this item experiences 1d10 teeth rotting and falling out in 1d10 rounds."
+    },
+    {
+      "roll": "173-174",
+      "min": 173,
+      "max": 174,
+      "name": "Bestow Ulcer",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Bestow Ulcer: Whosoever touches this item gets an ulcer while in contact."
+    },
+    {
+      "roll": "175-176",
+      "min": 175,
+      "max": 176,
+      "name": "Call Acid Rain",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Call Acid Rain: Whosoever touches this item and reads aloud the inscribed chant conjures acid rain as per the spell description."
+    },
+    {
+      "roll": "177-180",
+      "min": 177,
+      "max": 180,
+      "name": "Call Animals",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Call Animals: Whosoever touches this item and reads aloud the inscribed chant conjures animals as per the spell description."
+    },
+    {
+      "roll": "181-185",
+      "min": 181,
+      "max": 185,
+      "name": "Call Avalanche",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Call Avalanche: Whosoever touches this item and reads aloud the inscribed chant conjures an avalanche as per the spell description."
+    },
+    {
+      "roll": "186",
+      "min": 186,
+      "max": 186,
+      "name": "Call Ball Lightning",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Call Ball Lightning: Whosoever touches this item and reads aloud the inscribed chant conjures ball lightning as per the spell description."
+    },
+    {
+      "roll": "187-190",
+      "min": 187,
+      "max": 190,
+      "name": "Call Blizzard",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Call Blizzard: Whosoever touches this item and reads aloud the inscribed chant conjures a blizzard as per the spell description."
+    },
+    {
+      "roll": "191",
+      "min": 191,
+      "max": 191,
+      "name": "Call Comet",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Call Comet: Whosoever touches this item and reads aloud the inscribed chant conjures a comet as per the spell description."
+    },
+    {
+      "roll": "192",
+      "min": 192,
+      "max": 192,
+      "name": "Call Chilly Gust",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Call Chilly Gust: Whosoever touches this item and reads aloud the inscribed chant conjures a chilly gust as per the spell description."
+    },
+    {
+      "roll": "193-195",
+      "min": 193,
+      "max": 195,
+      "name": "Call Familiar",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Call Familiar: Whosoever touches this item and reads aloud the inscribed chant conjures a familiar as per the spell description."
+    },
+    {
+      "roll": "196-210",
+      "min": 196,
+      "max": 210,
+      "name": "Call Flood",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Call Flood: Whosoever touches this item and reads aloud the inscribed chant conjures a flood as per the spell description."
+    },
+    {
+      "roll": "211",
+      "min": 211,
+      "max": 211,
+      "name": "Call Fog",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Call Fog: Whosoever touches this item and reads aloud the inscribed chant conjures fog as per the spell description."
+    },
+    {
+      "roll": "212-215",
+      "min": 212,
+      "max": 215,
+      "name": "Call Gale Wind",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Call Gale Wind: Whosoever touches this item and reads aloud the inscribed chant conjures gale wind as per the spell description."
+    },
+    {
+      "roll": "216-220",
+      "min": 216,
+      "max": 220,
+      "name": "Call God",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Call God: Whosoever touches this item and reads aloud the inscribed chant conjures a random god as per the spell description."
+    },
+    {
+      "roll": "221",
+      "min": 221,
+      "max": 221,
+      "name": "Call Greater Item",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Call Greater Item: Whosoever touches this item and Chapter 13: Magical Items reads aloud the inscribed chant conjures a greater item as per the spell description."
+    },
+    {
+      "roll": "222",
+      "min": 222,
+      "max": 222,
+      "name": "Call Guard Dog",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Call Guard Dog: Whosoever touches this item and reads aloud the inscribed chant conjures a guard dog as per the spell description."
+    },
+    {
+      "roll": "223-230",
+      "min": 223,
+      "max": 230,
+      "name": "Call Lesser Being",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Call Lesser Being: Whosoever touches this item and reads aloud the inscribed chant conjures a lesser being as per the spell description."
+    },
+    {
+      "roll": "231-250",
+      "min": 231,
+      "max": 250,
+      "name": "Call Light",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Call Light: Whosoever touches this item and reads aloud the inscribed chant conjures light as per the spell description."
+    },
+    {
+      "roll": "251-275",
+      "min": 251,
+      "max": 275,
+      "name": "Call Lightning",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Call Lightning: Whosoever touches this item and reads aloud the inscribed chant conjures lightning as per the spell description."
+    },
+    {
+      "roll": "276-277",
+      "min": 276,
+      "max": 277,
+      "name": "Call Maggots",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Call Maggots: Whosoever touches this item and reads aloud the inscribed chant conjures maggots as per the spell description."
+    },
+    {
+      "roll": "278-285",
+      "min": 278,
+      "max": 285,
+      "name": "Call Magic Mail",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Call Magic Mail: Whosoever touches this item and reads aloud the inscribed chant conjures magical mail as per the spell description."
+    },
+    {
+      "roll": "286-300",
+      "min": 286,
+      "max": 300,
+      "name": "Call Object",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Call Object: Whosoever touches this item and reads aloud the inscribed chant conjures an object as per the spell description."
+    },
+    {
+      "roll": "301-303",
+      "min": 301,
+      "max": 303,
+      "name": "Call Quake",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Call Quake: Whosoever touches this item and reads aloud the inscribed chant conjures a quake as per the spell description."
+    },
+    {
+      "roll": "304",
+      "min": 304,
+      "max": 304,
+      "name": "Call Termites",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Call Termites: Whosoever touches this item and reads aloud the inscribed chant conjures fog as per the spell description."
+    },
+    {
+      "roll": "305-310",
+      "min": 305,
+      "max": 310,
+      "name": "Call Tidal Wave",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Call Tidal Wave: Whosoever touches this item and reads aloud the inscribed chant conjures a tidal wave as per the spell description."
+    },
+    {
+      "roll": "311",
+      "min": 311,
+      "max": 311,
+      "name": "Call Vermin",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Call Vermin: Whosoever touches this item and reads aloud the inscribed chant conjures vermin as per the spell description."
+    },
+    {
+      "roll": "312",
+      "min": 312,
+      "max": 312,
+      "name": "Charm to Open a Door",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Charm to Open a Door: Whosoever touches this item and touches a door will open the door."
+    },
+    {
+      "roll": "313",
+      "min": 313,
+      "max": 313,
+      "name": "Cloak",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Cloak: Whosoever touches this item and reads aloud the inscribed chant creates a cloaked area for a 1d10 miles around the item while in contact."
+    },
+    {
+      "roll": "314",
+      "min": 314,
+      "max": 314,
+      "name": "Coal Foot",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Coal Foot: Whosoever touches this item is able to walk across non-magical fire or coals while in contact."
+    },
+    {
+      "roll": "315-318",
+      "min": 315,
+      "max": 318,
+      "name": "Cocoon",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Cocoon: Whosoever touches this item will become trapped inside a cocoon as per the spell description."
+    },
+    {
+      "roll": "319",
+      "min": 319,
+      "max": 319,
+      "name": "Complete Healing",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Complete Healing: Whosoever touches this item becomes fully healed."
+    },
+    {
+      "roll": "320",
+      "min": 320,
+      "max": 320,
+      "name": "Contraceptive Spell",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Contraceptive Spell: Any female who touches this item will not become pregnant while in contact."
+    },
+    {
+      "roll": "321-330",
+      "min": 321,
+      "max": 330,
+      "name": "Convert to Cannibal",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Convert to Cannibal: Whosoever touches this item becomes a cannibal unless they pass a Health subability check at TH 20."
+    },
+    {
+      "roll": "331-335",
+      "min": 331,
+      "max": 335,
+      "name": "Cryotherapy",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Cryotherapy: Whosoever touches this item will feel a cool sensation that could reduce swelling, but does not heal damage."
+    },
+    {
+      "roll": "336-340",
+      "min": 336,
+      "max": 340,
+      "name": "De Medicamentis",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "De Medicamentis: Whosoever touches this item will be cured of 1 disease, have 1 healed, or be brought back to health in a manner described by the Aedile."
+    },
+    {
+      "roll": "341",
+      "min": 341,
+      "max": 341,
+      "name": "Detect Thoughts",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Detect Thoughts: Whosoever touches this item has their thoughts transmitted back to the creator of the magical item while in contact, but they cannot detect that it is happening."
+    },
+    {
+      "roll": "342-343",
+      "min": 342,
+      "max": 343,
+      "name": "Determine Magic",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Determine Magic: Whosoever touches this item to another item is able to determine the discipline of magic in the other item if it exists while in contact. The item will glow with the aura, as per the spell."
+    },
+    {
+      "roll": "344-360",
+      "min": 344,
+      "max": 360,
+      "name": "Develop Breasts",
+      "adult": true,
+      "out_of_scope": false,
+      "effect": "Develop Breasts: Whosoever touches this item will acquire breasts that are 1 Cup Size larger as per the spell."
+    },
+    {
+      "roll": "361-365",
+      "min": 361,
+      "max": 365,
+      "name": "Diminish Charisma",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Diminish Charisma: Whosoever touches this item loses 1d12 points in 1 sub-ability of Charisma while in contact."
+    },
+    {
+      "roll": "366-367",
+      "min": 366,
+      "max": 367,
+      "name": "Diminish Debauchery",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Diminish Debauchery: Whosoever touches this item loses 1d12 Debauchery while in contact."
+    },
+    {
+      "roll": "368-369",
+      "min": 368,
+      "max": 369,
+      "name": "Diminish Dexterity",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Diminish Dexterity: Whosoever touches this item loses 1d12 points in 1 sub-ability of Dexterity while in contact."
+    },
+    {
+      "roll": "370-371",
+      "min": 370,
+      "max": 371,
+      "name": "Diminish Intelligence",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Diminish Intelligence: Whosoever touches this item loses 1d12 points in 1 sub-ability of Intelligence while in contact."
+    },
+    {
+      "roll": "372-373",
+      "min": 372,
+      "max": 373,
+      "name": "Diminish Magic",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Diminish Magic: Whosoever touches this item loses 1d12 MP while in contact."
+    },
+    {
+      "roll": "374-375",
+      "min": 374,
+      "max": 375,
+      "name": "Diminish Physique",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Diminish Physique: Whosoever touches this item loses 1d12 points in 1 sub-ability of Physique while in contact."
+    },
+    {
+      "roll": "376-377",
+      "min": 376,
+      "max": 377,
+      "name": "Diminish Piety",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Diminish Piety: Whosoever touches this item loses 1d12 PP while in contact."
+    },
+    {
+      "roll": "378-379",
+      "min": 378,
+      "max": 379,
+      "name": "Diminish Wisdom",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Diminish Wisdom: Whosoever touches this item loses 1d12 points in 1 sub-ability of Wisdom while in contact."
+    },
+    {
+      "roll": "380-381",
+      "min": 380,
+      "max": 381,
+      "name": "Discursivity",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Discursivity: Whosoever touches this item must Chapter 13: Magical Items pass a Drive sub-ability check at TH 17 and Rhetorical Charisma at TH 16 or be unable to hold a conversation without wandering to random topics while in contact."
+    },
+    {
+      "roll": "382",
+      "min": 382,
+      "max": 382,
+      "name": "Ejaculate Acid",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Ejaculate Acid: Any male who touches this item will cum acid the next time they ejaculate, as per the spell."
+    },
+    {
+      "roll": "383-385",
+      "min": 383,
+      "max": 385,
+      "name": "Ejaculate Blood",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Ejaculate Blood: Any male who touches this item will cum blood the next time they ejaculate, as per the spell."
+    },
+    {
+      "roll": "386-388",
+      "min": 386,
+      "max": 388,
+      "name": "Ejaculate Poison",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Ejaculate Poison: Any male who touches this item will cum poison the next time they ejaculate, as per the spell."
+    },
+    {
+      "roll": "389-391",
+      "min": 389,
+      "max": 391,
+      "name": "Electrical Field",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Electrical Field: Whosoever comes within 2' of this item takes 1d10 LP of damage."
+    },
+    {
+      "roll": "392-395",
+      "min": 392,
+      "max": 395,
+      "name": "Evanescence",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Evanescence: Whosoever touches this item becomes invisible while in contact."
+    },
+    {
+      "roll": "396-425",
+      "min": 396,
+      "max": 425,
+      "name": "Faceless",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Faceless: Whosoever touches this item loses their facial features as per the spell description."
+    },
+    {
+      "roll": "426-430",
+      "min": 426,
+      "max": 430,
+      "name": "False Alchemy",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "False Alchemy: All metal coins that touch this item appear to turn to gold, but do not, as per the spell description."
+    },
+    {
+      "roll": "431-435",
+      "min": 431,
+      "max": 435,
+      "name": "Flight",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Flight: Whosoever touches this item is able to fly while in contact. The item is able to affect 2,000 pounds. For more information, see the spell description."
+    },
+    {
+      "roll": "436",
+      "min": 436,
+      "max": 436,
+      "name": "Flyweight",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Flyweight: Whosoever touches this item weighs as little as a fly, while in contact."
+    },
+    {
+      "roll": "437-440",
+      "min": 437,
+      "max": 440,
+      "name": "For a Sleeping Woman to Confess the Name of the Man she Loves",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "For a Sleeping Woman to Confess the Name of the Man she Loves: Whosoever touches this item to a sleeping female will hear her confess the name of the man she loves."
+    },
+    {
+      "roll": "441-442",
+      "min": 441,
+      "max": 442,
+      "name": "For an Erection",
+      "adult": true,
+      "out_of_scope": false,
+      "effect": "For an Erection: Any male who touches this item will acquire and maintain an erect Manhood even after ejaculation while in contact."
+    },
+    {
+      "roll": "443-450",
+      "min": 443,
+      "max": 450,
+      "name": "For Coughs",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "For Coughs: Whosoever touches this item ceases coughing while in contact."
+    },
+    {
+      "roll": "451-452",
+      "min": 451,
+      "max": 452,
+      "name": "For Discharge of the Eyes",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "For Discharge of the Eyes: Whosoever touches this item experiences a cessation of discharging eyes while in contact."
+    },
+    {
+      "roll": "453-454",
+      "min": 453,
+      "max": 454,
+      "name": "For Fevers and Shivering Fits",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "For Fevers and Shivering Fits: Whosoever touches this item is cured of all fevers and shivering fits."
+    },
+    {
+      "roll": "455",
+      "min": 455,
+      "max": 455,
+      "name": "For Swollen Testicles",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "For Swollen Testicles: Any male who touches this item acquires swollen testicles while in contact."
+    },
+    {
+      "roll": "456-457",
+      "min": 456,
+      "max": 457,
+      "name": "Force Fear",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Force Fear: Whosoever touches this item must pass a Wisdom ability check at TH 20 or become a coward while in contact."
+    },
+    {
+      "roll": "458-462",
+      "min": 458,
+      "max": 462,
+      "name": "Force Fearlessness",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Force Fearlessness: Whosoever touches this item must pass a Wisdom ability check at TH 20 or become fearless while in contact."
+    },
+    {
+      "roll": "463-467",
+      "min": 463,
+      "max": 467,
+      "name": "Force-Feed",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Force-Feed: Whosoever touches this item must pass a Drive sub-ability check at TH 26 or eat as much as possible while in contact. For each round of eating, 1 pound of fat is gained magically."
+    },
+    {
+      "roll": "468-472",
+      "min": 468,
+      "max": 472,
+      "name": "Force Oblation",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Force Oblation: Whosoever touches this item must pass a Wisdom ability check at TH 20 or sacrifice a possession to a god."
+    },
+    {
+      "roll": "473-474",
+      "min": 473,
+      "max": 474,
+      "name": "Force Rancor",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Force Rancor: Whosoever touches this item must pass a Wisdom ability check at TH 17 or become enraged while in contact. This item will affect any character who touches it and has less than 4d1000 LP."
+    },
+    {
+      "roll": "475-485",
+      "min": 475,
+      "max": 485,
+      "name": "Force Slumber",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Force Slumber: Whosoever touches this item will fall asleep while in contact. This item affects 1d10 LP of the toucher. For more information, see the spell description."
+    },
+    {
+      "roll": "486-495",
+      "min": 486,
+      "max": 495,
+      "name": "Frosty Touch",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Frosty Touch: Whosoever touches this item suffers 1d10 LP of cold damage."
+    },
+    {
+      "roll": "496-500",
+      "min": 496,
+      "max": 500,
+      "name": "Greater Healing",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Greater Healing: Whosoever touches this item recovers 2d20 LP of damage."
+    },
+    {
+      "roll": "501-510",
+      "min": 501,
+      "max": 510,
+      "name": "Greater Mending",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Greater Mending: Whosoever touches this item may reattach severed body parts while in contact."
+    },
+    {
+      "roll": "511-515",
+      "min": 511,
+      "max": 515,
+      "name": "Greater Vulnerability to Acid",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Greater Vulnerability to Acid: Whosoever touches this item takes 300% LP of damage from acid attacks while in contact."
+    },
+    {
+      "roll": "516",
+      "min": 516,
+      "max": 516,
+      "name": "Greater Vulnerability to Air",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Greater Vulnerability to Air: Whosoever touches this item takes 300% LP of damage from air attacks while in contact."
+    },
+    {
+      "roll": "517",
+      "min": 517,
+      "max": 517,
+      "name": "Greater Vulnerability to Armor",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Greater Vulnerability to Armor: Whosoever touches this item loses 30 CA while in contact."
+    },
+    {
+      "roll": "518",
+      "min": 518,
+      "max": 518,
+      "name": "Greater Vulnerability to Bases",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Greater Vulnerability to Bases: Whosoever touches this item takes 300% LP of damage from base attacks while in contact."
+    },
+    {
+      "roll": "519",
+      "min": 519,
+      "max": 519,
+      "name": "Greater Vulnerability to Cold",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Greater Vulnerability to Cold: Whosoever touches this item takes 300% LP of damage from cold attacks while in contact."
+    },
+    {
+      "roll": "520",
+      "min": 520,
+      "max": 520,
+      "name": "Greater Vulnerability to Discipline",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Greater Vulnerability to Discipline: Whosoever touches this item takes 300% LP of damage from any attacks from a randomly determined discipline while in contact."
+    },
+    {
+      "roll": "521",
+      "min": 521,
+      "max": 521,
+      "name": "Greater Vulnerability to Earth",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Greater Vulnerability to Earth: Whosoever touches this item takes 300% LP of damage from earth attacks while in contact."
+    },
+    {
+      "roll": "522",
+      "min": 522,
+      "max": 522,
+      "name": "Greater Vulnerability to Electricity",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Greater Vulnerability to Electricity: Whosoever touches Chapter 13: Magical Items this item takes 300% LP of damage from electrical attacks while in contact."
+    },
+    {
+      "roll": "523",
+      "min": 523,
+      "max": 523,
+      "name": "Greater Vulnerability to Ethicality",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Greater Vulnerability to Ethicality: Whosoever touches this item takes 300% LP of damage from attacks made by ethical creatures while in contact."
+    },
+    {
+      "roll": "524",
+      "min": 524,
+      "max": 524,
+      "name": "Greater Vulnerability to Fire",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Greater Vulnerability to Fire: Whosoever touches this item takes 300% LP of damage from fire attacks while in contact."
+    },
+    {
+      "roll": "525",
+      "min": 525,
+      "max": 525,
+      "name": "Greater Vulnerability to Immorality",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Greater Vulnerability to Immorality: Whosoever touches this item takes 300% LP of damage from attacks made by immoral creatures while in contact."
+    },
+    {
+      "roll": "526",
+      "min": 526,
+      "max": 526,
+      "name": "Greater Vulnerability to Morality",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Greater Vulnerability to Morality: Whosoever touches this item takes 300% LP of damage from attacks made by moral creatures while in contact."
+    },
+    {
+      "roll": "527",
+      "min": 527,
+      "max": 527,
+      "name": "Greater Vulnerability to Poison",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Greater Vulnerability to Poison: Whosoever touches this item takes 300% LP of damage from poisonous attacks while in contact."
+    },
+    {
+      "roll": "528",
+      "min": 528,
+      "max": 528,
+      "name": "Greater Vulnerability to Skill",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Greater Vulnerability to Skill: Whosoever touches this item suffers a penalty of - 30 to all skill checks while in contact."
+    },
+    {
+      "roll": "529",
+      "min": 529,
+      "max": 529,
+      "name": "Greater Vulnerability to Sonics",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Greater Vulnerability to Sonics: Whosoever touches this item takes 300% LP of damage from sonic attacks while in contact."
+    },
+    {
+      "roll": "530",
+      "min": 530,
+      "max": 530,
+      "name": "Greater Vulnerability to Unethicality",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Greater Vulnerability to Unethicality: Whosoever touches this item takes 300% LP of damage from attacks made by unethical creatures while in contact."
+    },
+    {
+      "roll": "531",
+      "min": 531,
+      "max": 531,
+      "name": "Greater Vulnerability to Weapon",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Greater Vulnerability to Weapon: Whosoever touches this item takes 300% LP of damage from attacks made by a randomly determined weapon."
+    },
+    {
+      "roll": "532",
+      "min": 532,
+      "max": 532,
+      "name": "Headless",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Headless: Whosoever touches this item appears to have a missing head while in contact. For more information, see the spell description."
+    },
+    {
+      "roll": "533-537",
+      "min": 533,
+      "max": 537,
+      "name": "Heal Dislocation or Fracture",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Heal Dislocation or Fracture: Whosoever touches this item has 1 dislocated socket or fractured bone healed."
+    },
+    {
+      "roll": "538-542",
+      "min": 538,
+      "max": 542,
+      "name": "Healing",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Healing: Whosoever touches this item recovers 2d8 LP of damage."
+    },
+    {
+      "roll": "543-600",
+      "min": 543,
+      "max": 600,
+      "name": "Hearing Voices",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Hearing Voices: Whosoever touches this item is 100% likely to hear the voice of a spirit. For more information, see the spell description."
+    },
+    {
+      "roll": "601",
+      "min": 601,
+      "max": 601,
+      "name": "Hover",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Hover: Whosoever touches this item is able to hover while in contact. The item is able to affect 2,000 pounds. For more information, see the spell description."
+    },
+    {
+      "roll": "602-603",
+      "min": 602,
+      "max": 603,
+      "name": "Immutable Wound",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Immutable Wound: Whosoever touches this item will never heal from the next wound received."
+    },
+    {
+      "roll": "604-605",
+      "min": 604,
+      "max": 605,
+      "name": "Internal Infestation",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Internal Infestation: Whosoever touches this item will become infested internally while in contact. The Aedile must randomly determine the internal area and species summoned. For more information, see the spell description."
+    },
+    {
+      "roll": "606-608",
+      "min": 606,
+      "max": 608,
+      "name": "Invincibility",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Invincibility: Whosoever touches this item becomes impervious to all attacks with 1 exception while in contact. The Aedile must determine the exception. For more information, see the spell description."
+    },
+    {
+      "roll": "609",
+      "min": 609,
+      "max": 609,
+      "name": "Invincibility to Acid",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Invincibility to Acid: Whosoever touches this item becomes impervious to all acid attacks while in contact."
+    },
+    {
+      "roll": "610",
+      "min": 610,
+      "max": 610,
+      "name": "Invincibility to Air",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Invincibility to Air: Whosoever touches this item becomes impervious to all air attacks while in contact."
+    },
+    {
+      "roll": "611",
+      "min": 611,
+      "max": 611,
+      "name": "Invincibility to Bases",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Invincibility to Bases: Whosoever touches this item becomes impervious to all base attacks while in contact."
+    },
+    {
+      "roll": "612",
+      "min": 612,
+      "max": 612,
+      "name": "Invincibility to Cold",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Invincibility to Cold: Whosoever touches this item becomes impervious to all cold attacks while in contact."
+    },
+    {
+      "roll": "613",
+      "min": 613,
+      "max": 613,
+      "name": "Invincibility to Earth",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Invincibility to Earth: Whosoever touches this item becomes impervious to all earth attacks while in contact."
+    },
+    {
+      "roll": "614",
+      "min": 614,
+      "max": 614,
+      "name": "Invincibility to Electricity",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Invincibility to Electricity: Whosoever touches this item becomes impervious to all electrical attacks while in contact."
+    },
+    {
+      "roll": "615",
+      "min": 615,
+      "max": 615,
+      "name": "Invincibility to Fire",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Invincibility to Fire: Whosoever touches this item becomes impervious to all fire attacks while in contact."
+    },
+    {
+      "roll": "616",
+      "min": 616,
+      "max": 616,
+      "name": "Invincibility to Gaze",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Invincibility to Gaze: Whosoever touches this item becomes impervious to all gaze attacks while in contact."
+    },
+    {
+      "roll": "617",
+      "min": 617,
+      "max": 617,
+      "name": "Invincibility to Poison",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Invincibility to Poison: Whosoever touches this item becomes impervious to all poisonous attacks while in contact."
+    },
+    {
+      "roll": "618",
+      "min": 618,
+      "max": 618,
+      "name": "Invincibility to Water",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Invincibility to Water: Whosoever touches this item becomes impervious to all water attacks while in contact."
+    },
+    {
+      "roll": "619",
+      "min": 619,
+      "max": 619,
+      "name": "Ionic Attack",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Ionic Attack: Whosoever touches this item suffers 1d10 LP of electrical damage."
+    },
+    {
+      "roll": "620-630",
+      "min": 620,
+      "max": 630,
+      "name": "Lesser Healing",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Lesser Healing: Whosoever touches this item recovers 1d10 LP of damage."
+    },
+    {
+      "roll": "631-700",
+      "min": 631,
+      "max": 700,
+      "name": "Lesser Mending",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Lesser Mending: Whosoever touches this item experiences Chapter 13: Magical Items the mending of broken bones."
+    },
+    {
+      "roll": "701-725",
+      "min": 701,
+      "max": 725,
+      "name": "Lesser Vulnerability to Acid",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Lesser Vulnerability to Acid: Whosoever touches this item takes 150% LP of damage from acid attacks while in contact."
+    },
+    {
+      "roll": "726-730",
+      "min": 726,
+      "max": 730,
+      "name": "Lesser Vulnerability to Air",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Lesser Vulnerability to Air: Whosoever touches this item takes 150% LP of damage from air attacks while in contact."
+    },
+    {
+      "roll": "731-735",
+      "min": 731,
+      "max": 735,
+      "name": "Lesser Vulnerability to Armor",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Lesser Vulnerability to Armor: Whosoever touches this item loses 50 CA while in contact."
+    },
+    {
+      "roll": "736-740",
+      "min": 736,
+      "max": 740,
+      "name": "Lesser Vulnerability to Bases",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Lesser Vulnerability to Bases: Whosoever touches this item takes 150% LP of damage from base attacks while in contact."
+    },
+    {
+      "roll": "741-742",
+      "min": 741,
+      "max": 742,
+      "name": "Lesser Vulnerability to Cold",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Lesser Vulnerability to Cold: Whosoever touches this item takes 150% LP of damage from cold attacks while in contact."
+    },
+    {
+      "roll": "743-747",
+      "min": 743,
+      "max": 747,
+      "name": "Lesser Vulnerability to Discipline",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Lesser Vulnerability to Discipline: Whosoever touches this item takes 150% LP of damage from any attacks from a randomly determined discipline while in contact."
+    },
+    {
+      "roll": "748-752",
+      "min": 748,
+      "max": 752,
+      "name": "Lesser Vulnerability to Earth",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Lesser Vulnerability to Earth: Whosoever touches this item takes 150% LP of damage from earth attacks while in contact."
+    },
+    {
+      "roll": "753-757",
+      "min": 753,
+      "max": 757,
+      "name": "Lesser Vulnerability to Electricity",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Lesser Vulnerability to Electricity: Whosoever touches this item takes 150% LP of damage from electrical attacks while in contact."
+    },
+    {
+      "roll": "758-762",
+      "min": 758,
+      "max": 762,
+      "name": "Lesser Vulnerability to Ethicality",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Lesser Vulnerability to Ethicality: Whosoever touches this item takes 150% LP of damage from attacks made by ethical creatures while in contact."
+    },
+    {
+      "roll": "763-767",
+      "min": 763,
+      "max": 767,
+      "name": "Lesser Vulnerability to Fire",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Lesser Vulnerability to Fire: Whosoever touches this item takes 150% LP of damage from fire attacks while in contact."
+    },
+    {
+      "roll": "768-782",
+      "min": 768,
+      "max": 782,
+      "name": "Lesser Vulnerability to Immorality",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Lesser Vulnerability to Immorality: Whosoever touches this item takes 150% LP of damage from attacks made by immoral creatures while in contact."
+    },
+    {
+      "roll": "783-787",
+      "min": 783,
+      "max": 787,
+      "name": "Lesser Vulnerability to Morality",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Lesser Vulnerability to Morality: Whosoever touches this item takes 150% LP of damage from attacks made by moral creatures while in contact."
+    },
+    {
+      "roll": "788-792",
+      "min": 788,
+      "max": 792,
+      "name": "Lesser Vulnerability to Poison",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Lesser Vulnerability to Poison: Whosoever touches this item takes 150% LP of damage from poisonous attacks while in contact."
+    },
+    {
+      "roll": "793-797",
+      "min": 793,
+      "max": 797,
+      "name": "Lesser Vulnerability to Skill",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Lesser Vulnerability to Skill: Whosoever touches this item suffers a penalty of - 20 to all skill checks while in contact."
+    },
+    {
+      "roll": "798-802",
+      "min": 798,
+      "max": 802,
+      "name": "Lesser Vulnerability to Sonics",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Lesser Vulnerability to Sonics: Whosoever touches this item takes 150% LP of damage from sonic attacks while in contact."
+    },
+    {
+      "roll": "803-804",
+      "min": 803,
+      "max": 804,
+      "name": "Lesser Vulnerability to Unethicality",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Lesser Vulnerability to Unethicality: Whosoever touches this item takes 150% LP of damage from attacks made by unethical creatures while in contact."
+    },
+    {
+      "roll": "805-809",
+      "min": 805,
+      "max": 809,
+      "name": "Lesser Vulnerability to Weapon",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Lesser Vulnerability to Weapon: Whosoever touches this item takes 150% LP of damage from attacks made by a randomly determined weapon."
+    },
+    {
+      "roll": "810-814",
+      "min": 810,
+      "max": 814,
+      "name": "Living Monstrosity",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Living Monstrosity: Any pregnant female who touches this item will give birth to a baby with a birth defect determined by the Aedile."
+    },
+    {
+      "roll": "815-818",
+      "min": 815,
+      "max": 818,
+      "name": "Martyrization",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Martyrization: Whosoever touches this item will become a martyr after death."
+    },
+    {
+      "roll": "819",
+      "min": 819,
+      "max": 819,
+      "name": "Myotomy",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Myotomy: Whosoever touches this item has a muscle split at the point of contact. For more information, see the spell description."
+    },
+    {
+      "roll": "820",
+      "min": 820,
+      "max": 820,
+      "name": "Near Death Experience",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Near Death Experience: Whosoever touches this item falls unconscious and sees a white light. For more information, see the spell description."
+    },
+    {
+      "roll": "821-822",
+      "min": 821,
+      "max": 822,
+      "name": "Nous",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Nous: Whosoever touches this item gains 2d100 Intuition while in contact. For more information, see the spell description."
+    },
+    {
+      "roll": "823",
+      "min": 823,
+      "max": 823,
+      "name": "Odium Theologicum",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Odium Theologicum: Whosoever touches this item is compelled to argue with irritation about religion while in contact."
+    },
+    {
+      "roll": "824",
+      "min": 824,
+      "max": 824,
+      "name": "Omniscience",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Omniscience: Whosoever touches this item knows everything: past, present, and future while in contact."
+    },
+    {
+      "roll": "825",
+      "min": 825,
+      "max": 825,
+      "name": "Once they are not touching the item anymore, they acquire 1d20 Random Mental Illnesses",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Once they are not touching the item anymore, they acquire 1d20 Random Mental Illnesses. For more information, see the spell description."
+    },
+    {
+      "roll": "826",
+      "min": 826,
+      "max": 826,
+      "name": "Ondontoloxia",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Ondontoloxia: Whosoever touches this item has their teeth rearranged at awkward angles and loses (1d100)% Facial Charisma."
+    },
+    {
+      "roll": "827-832",
+      "min": 827,
+      "max": 832,
+      "name": "Oophagous",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Oophagous: Whosoever touches this item has their digestive system mutated so that they can eat only eggs."
+    },
+    {
+      "roll": "833-837",
+      "min": 833,
+      "max": 837,
+      "name": "Ordained by God",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Ordained by God: Whosoever touches this item believes that the next event to occur was ordained by their god. For more information, see the spell description."
+    },
+    {
+      "roll": "838-842",
+      "min": 838,
+      "max": 842,
+      "name": "Oroanal",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Oroanal: Whosoever touches this item is changed forever such that either their anus or mouth becomes an oroanal orifice. For more information, see the spell description."
+    },
+    {
+      "roll": "843",
+      "min": 843,
+      "max": 843,
+      "name": "Palfrey",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Palfrey: Whosoever touches this item and reads aloud Chapter 13: Magical Items the inscribed chant conjures a horse as per the spell description."
+    },
+    {
+      "roll": "844",
+      "min": 844,
+      "max": 844,
+      "name": "Perpetual Bleeding",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Perpetual Bleeding: Whosoever touches this item will bleed eternally from the next wound suffered from which blood was drawn. The rate of bleeding is 1 LP/minute. For more information, see the spell description."
+    },
+    {
+      "roll": "845",
+      "min": 845,
+      "max": 845,
+      "name": "Perpetual Orgasm",
+      "adult": true,
+      "out_of_scope": false,
+      "effect": "Perpetual Orgasm: Whosoever touches this item will have an eternal orgasm, which will kill them. For more information, see the spell description."
+    },
+    {
+      "roll": "846",
+      "min": 846,
+      "max": 846,
+      "name": "Perpetual Slumber",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Perpetual Slumber: Whosoever touches this item will sleep forever and cannot be awakened. Pestilential Host: Whosoever touches this item becomes contagious and spreads fever and plague while in contact. All creatures that come within a radius of 1d100 feet must pass a Health sub-ability check at TH (3d10) to avoid fever and plague. For more information, see the spell description."
+    },
+    {
+      "roll": "847",
+      "min": 847,
+      "max": 847,
+      "name": "Prognathism",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Prognathism: Whosoever touches this item experiences a change in their facial bones so that the lower face extends 1d4 inches farther forward than the upper face. For more information, see the spell description."
+    },
+    {
+      "roll": "848-852",
+      "min": 848,
+      "max": 852,
+      "name": "Protection from Acid",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Protection from Acid: Whosoever touches this item takes only 50% damage from acid attacks while in contact."
+    },
+    {
+      "roll": "853-857",
+      "min": 853,
+      "max": 857,
+      "name": "Protection from Air",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Protection from Air: Whosoever touches this item takes only 50% damage from air attacks while in contact."
+    },
+    {
+      "roll": "858-862",
+      "min": 858,
+      "max": 862,
+      "name": "Protection from Bases",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Protection from Bases: Whosoever touches this item takes only 50% damage from base attacks while in contact."
+    },
+    {
+      "roll": "863-865",
+      "min": 863,
+      "max": 865,
+      "name": "Protection from Cholerics",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Protection from Cholerics: Whosoever touches this item takes only 50% damage from attacks made by predominantly choleric characters while in contact."
+    },
+    {
+      "roll": "866-870",
+      "min": 866,
+      "max": 870,
+      "name": "Protection from Cold",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Protection from Cold: Whosoever touches this item takes only 50% damage from cold attacks while in contact."
+    },
+    {
+      "roll": "871-875",
+      "min": 871,
+      "max": 875,
+      "name": "Protection from Discipline",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Protection from Discipline: Whosoever touches this item is protected from spells from a randomly determined discipline while in contact. For more information, see the spell description."
+    },
+    {
+      "roll": "876-880",
+      "min": 876,
+      "max": 880,
+      "name": "Protection from Earth",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Protection from Earth: Whosoever touches this item takes only 50% damage from earth attacks while in contact."
+    },
+    {
+      "roll": "881-885",
+      "min": 881,
+      "max": 885,
+      "name": "Protection from Electricity",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Protection from Electricity: Whosoever touches this item takes only 50% damage from electrical attacks while in contact."
+    },
+    {
+      "roll": "886-890",
+      "min": 886,
+      "max": 890,
+      "name": "Protection from Ethicality",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Protection from Ethicality: Whosoever touches this item takes only 50% damage from attacks made by ethical characters while in contact."
+    },
+    {
+      "roll": "891-895",
+      "min": 891,
+      "max": 895,
+      "name": "Protection from Fire",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Protection from Fire: Whosoever touches this item takes only 50% damage from fire attacks while in contact."
+    },
+    {
+      "roll": "896-900",
+      "min": 896,
+      "max": 900,
+      "name": "Protection from Gaze",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Protection from Gaze: Whosoever touches this item takes only 50% damage from gaze attacks while in contact. For more information, see the spell description."
+    },
+    {
+      "roll": "901-905",
+      "min": 901,
+      "max": 905,
+      "name": "Protection from Immorality",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Protection from Immorality: Whosoever touches this item takes only 50% damage from attacks made by immoral characters while in contact."
+    },
+    {
+      "roll": "906-910",
+      "min": 906,
+      "max": 910,
+      "name": "Protection from Melancholics",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Protection from Melancholics: Whosoever touches this item takes only 50% damage from attacks made by predominantly melancholic characters while in contact."
+    },
+    {
+      "roll": "911-915",
+      "min": 911,
+      "max": 915,
+      "name": "Protection from Morality",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Protection from Morality: Whosoever touches this item takes only 50% damage from attacks made by moral characters while in contact."
+    },
+    {
+      "roll": "916-920",
+      "min": 916,
+      "max": 920,
+      "name": "Protection from Phlegmatics",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Protection from Phlegmatics: Whosoever touches this item takes only 50% damage from attacks made by predominantly phlegmatic characters while in contact."
+    },
+    {
+      "roll": "921-925",
+      "min": 921,
+      "max": 925,
+      "name": "Protection from Physical Harm",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Protection from Physical Harm: Whosoever touches this item takes only 50% damage from physical attacks while in contact."
+    },
+    {
+      "roll": "926-930",
+      "min": 926,
+      "max": 930,
+      "name": "Protection from Poison",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Protection from Poison: Whosoever touches this item takes only 50% damage from poisonous attacks while in contact."
+    },
+    {
+      "roll": "931-935",
+      "min": 931,
+      "max": 935,
+      "name": "Protection from Sanguines",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Protection from Sanguines: Whosoever touches this item takes only 50% damage from attacks made by predominantly sanguine characters while in contact."
+    },
+    {
+      "roll": "936-940",
+      "min": 936,
+      "max": 940,
+      "name": "Protection from Sonics",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Protection from Sonics: Whosoever touches this item takes only 50% damage from sonic attacks while in contact."
+    },
+    {
+      "roll": "941-942",
+      "min": 941,
+      "max": 942,
+      "name": "Protection from Unethicality",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Protection from Unethicality: Whosoever touches this item takes only 50% damage from attacks made by unethical characters while in contact."
+    },
+    {
+      "roll": "943-947",
+      "min": 943,
+      "max": 947,
+      "name": "Protection from Water",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Protection from Water: Whosoever touches this item takes only 50% damage from water attacks while in contact."
+    },
+    {
+      "roll": "948-952",
+      "min": 948,
+      "max": 952,
+      "name": "Puddle of Crud",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Puddle of Crud: Whosoever touches this item and Chapter 13: Magical Items reads aloud the inscribed chant conjures a puddle 20 feet in diameter that will slow character Sprint speed by 50% if a Balance skill check is failed at TH 21."
+    },
+    {
+      "roll": "953",
+      "min": 953,
+      "max": 953,
+      "name": "Raise Prowess",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Raise Prowess: Whosoever touches this item gains 25 points to the following sub-abilities while in contact: Physical Fitness, Strength, Hand-Eye Coordination, Agility, Reaction Speed, Drive, and Common Sense."
+    },
+    {
+      "roll": "954-959",
+      "min": 954,
+      "max": 959,
+      "name": "Re-animation",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Re-animation: Whosoever touches this item may touch a corpse and make it undead if Immutability was cast on the item. Before death, the dead creature must have had 160 LP or fewer. Whosoever touches this item will not be able to influence the undead. For more information, see the spell description."
+    },
+    {
+      "roll": "960-969",
+      "min": 960,
+      "max": 969,
+      "name": "Regeneration",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Regeneration: Whosoever touches this item will heal 1 LP/minute from wounds. For more information, see the spell description."
+    },
+    {
+      "roll": "970",
+      "min": 970,
+      "max": 970,
+      "name": "Rot",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Rot: Whosoever touches this item has their skin rot and weaken while in contact. For more information, see the spell description."
+    },
+    {
+      "roll": "971-975",
+      "min": 971,
+      "max": 975,
+      "name": "Sanitize Food/Beverage",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Sanitize Food/Beverage: Whosoever touches this item may sanitize food or beverage by touching them with the item."
+    },
+    {
+      "roll": "976-980",
+      "min": 976,
+      "max": 980,
+      "name": "Stronger than Before",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Stronger than Before: Whosoever touches this item to the stub where a limb was hacked off will observe 2 new limbs grow in its place."
+    },
+    {
+      "roll": "981-985",
+      "min": 981,
+      "max": 985,
+      "name": "Teleportation",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Teleportation: Whosoever touches this item and reads aloud the inscription is transported instantly to a place envisioned by the creator of the item upon its creation. The item is able to teleport 50 LP or less."
+    },
+    {
+      "roll": "986",
+      "min": 986,
+      "max": 986,
+      "name": "For more information, see the spell description",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "For more information, see the spell description."
+    },
+    {
+      "roll": "987-988",
+      "min": 987,
+      "max": 988,
+      "name": "Varicose Veins",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Varicose Veins: Whosoever touches this item gets numerous small veins near the surface of their skin and visible by others while in contact. For more information, see the spell description."
+    },
+    {
+      "roll": "989",
+      "min": 989,
+      "max": 989,
+      "name": "Walk on Water",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Walk on Water: Whosoever touches this item is able to Walk on Water without sinking if they weigh less than 200 pounds while in contact."
+    },
+    {
+      "roll": "991-995",
+      "min": 991,
+      "max": 995,
+      "name": "Wet Dream",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Wet Dream: Whosoever touches this item to a sleeping creature will cause that creature to have a sexual dream while in contact. For more information, see the spell description."
+    },
+    {
+      "roll": "996-1000",
+      "min": 996,
+      "max": 1000,
+      "name": "Wooden Carapace",
+      "adult": false,
+      "out_of_scope": false,
+      "effect": "Wooden Carapace: Whosoever touches this item experiences a magical hardening of their skin that grants a bonus of 5 CA while in contact."
+    }
+  ],
+  "ordinary_effects_erratum": "Corebook p. 714 omits roll 990 between 989 (Walk on Water) and 991-995 (Wet Dream).",
+  "rarity_erratum": "Corebook p. 706 text states 1d1000 before a 3-30 (3d10) rarity table.",
+  "rarity_table": [
+    {
+      "roll": "3-26",
+      "min": 3,
+      "max": 26,
+      "rarity": "ordinary",
+      "effect_count": 1
+    },
+    {
+      "roll": "27",
+      "min": 27,
+      "max": 27,
+      "rarity": "ordinary",
+      "effect_count": 2
+    },
+    {
+      "roll": "28",
+      "min": 28,
+      "max": 28,
+      "rarity": "ordinary",
+      "effect_count": 3
+    },
+    {
+      "roll": "29",
+      "min": 29,
+      "max": 29,
+      "rarity": "ordinary",
+      "effect_count": 4
+    },
+    {
+      "roll": "30",
+      "min": 30,
+      "max": 30,
+      "rarity": "extraordinary",
+      "effect_count": null
+    }
+  ]
+}

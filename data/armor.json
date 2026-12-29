@@ -1,0 +1,1772 @@
+{
+  "armor_arming_cap": {
+    "price_sp": 10,
+    "weight": null,
+    "armor_bonus": {
+      "brawling": 1,
+      "hacking": null,
+      "pounding": null,
+      "stabbing": null
+    },
+    "agility": 0,
+    "hide": 0,
+    "silence": 0,
+    "integrity_points": 2,
+    "source_page": 456,
+    "metal_composition": {
+      "status": "none",
+      "metals": [],
+      "source_page": 458
+    },
+    "penetration_tier": "light"
+  },
+  "armor_articulated_arms": {
+    "price_sp": 1800,
+    "weight": 2,
+    "armor_bonus": {
+      "brawling": 20,
+      "hacking": 15,
+      "pounding": 15,
+      "stabbing": 15
+    },
+    "agility": -1,
+    "hide": -2,
+    "silence": -2,
+    "integrity_points": 20,
+    "source_page": 456,
+    "coverage_per_side": [
+      "upper_arm",
+      "lower_arm"
+    ],
+    "coverage_page": 458,
+    "metal_composition": {
+      "status": "unspecified",
+      "metals": [],
+      "source_page": 458
+    },
+    "penetration_tier": "heavy"
+  },
+  "armor_articulated_legs": {
+    "price_sp": 6500,
+    "weight": 12,
+    "armor_bonus": {
+      "brawling": 20,
+      "hacking": 15,
+      "pounding": 15,
+      "stabbing": 15
+    },
+    "agility": -2,
+    "hide": -2,
+    "silence": -3,
+    "integrity_points": 20,
+    "source_page": 456,
+    "coverage_per_side": [
+      "upper_leg",
+      "lower_leg"
+    ],
+    "coverage_page": 458,
+    "metal_composition": {
+      "status": "unspecified",
+      "metals": [],
+      "source_page": 458
+    },
+    "penetration_tier": "heavy"
+  },
+  "armor_banded_mail": {
+    "price_sp": 5000,
+    "weight": 50,
+    "armor_bonus": {
+      "brawling": 15,
+      "hacking": 10,
+      "pounding": 10,
+      "stabbing": 10
+    },
+    "agility": -4,
+    "hide": -6,
+    "silence": -8,
+    "integrity_points": 10,
+    "source_page": 456,
+    "coverage": [
+      "left_upper_arm",
+      "right_upper_arm",
+      "left_upper_leg",
+      "right_upper_leg",
+      "upper_torso",
+      "lower_torso",
+      "groin"
+    ],
+    "coverage_page": 458,
+    "metal_composition": {
+      "status": "composite",
+      "metals": [],
+      "source_page": 458
+    },
+    "penetration_tier": "medium"
+  },
+  "armor_boots_calf": {
+    "price_sp": 20,
+    "weight": 3,
+    "armor_bonus": {
+      "brawling": 10,
+      "hacking": 5,
+      "pounding": 5,
+      "stabbing": 5
+    },
+    "agility": 0,
+    "hide": 0,
+    "silence": 0,
+    "integrity_points": 3,
+    "source_page": 456,
+    "coverage": [
+      "left_foot",
+      "right_foot",
+      "left_lower_leg",
+      "right_lower_leg"
+    ],
+    "coverage_page": 407,
+    "metal_composition": {
+      "status": "none",
+      "metals": [],
+      "source_page": 407
+    },
+    "penetration_tier": "light"
+  },
+  "armor_boots_knee": {
+    "price_sp": 30,
+    "weight": 4,
+    "armor_bonus": {
+      "brawling": 10,
+      "hacking": 5,
+      "pounding": 5,
+      "stabbing": 5
+    },
+    "agility": 0,
+    "hide": 0,
+    "silence": 0,
+    "integrity_points": 4,
+    "source_page": 456,
+    "coverage": [
+      "left_foot",
+      "right_foot",
+      "left_lower_leg",
+      "right_lower_leg"
+    ],
+    "coverage_page": 406,
+    "metal_composition": {
+      "status": "none",
+      "metals": [],
+      "source_page": 406
+    },
+    "penetration_tier": "light"
+  },
+  "armor_boots_thigh": {
+    "price_sp": 40,
+    "weight": 5,
+    "armor_bonus": {
+      "brawling": 10,
+      "hacking": 5,
+      "pounding": 5,
+      "stabbing": 5
+    },
+    "agility": 0,
+    "hide": 0,
+    "silence": 0,
+    "integrity_points": 5,
+    "source_page": 456,
+    "coverage": [
+      "left_foot",
+      "right_foot",
+      "left_lower_leg",
+      "right_lower_leg",
+      "left_upper_leg",
+      "right_upper_leg"
+    ],
+    "coverage_page": 406,
+    "metal_composition": {
+      "status": "none",
+      "metals": [],
+      "source_page": 406
+    },
+    "penetration_tier": "light"
+  },
+  "armor_bracers_leather": {
+    "price_sp": 10,
+    "weight": null,
+    "armor_bonus": {
+      "brawling": 10,
+      "hacking": 5,
+      "pounding": 5,
+      "stabbing": 5
+    },
+    "agility": 0,
+    "hide": 0,
+    "silence": 0,
+    "integrity_points": 4,
+    "source_page": 456,
+    "metal_composition": {
+      "status": "none",
+      "metals": [],
+      "source_page": 458
+    },
+    "penetration_tier": "light"
+  },
+  "armor_bracers_steel": {
+    "price_sp": 30,
+    "weight": 1,
+    "armor_bonus": {
+      "brawling": 18,
+      "hacking": 14,
+      "pounding": 14,
+      "stabbing": 14
+    },
+    "agility": 0,
+    "hide": -2,
+    "silence": 0,
+    "integrity_points": 8,
+    "source_page": 456,
+    "coverage_per_side": [
+      "lower_arm"
+    ],
+    "coverage_page": 458,
+    "metal_composition": {
+      "status": "pure",
+      "metals": [
+        "carbon_steel"
+      ],
+      "source_page": 458
+    },
+    "penetration_tier": "heavy"
+  },
+  "armor_breastplate_backplate": {
+    "price_sp": 4500,
+    "weight": 9,
+    "armor_bonus": {
+      "brawling": 20,
+      "hacking": 15,
+      "pounding": 15,
+      "stabbing": 15
+    },
+    "agility": -2,
+    "hide": -3,
+    "silence": -2,
+    "integrity_points": 25,
+    "source_page": 456,
+    "metal_composition": {
+      "status": "unspecified",
+      "metals": [],
+      "source_page": 458
+    },
+    "penetration_tier": "heavy"
+  },
+  "armor_brigandine": {
+    "price_sp": 200,
+    "weight": 25,
+    "armor_bonus": {
+      "brawling": 12,
+      "hacking": 10,
+      "pounding": 10,
+      "stabbing": 10
+    },
+    "agility": -6,
+    "hide": 0,
+    "silence": -2,
+    "integrity_points": 20,
+    "source_page": 456,
+    "coverage": [
+      "left_upper_arm",
+      "right_upper_arm",
+      "left_upper_leg",
+      "right_upper_leg",
+      "upper_torso",
+      "lower_torso",
+      "groin"
+    ],
+    "coverage_page": 459,
+    "metal_composition": {
+      "status": "composite",
+      "metals": [],
+      "source_page": 459
+    },
+    "penetration_tier": "medium"
+  },
+  "armor_buckler_steel": {
+    "price_sp": 40,
+    "weight": 3,
+    "armor_bonus": {
+      "brawling": 20,
+      "hacking": 15,
+      "pounding": 15,
+      "stabbing": 15
+    },
+    "agility": -1,
+    "hide": -3,
+    "silence": 0,
+    "integrity_points": 15,
+    "source_page": 457,
+    "shield_coverage_per_side": [
+      "lower_arm"
+    ],
+    "shield_coverage": [],
+    "coverage_page": 459,
+    "metal_composition": {
+      "status": "pure",
+      "metals": [
+        "carbon_steel"
+      ],
+      "source_page": 459
+    },
+    "penetration_tier": null
+  },
+  "armor_buckler_wood": {
+    "price_sp": 20,
+    "weight": 2,
+    "armor_bonus": {
+      "brawling": 15,
+      "hacking": 10,
+      "pounding": 10,
+      "stabbing": 10
+    },
+    "agility": -1,
+    "hide": 0,
+    "silence": 0,
+    "integrity_points": 5,
+    "source_page": 457,
+    "shield_coverage_per_side": [
+      "lower_arm"
+    ],
+    "shield_coverage": [],
+    "coverage_page": 459,
+    "metal_composition": {
+      "status": "none",
+      "metals": [],
+      "source_page": 459
+    },
+    "penetration_tier": null
+  },
+  "armor_chainmail_breastplate": {
+    "price_sp": 6500,
+    "weight": 49,
+    "armor_bonus": null,
+    "integrity_points": null,
+    "agility": -5,
+    "hide": -9,
+    "silence": -13,
+    "source_page": 457,
+    "description_page": 461,
+    "component_note": "chainmail_breastplate",
+    "metal_composition": {
+      "status": "composite",
+      "metals": [
+        "carbon_steel"
+      ],
+      "source_page": 461
+    },
+    "penetration_tier": "heavy"
+  },
+  "armor_chainmail_chausses_4": {
+    "price_sp": 500,
+    "weight": 13,
+    "armor_bonus": {
+      "brawling": 12,
+      "hacking": 10,
+      "pounding": 8,
+      "stabbing": 8
+    },
+    "agility": -1,
+    "hide": -3,
+    "silence": -4,
+    "integrity_points": 5,
+    "source_page": 456,
+    "coverage": [
+      "left_foot",
+      "right_foot",
+      "left_lower_leg",
+      "right_lower_leg",
+      "left_upper_leg",
+      "right_upper_leg"
+    ],
+    "coverage_page": 459,
+    "metal_composition": {
+      "status": "pure",
+      "metals": [
+        "carbon_steel"
+      ],
+      "source_page": 459
+    },
+    "penetration_tier": "medium"
+  },
+  "armor_chainmail_chausses_6": {
+    "price_sp": 750,
+    "weight": 19,
+    "armor_bonus": {
+      "brawling": 18,
+      "hacking": 12,
+      "pounding": 10,
+      "stabbing": 10
+    },
+    "agility": -2,
+    "hide": -3,
+    "silence": -4,
+    "integrity_points": 8,
+    "source_page": 456,
+    "coverage": [
+      "left_foot",
+      "right_foot",
+      "left_lower_leg",
+      "right_lower_leg",
+      "left_upper_leg",
+      "right_upper_leg"
+    ],
+    "coverage_page": 460,
+    "metal_composition": {
+      "status": "pure",
+      "metals": [
+        "carbon_steel"
+      ],
+      "source_page": 460
+    },
+    "penetration_tier": "medium"
+  },
+  "armor_chainmail_coif_4": {
+    "price_sp": 200,
+    "weight": 5,
+    "armor_bonus": {
+      "brawling": 12,
+      "hacking": 10,
+      "pounding": 8,
+      "stabbing": 8
+    },
+    "face_bonus": {
+      "brawling": null,
+      "hacking": null,
+      "pounding": null,
+      "stabbing": null
+    },
+    "agility": 0,
+    "hide": -2,
+    "silence": -3,
+    "integrity_points": 5,
+    "source_page": 456,
+    "metal_composition": {
+      "status": "pure",
+      "metals": [
+        "carbon_steel"
+      ],
+      "source_page": 459
+    },
+    "penetration_tier": "medium"
+  },
+  "armor_chainmail_coif_6": {
+    "price_sp": 300,
+    "weight": 8,
+    "armor_bonus": {
+      "brawling": 18,
+      "hacking": 12,
+      "pounding": 10,
+      "stabbing": 10
+    },
+    "face_bonus": {
+      "brawling": null,
+      "hacking": null,
+      "pounding": null,
+      "stabbing": null
+    },
+    "agility": 0,
+    "hide": -2,
+    "silence": -3,
+    "integrity_points": 8,
+    "source_page": 456,
+    "metal_composition": {
+      "status": "pure",
+      "metals": [
+        "carbon_steel"
+      ],
+      "source_page": 460
+    },
+    "penetration_tier": "medium"
+  },
+  "armor_chainmail_hauberk_4": {
+    "price_sp": 1000,
+    "weight": 30,
+    "armor_bonus": {
+      "brawling": 12,
+      "hacking": 10,
+      "pounding": 8,
+      "stabbing": 8
+    },
+    "agility": -2,
+    "hide": -3,
+    "silence": -4,
+    "integrity_points": 10,
+    "source_page": 456,
+    "coverage": [
+      "left_upper_arm",
+      "right_upper_arm",
+      "left_upper_leg",
+      "right_upper_leg",
+      "upper_torso",
+      "lower_torso",
+      "groin"
+    ],
+    "coverage_page": 460,
+    "metal_composition": {
+      "status": "pure",
+      "metals": [
+        "carbon_steel"
+      ],
+      "source_page": 460
+    },
+    "penetration_tier": "medium"
+  },
+  "armor_chainmail_hauberk_6": {
+    "price_sp": 1500,
+    "weight": 45,
+    "armor_bonus": {
+      "brawling": 18,
+      "hacking": 12,
+      "pounding": 10,
+      "stabbing": 10
+    },
+    "agility": -3,
+    "hide": -3,
+    "silence": -4,
+    "integrity_points": 15,
+    "source_page": 456,
+    "coverage": [
+      "left_upper_arm",
+      "right_upper_arm",
+      "left_upper_leg",
+      "right_upper_leg",
+      "upper_torso",
+      "lower_torso",
+      "groin"
+    ],
+    "coverage_page": 460,
+    "metal_composition": {
+      "status": "pure",
+      "metals": [
+        "carbon_steel"
+      ],
+      "source_page": 460
+    },
+    "penetration_tier": "medium"
+  },
+  "armor_chainmail_suit_4": {
+    "price_sp": 2000,
+    "weight": 52,
+    "armor_bonus": null,
+    "integrity_points": null,
+    "agility": -3,
+    "hide": -8,
+    "silence": -12,
+    "source_page": 457,
+    "description_page": 460,
+    "component_note": "chainmail_suit_4",
+    "metal_composition": {
+      "status": "composite",
+      "metals": [
+        "carbon_steel"
+      ],
+      "source_page": 460
+    },
+    "penetration_tier": "medium"
+  },
+  "armor_chainmail_suit_6": {
+    "price_sp": 3000,
+    "weight": 78,
+    "armor_bonus": null,
+    "integrity_points": null,
+    "agility": -5,
+    "hide": -8,
+    "silence": -12,
+    "source_page": 457,
+    "description_page": 460,
+    "component_note": "chainmail_suit_6",
+    "metal_composition": {
+      "status": "composite",
+      "metals": [
+        "carbon_steel"
+      ],
+      "source_page": 460
+    },
+    "penetration_tier": "medium"
+  },
+  "armor_clothing": {
+    "price_sp": 20,
+    "weight": 3,
+    "armor_bonus": {
+      "brawling": 1,
+      "hacking": 0,
+      "pounding": 0,
+      "stabbing": 0
+    },
+    "agility": 0,
+    "hide": 0,
+    "silence": -1,
+    "integrity_points": 2,
+    "source_page": 456,
+    "metal_composition": {
+      "status": "none",
+      "metals": [],
+      "source_page": 461
+    },
+    "penetration_tier": "light"
+  },
+  "armor_gambeson": {
+    "price_sp": 10,
+    "weight": 2,
+    "armor_bonus": {
+      "brawling": 3,
+      "hacking": 3,
+      "pounding": 2,
+      "stabbing": 2
+    },
+    "agility": 0,
+    "hide": 0,
+    "silence": -1,
+    "integrity_points": 5,
+    "source_page": 456,
+    "coverage": [
+      "left_upper_arm",
+      "right_upper_arm",
+      "upper_torso",
+      "lower_torso",
+      "groin"
+    ],
+    "coverage_page": 461,
+    "metal_composition": {
+      "status": "none",
+      "metals": [],
+      "source_page": 461
+    },
+    "penetration_tier": "light"
+  },
+  "armor_gauntlets_bell_cuffed": {
+    "price_sp": 1000,
+    "weight": 1,
+    "armor_bonus": {
+      "brawling": 20,
+      "hacking": 15,
+      "pounding": 15,
+      "stabbing": 15
+    },
+    "agility": 0,
+    "hide": -1,
+    "silence": -2,
+    "integrity_points": 10,
+    "source_page": 456,
+    "hand_eye_penalty": -10,
+    "coverage_per_side": [
+      "hand"
+    ],
+    "coverage_page": 461,
+    "metal_composition": {
+      "status": "unspecified",
+      "metals": [],
+      "source_page": 461
+    },
+    "penetration_tier": "heavy"
+  },
+  "armor_gauntlets_clamshell": {
+    "price_sp": 700,
+    "weight": 1,
+    "armor_bonus": {
+      "brawling": 20,
+      "hacking": 15,
+      "pounding": 15,
+      "stabbing": 15
+    },
+    "agility": 0,
+    "hide": -1,
+    "silence": -2,
+    "integrity_points": 15,
+    "source_page": 456,
+    "hand_eye_penalty": -15,
+    "coverage_per_side": [
+      "hand"
+    ],
+    "coverage_page": 461,
+    "metal_composition": {
+      "status": "unspecified",
+      "metals": [],
+      "source_page": 461
+    },
+    "penetration_tier": "heavy"
+  },
+  "armor_gloves_leather": {
+    "price_sp": 10,
+    "weight": 1,
+    "armor_bonus": {
+      "brawling": 10,
+      "hacking": 5,
+      "pounding": 5,
+      "stabbing": 5
+    },
+    "agility": 0,
+    "hide": 0,
+    "silence": 0,
+    "integrity_points": 3,
+    "source_page": 456,
+    "metal_composition": {
+      "status": "none",
+      "metals": [],
+      "source_page": 410
+    },
+    "penetration_tier": "light"
+  },
+  "armor_gorget": {
+    "price_sp": 900,
+    "weight": 1,
+    "armor_bonus": {
+      "brawling": 2,
+      "hacking": 1,
+      "pounding": 1,
+      "stabbing": 1
+    },
+    "agility": 0,
+    "hide": -1,
+    "silence": -3,
+    "integrity_points": 15,
+    "source_page": 456,
+    "metal_composition": {
+      "status": "unspecified",
+      "metals": [],
+      "source_page": 461
+    },
+    "penetration_tier": "heavy"
+  },
+  "armor_greaves": {
+    "price_sp": 1800,
+    "weight": 3,
+    "armor_bonus": {
+      "brawling": 18,
+      "hacking": 14,
+      "pounding": 14,
+      "stabbing": 14
+    },
+    "agility": 0,
+    "hide": -1,
+    "silence": -1,
+    "integrity_points": 20,
+    "source_page": 456,
+    "coverage_per_side": [
+      "lower_leg"
+    ],
+    "coverage_page": 461,
+    "metal_composition": {
+      "status": "unspecified",
+      "metals": [],
+      "source_page": 461
+    },
+    "penetration_tier": "heavy"
+  },
+  "armor_helm_conical": {
+    "price_sp": 100,
+    "weight": 2,
+    "armor_bonus": {
+      "brawling": 10,
+      "hacking": 5,
+      "pounding": 5,
+      "stabbing": 10
+    },
+    "face_bonus": {
+      "brawling": null,
+      "hacking": null,
+      "pounding": null,
+      "stabbing": null
+    },
+    "agility": 0,
+    "hide": -1,
+    "silence": 0,
+    "integrity_points": 10,
+    "source_page": 456,
+    "metal_composition": {
+      "status": "pure",
+      "metals": [
+        "carbon_steel"
+      ],
+      "source_page": 462
+    },
+    "penetration_tier": null
+  },
+  "armor_helm_conical_cheek": {
+    "price_sp": 150,
+    "weight": 2,
+    "armor_bonus": {
+      "brawling": 10,
+      "hacking": 5,
+      "pounding": 5,
+      "stabbing": 10
+    },
+    "face_bonus": {
+      "brawling": 3,
+      "hacking": 2,
+      "pounding": 2,
+      "stabbing": 2
+    },
+    "agility": 0,
+    "hide": -1,
+    "silence": 0,
+    "integrity_points": 10,
+    "source_page": 456,
+    "metal_composition": {
+      "status": "pure",
+      "metals": [
+        "carbon_steel"
+      ],
+      "source_page": 462
+    },
+    "penetration_tier": null
+  },
+  "armor_helm_conical_face": {
+    "price_sp": 150,
+    "weight": 2,
+    "armor_bonus": {
+      "brawling": 10,
+      "hacking": 5,
+      "pounding": 5,
+      "stabbing": 10
+    },
+    "face_bonus": {
+      "brawling": 3,
+      "hacking": 2,
+      "pounding": 2,
+      "stabbing": 2
+    },
+    "agility": 0,
+    "hide": -1,
+    "silence": 0,
+    "integrity_points": 10,
+    "source_page": 456,
+    "metal_composition": {
+      "status": "pure",
+      "metals": [
+        "carbon_steel"
+      ],
+      "source_page": 462
+    },
+    "penetration_tier": null
+  },
+  "armor_helm_conical_nasal": {
+    "price_sp": 125,
+    "weight": 2,
+    "armor_bonus": {
+      "brawling": 10,
+      "hacking": 5,
+      "pounding": 5,
+      "stabbing": 10
+    },
+    "face_bonus": {
+      "brawling": 1,
+      "hacking": 1,
+      "pounding": 1,
+      "stabbing": null
+    },
+    "agility": 0,
+    "hide": -1,
+    "silence": 0,
+    "integrity_points": 10,
+    "source_page": 456,
+    "metal_composition": {
+      "status": "pure",
+      "metals": [
+        "carbon_steel"
+      ],
+      "source_page": 462
+    },
+    "penetration_tier": null
+  },
+  "armor_helm_gladiatorial": {
+    "price_sp": 600,
+    "weight": 4,
+    "armor_bonus": {
+      "brawling": 20,
+      "hacking": 13,
+      "pounding": 10,
+      "stabbing": 15
+    },
+    "face_bonus": {
+      "brawling": 20,
+      "hacking": 13,
+      "pounding": 10,
+      "stabbing": 15
+    },
+    "agility": -1,
+    "hide": -2,
+    "silence": -1,
+    "integrity_points": 20,
+    "source_page": 456,
+    "vision_sound_penalty": -10,
+    "metal_composition": {
+      "status": "pure",
+      "metals": [
+        "bronze"
+      ],
+      "source_page": 462
+    },
+    "penetration_tier": "heavy"
+  },
+  "armor_helm_great": {
+    "price_sp": 500,
+    "weight": 3,
+    "armor_bonus": {
+      "brawling": 20,
+      "hacking": 15,
+      "pounding": 15,
+      "stabbing": 15
+    },
+    "face_bonus": {
+      "brawling": 20,
+      "hacking": 15,
+      "pounding": 15,
+      "stabbing": 15
+    },
+    "agility": -1,
+    "hide": -2,
+    "silence": -1,
+    "integrity_points": 25,
+    "source_page": 456,
+    "vision_sound_penalty": -10,
+    "metal_composition": {
+      "status": "unspecified",
+      "metals": [],
+      "source_page": 463
+    },
+    "penetration_tier": "heavy"
+  },
+  "armor_helm_ribbed": {
+    "price_sp": 50,
+    "weight": 2,
+    "armor_bonus": {
+      "brawling": 7,
+      "hacking": 5,
+      "pounding": 5,
+      "stabbing": 3
+    },
+    "face_bonus": {
+      "brawling": null,
+      "hacking": null,
+      "pounding": null,
+      "stabbing": null
+    },
+    "agility": 0,
+    "hide": -1,
+    "silence": 0,
+    "integrity_points": 5,
+    "source_page": 456,
+    "metal_composition": {
+      "status": "composite",
+      "metals": [],
+      "source_page": 463
+    },
+    "penetration_tier": null
+  },
+  "armor_helm_spangen_cheek": {
+    "price_sp": 200,
+    "weight": 2,
+    "armor_bonus": {
+      "brawling": 10,
+      "hacking": 5,
+      "pounding": 5,
+      "stabbing": 10
+    },
+    "face_bonus": {
+      "brawling": 3,
+      "hacking": 2,
+      "pounding": 2,
+      "stabbing": 2
+    },
+    "agility": 0,
+    "hide": -1,
+    "silence": 0,
+    "integrity_points": 15,
+    "source_page": 456,
+    "metal_composition": {
+      "status": "pure",
+      "metals": [
+        "carbon_steel"
+      ],
+      "source_page": 463
+    },
+    "penetration_tier": null
+  },
+  "armor_helm_spangen_face": {
+    "price_sp": 200,
+    "weight": 2,
+    "armor_bonus": {
+      "brawling": 10,
+      "hacking": 5,
+      "pounding": 5,
+      "stabbing": 10
+    },
+    "face_bonus": {
+      "brawling": 3,
+      "hacking": 2,
+      "pounding": 2,
+      "stabbing": 2
+    },
+    "agility": 0,
+    "hide": -1,
+    "silence": 0,
+    "integrity_points": 15,
+    "source_page": 456,
+    "metal_composition": {
+      "status": "pure",
+      "metals": [
+        "carbon_steel"
+      ],
+      "source_page": 463
+    },
+    "penetration_tier": null
+  },
+  "armor_helm_spangen_nasal": {
+    "price_sp": 175,
+    "weight": 2,
+    "armor_bonus": {
+      "brawling": 10,
+      "hacking": 5,
+      "pounding": 5,
+      "stabbing": 10
+    },
+    "face_bonus": {
+      "brawling": 1,
+      "hacking": 1,
+      "pounding": 1,
+      "stabbing": null
+    },
+    "agility": 0,
+    "hide": -1,
+    "silence": 0,
+    "integrity_points": 15,
+    "source_page": 456,
+    "metal_composition": {
+      "status": "pure",
+      "metals": [
+        "carbon_steel"
+      ],
+      "source_page": 463
+    },
+    "penetration_tier": null
+  },
+  "armor_lamellar": {
+    "price_sp": 450,
+    "weight": 30,
+    "armor_bonus": {
+      "brawling": 15,
+      "hacking": 10,
+      "pounding": 10,
+      "stabbing": 10
+    },
+    "agility": -8,
+    "hide": -7,
+    "silence": -8,
+    "integrity_points": 15,
+    "source_page": 456,
+    "metal_composition": {
+      "status": "composite",
+      "metals": [
+        "copper"
+      ],
+      "source_page": 464
+    },
+    "penetration_tier": "medium"
+  },
+  "armor_leather": {
+    "price_sp": 70,
+    "weight": 7,
+    "armor_bonus": {
+      "brawling": 10,
+      "hacking": 5,
+      "pounding": 5,
+      "stabbing": 5
+    },
+    "agility": -1,
+    "hide": 0,
+    "silence": -2,
+    "integrity_points": 5,
+    "source_page": 456,
+    "coverage": [
+      "left_upper_arm",
+      "right_upper_arm",
+      "upper_torso",
+      "lower_torso"
+    ],
+    "coverage_page": 464,
+    "metal_composition": {
+      "status": "none",
+      "metals": [],
+      "source_page": 464
+    },
+    "penetration_tier": "light"
+  },
+  "armor_leather_studded": {
+    "price_sp": 50,
+    "weight": 5,
+    "armor_bonus": {
+      "brawling": 5,
+      "hacking": 5,
+      "pounding": 3,
+      "stabbing": 3
+    },
+    "agility": 0,
+    "hide": 0,
+    "silence": -1,
+    "integrity_points": 5,
+    "source_page": 456,
+    "coverage": [
+      "left_upper_arm",
+      "right_upper_arm",
+      "upper_torso",
+      "lower_torso",
+      "groin"
+    ],
+    "coverage_page": 464,
+    "metal_composition": {
+      "status": "composite",
+      "metals": [],
+      "source_page": 464
+    },
+    "penetration_tier": "light"
+  },
+  "armor_muscle_mail": {
+    "price_sp": 6000,
+    "weight": 12,
+    "armor_bonus": {
+      "brawling": 20,
+      "hacking": 15,
+      "pounding": 15,
+      "stabbing": 15
+    },
+    "agility": -2,
+    "hide": -2,
+    "silence": -2,
+    "integrity_points": 25,
+    "source_page": 456,
+    "metal_composition": {
+      "status": "pure",
+      "metals": [
+        "bronze"
+      ],
+      "source_page": 464
+    },
+    "penetration_tier": "heavy"
+  },
+  "armor_pauldrons": {
+    "price_sp": 1000,
+    "weight": 1,
+    "armor_bonus": {
+      "brawling": 3,
+      "hacking": 2,
+      "pounding": 2,
+      "stabbing": 2
+    },
+    "agility": -1,
+    "hide": -1,
+    "silence": -3,
+    "integrity_points": 15,
+    "source_page": 456,
+    "metal_composition": {
+      "status": "unspecified",
+      "metals": [],
+      "source_page": 465
+    },
+    "penetration_tier": "heavy"
+  },
+  "armor_platemail_ceremonial": {
+    "price_sp": 1000000,
+    "weight": 65,
+    "armor_bonus": null,
+    "integrity_points": null,
+    "agility": -10,
+    "hide": -15,
+    "silence": -25,
+    "source_page": 457,
+    "description_page": 465,
+    "component_note": "platemail_ceremonial",
+    "fit_percent": 99,
+    "metal_composition": {
+      "status": "composite",
+      "metals": [
+        "gold"
+      ],
+      "source_page": 465
+    },
+    "penetration_tier": "heavy"
+  },
+  "armor_platemail_suit": {
+    "price_sp": 20000,
+    "weight": 70,
+    "armor_bonus": null,
+    "integrity_points": null,
+    "agility": -12,
+    "hide": -12,
+    "silence": -28,
+    "source_page": 457,
+    "description_page": 465,
+    "component_note": "platemail_suit",
+    "fit_percent": 90,
+    "metal_composition": {
+      "status": "composite",
+      "metals": [
+        "carbon_steel"
+      ],
+      "source_page": 465
+    },
+    "penetration_tier": "heavy"
+  },
+  "armor_sabatons": {
+    "price_sp": 1000,
+    "weight": 1,
+    "armor_bonus": {
+      "brawling": 20,
+      "hacking": 15,
+      "pounding": 15,
+      "stabbing": 15
+    },
+    "agility": -1,
+    "hide": -1,
+    "silence": -3,
+    "integrity_points": 20,
+    "source_page": 456,
+    "coverage_per_side": [
+      "foot"
+    ],
+    "coverage_page": 465,
+    "metal_composition": {
+      "status": "unspecified",
+      "metals": [],
+      "source_page": 465
+    },
+    "penetration_tier": "heavy"
+  },
+  "armor_sandals": {
+    "price_sp": 4,
+    "weight": 1,
+    "armor_bonus": {
+      "brawling": 1,
+      "hacking": 1,
+      "pounding": 1,
+      "stabbing": 1
+    },
+    "agility": 0,
+    "hide": 0,
+    "silence": 0,
+    "integrity_points": 2,
+    "source_page": 456,
+    "coverage": [
+      "left_foot",
+      "right_foot"
+    ],
+    "coverage_page": 413,
+    "metal_composition": {
+      "status": "none",
+      "metals": [],
+      "source_page": 413
+    },
+    "penetration_tier": "light"
+  },
+  "armor_scalemail_brass": {
+    "price_sp": 340,
+    "weight": 38,
+    "armor_bonus": {
+      "brawling": 15,
+      "hacking": 10,
+      "pounding": 10,
+      "stabbing": 8
+    },
+    "agility": -5,
+    "hide": -7,
+    "silence": -8,
+    "integrity_points": 15,
+    "source_page": 456,
+    "coverage": [
+      "left_upper_arm",
+      "right_upper_arm",
+      "upper_torso",
+      "lower_torso",
+      "groin"
+    ],
+    "coverage_page": 466,
+    "metal_composition": {
+      "status": "composite",
+      "metals": [
+        "brass",
+        "copper"
+      ],
+      "source_page": 466
+    },
+    "penetration_tier": "medium"
+  },
+  "armor_scalemail_brass_iron": {
+    "price_sp": 350,
+    "weight": 37,
+    "armor_bonus": {
+      "brawling": 15,
+      "hacking": 10,
+      "pounding": 10,
+      "stabbing": 8
+    },
+    "agility": -5,
+    "hide": -7,
+    "silence": -8,
+    "integrity_points": 15,
+    "source_page": 456,
+    "coverage": [
+      "left_upper_arm",
+      "right_upper_arm",
+      "upper_torso",
+      "lower_torso",
+      "groin"
+    ],
+    "coverage_page": 466,
+    "metal_composition": {
+      "status": "composite",
+      "metals": [
+        "brass",
+        "iron",
+        "copper"
+      ],
+      "source_page": 466
+    },
+    "penetration_tier": "medium"
+  },
+  "armor_scalemail_bronze": {
+    "price_sp": 360,
+    "weight": 36,
+    "armor_bonus": {
+      "brawling": 15,
+      "hacking": 10,
+      "pounding": 10,
+      "stabbing": 8
+    },
+    "agility": -5,
+    "hide": -7,
+    "silence": -8,
+    "integrity_points": 15,
+    "source_page": 456,
+    "coverage": [
+      "left_upper_arm",
+      "right_upper_arm",
+      "upper_torso",
+      "lower_torso",
+      "groin"
+    ],
+    "coverage_page": 466,
+    "metal_composition": {
+      "status": "composite",
+      "metals": [
+        "bronze",
+        "copper"
+      ],
+      "source_page": 466
+    },
+    "penetration_tier": "medium"
+  },
+  "armor_scalemail_iron": {
+    "price_sp": 380,
+    "weight": 35,
+    "armor_bonus": {
+      "brawling": 15,
+      "hacking": 10,
+      "pounding": 10,
+      "stabbing": 8
+    },
+    "agility": -5,
+    "hide": -7,
+    "silence": -8,
+    "integrity_points": 15,
+    "source_page": 456,
+    "coverage": [
+      "left_upper_arm",
+      "right_upper_arm",
+      "upper_torso",
+      "lower_torso",
+      "groin"
+    ],
+    "coverage_page": 466,
+    "metal_composition": {
+      "status": "composite",
+      "metals": [
+        "iron",
+        "copper"
+      ],
+      "source_page": 466
+    },
+    "penetration_tier": "medium"
+  },
+  "armor_scalemail_steel": {
+    "price_sp": 400,
+    "weight": 35,
+    "armor_bonus": {
+      "brawling": 15,
+      "hacking": 10,
+      "pounding": 10,
+      "stabbing": 8
+    },
+    "agility": -5,
+    "hide": -7,
+    "silence": -8,
+    "integrity_points": 15,
+    "source_page": 456,
+    "coverage": [
+      "left_upper_arm",
+      "right_upper_arm",
+      "upper_torso",
+      "lower_torso",
+      "groin"
+    ],
+    "coverage_page": 466,
+    "metal_composition": {
+      "status": "composite",
+      "metals": [
+        "carbon_steel",
+        "copper"
+      ],
+      "source_page": 466
+    },
+    "penetration_tier": "medium"
+  },
+  "armor_segmented": {
+    "price_sp": 500,
+    "weight": 35,
+    "armor_bonus": {
+      "brawling": 16,
+      "hacking": 12,
+      "pounding": 12,
+      "stabbing": 12
+    },
+    "agility": -4,
+    "hide": -7,
+    "silence": -6,
+    "integrity_points": 20,
+    "source_page": 456,
+    "coverage": [
+      "left_upper_arm",
+      "right_upper_arm",
+      "upper_torso",
+      "lower_torso"
+    ],
+    "coverage_page": 466,
+    "metal_composition": {
+      "status": "composite",
+      "metals": [
+        "iron"
+      ],
+      "source_page": 466
+    },
+    "penetration_tier": "medium"
+  },
+  "armor_shield_body_wood": {
+    "price_sp": 200,
+    "weight": 6,
+    "armor_bonus": {
+      "brawling": 15,
+      "hacking": 10,
+      "pounding": 10,
+      "stabbing": 10
+    },
+    "agility": -15,
+    "hide": 0,
+    "silence": 0,
+    "integrity_points": 15,
+    "source_page": 457,
+    "shield_coverage_per_side": [
+      "hand",
+      "lower_arm",
+      "upper_arm",
+      "upper_leg",
+      "lower_leg"
+    ],
+    "shield_coverage": [
+      "groin",
+      "lower_torso",
+      "upper_torso"
+    ],
+    "coverage_page": 466,
+    "metal_composition": {
+      "status": "none",
+      "metals": [],
+      "source_page": 466
+    },
+    "penetration_tier": null
+  },
+  "armor_shield_heater_steel": {
+    "price_sp": 100,
+    "weight": 7,
+    "armor_bonus": {
+      "brawling": 20,
+      "hacking": 15,
+      "pounding": 15,
+      "stabbing": 15
+    },
+    "agility": -4,
+    "hide": -4,
+    "silence": 0,
+    "integrity_points": 25,
+    "source_page": 457,
+    "shield_coverage_per_side": [
+      "hand",
+      "lower_arm",
+      "upper_arm",
+      "upper_leg"
+    ],
+    "shield_coverage": [
+      "groin",
+      "lower_torso",
+      "upper_torso"
+    ],
+    "coverage_page": 467,
+    "metal_composition": {
+      "status": "pure",
+      "metals": [
+        "carbon_steel"
+      ],
+      "source_page": 467
+    },
+    "penetration_tier": null
+  },
+  "armor_shield_heater_wood": {
+    "price_sp": 70,
+    "weight": 3,
+    "armor_bonus": {
+      "brawling": 15,
+      "hacking": 10,
+      "pounding": 10,
+      "stabbing": 10
+    },
+    "agility": -2,
+    "hide": 0,
+    "silence": 0,
+    "integrity_points": 10,
+    "source_page": 457,
+    "shield_coverage_per_side": [
+      "hand",
+      "lower_arm",
+      "upper_arm",
+      "upper_leg"
+    ],
+    "shield_coverage": [
+      "groin",
+      "lower_torso",
+      "upper_torso"
+    ],
+    "coverage_page": 466,
+    "metal_composition": {
+      "status": "none",
+      "metals": [],
+      "source_page": 466
+    },
+    "penetration_tier": null
+  },
+  "armor_shield_kite_wood": {
+    "price_sp": 60,
+    "weight": 3,
+    "armor_bonus": {
+      "brawling": 15,
+      "hacking": 10,
+      "pounding": 10,
+      "stabbing": 10
+    },
+    "agility": -2,
+    "hide": 0,
+    "silence": 0,
+    "integrity_points": 10,
+    "source_page": 457,
+    "shield_coverage_per_side": [
+      "hand",
+      "lower_arm",
+      "upper_arm",
+      "upper_leg"
+    ],
+    "shield_coverage": [
+      "groin",
+      "lower_torso",
+      "upper_torso"
+    ],
+    "coverage_page": 467,
+    "metal_composition": {
+      "status": "none",
+      "metals": [],
+      "source_page": 467
+    },
+    "penetration_tier": null
+  },
+  "armor_shield_round_bronze": {
+    "price_sp": 200,
+    "weight": 10,
+    "armor_bonus": {
+      "brawling": 20,
+      "hacking": 15,
+      "pounding": 15,
+      "stabbing": 15
+    },
+    "agility": -8,
+    "hide": -2,
+    "silence": 0,
+    "integrity_points": 30,
+    "source_page": 457,
+    "shield_coverage_per_side": [
+      "hand",
+      "lower_arm",
+      "upper_arm"
+    ],
+    "shield_coverage": [
+      "groin",
+      "lower_torso",
+      "upper_torso"
+    ],
+    "coverage_page": 467,
+    "metal_composition": {
+      "status": "pure",
+      "metals": [
+        "bronze"
+      ],
+      "source_page": 467
+    },
+    "penetration_tier": null
+  },
+  "armor_shield_round_steel": {
+    "price_sp": 80,
+    "weight": 6,
+    "armor_bonus": {
+      "brawling": 20,
+      "hacking": 15,
+      "pounding": 15,
+      "stabbing": 15
+    },
+    "agility": -3,
+    "hide": -4,
+    "silence": 0,
+    "integrity_points": 25,
+    "source_page": 457,
+    "shield_coverage_per_side": [
+      "hand",
+      "lower_arm",
+      "upper_arm"
+    ],
+    "shield_coverage": [
+      "groin",
+      "lower_torso",
+      "upper_torso"
+    ],
+    "coverage_page": 467,
+    "metal_composition": {
+      "status": "pure",
+      "metals": [
+        "carbon_steel"
+      ],
+      "source_page": 467
+    },
+    "penetration_tier": null
+  },
+  "armor_shield_round_wood": {
+    "price_sp": 50,
+    "weight": 3,
+    "armor_bonus": {
+      "brawling": 15,
+      "hacking": 10,
+      "pounding": 10,
+      "stabbing": 10
+    },
+    "agility": -2,
+    "hide": 0,
+    "silence": 0,
+    "integrity_points": 10,
+    "source_page": 457,
+    "shield_coverage_per_side": [
+      "hand",
+      "lower_arm",
+      "upper_arm"
+    ],
+    "shield_coverage": [
+      "groin",
+      "lower_torso",
+      "upper_torso"
+    ],
+    "coverage_page": 467,
+    "metal_composition": {
+      "status": "none",
+      "metals": [],
+      "source_page": 467
+    },
+    "penetration_tier": null
+  },
+  "armor_shoes": {
+    "price_sp": 10,
+    "weight": 2,
+    "armor_bonus": {
+      "brawling": 10,
+      "hacking": 5,
+      "pounding": 5,
+      "stabbing": 5
+    },
+    "agility": 0,
+    "hide": 0,
+    "silence": 0,
+    "integrity_points": 4,
+    "source_page": 456,
+    "coverage": [
+      "left_foot",
+      "right_foot"
+    ],
+    "coverage_page": 413,
+    "metal_composition": {
+      "status": "none",
+      "metals": [],
+      "source_page": 413
+    },
+    "penetration_tier": "light"
+  },
+  "armor_shoes_clogs": {
+    "price_sp": 13,
+    "weight": 4,
+    "armor_bonus": {
+      "brawling": 10,
+      "hacking": 5,
+      "pounding": 5,
+      "stabbing": 5
+    },
+    "agility": 0,
+    "hide": 0,
+    "silence": 0,
+    "integrity_points": 6,
+    "source_page": 456,
+    "coverage": [
+      "left_foot",
+      "right_foot"
+    ],
+    "coverage_page": 413,
+    "metal_composition": {
+      "status": "none",
+      "metals": [],
+      "source_page": 413
+    },
+    "penetration_tier": "light"
+  },
+  "armor_shoes_felt": {
+    "price_sp": 25,
+    "weight": 2,
+    "armor_bonus": {
+      "brawling": 3,
+      "hacking": 3,
+      "pounding": 2,
+      "stabbing": 2
+    },
+    "agility": 0,
+    "hide": 0,
+    "silence": 0,
+    "integrity_points": 3,
+    "source_page": 456,
+    "coverage": [
+      "left_foot",
+      "right_foot"
+    ],
+    "coverage_page": 413,
+    "metal_composition": {
+      "status": "none",
+      "metals": [],
+      "source_page": 413
+    },
+    "penetration_tier": "light"
+  }
+}

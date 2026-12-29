@@ -1,0 +1,897 @@
+{
+  "axe_battle_foot": {
+    "attack_type": "SA",
+    "general_type": "axes_clubs_hammers",
+    "price_sp": 50,
+    "weight": 4,
+    "source_page": 435,
+    "size_inches_rule": "48",
+    "swing_distribution_percent": 90,
+    "swing_fulcrum_range": [
+      5,
+      90
+    ],
+    "damage_dice": {
+      "hacking": "3d10+2"
+    }
+  },
+  "axe_battle_horse": {
+    "attack_type": "SA",
+    "general_type": "axes_clubs_hammers",
+    "price_sp": 30,
+    "weight": 3,
+    "source_page": 435,
+    "size_inches_rule": "24",
+    "swing_distribution_percent": 85,
+    "swing_fulcrum_range": [
+      10,
+      90
+    ],
+    "damage_dice": {
+      "hacking": "1d12+1",
+      "stabbing": "1d12+1"
+    }
+  },
+  "axe_hand_melee": {
+    "attack_type": "A",
+    "general_type": "axes_clubs_hammers",
+    "price_sp": 10,
+    "weight": 2,
+    "source_page": 435,
+    "size_inches_rule": "15",
+    "swing_distribution_percent": 80,
+    "swing_fulcrum_range": [
+      10,
+      90
+    ],
+    "damage_dice": {
+      "hacking": "1d10"
+    }
+  },
+  "bullwhip": {
+    "attack_type": "A",
+    "general_type": null,
+    "price_sp": 20,
+    "weight": 3,
+    "source_page": 437,
+    "size_inches_rule": "168",
+    "swing_distribution_percent": 10,
+    "swing_fulcrum_range": [
+      5,
+      5
+    ],
+    "damage_dice": {
+      "hacking": "1d6"
+    }
+  },
+  "cat_o_nine_tails": {
+    "attack_type": "A",
+    "general_type": null,
+    "price_sp": 5,
+    "weight": 1,
+    "source_page": 437,
+    "size_inches_rule": "18",
+    "swing_distribution_percent": 20,
+    "swing_fulcrum_range": [
+      5,
+      5
+    ],
+    "damage_dice": {}
+  },
+  "club": {
+    "attack_type": "SA",
+    "general_type": "axes_clubs_hammers",
+    "price_sp": null,
+    "weight": 2,
+    "source_page": 435,
+    "size_inches_rule": "24",
+    "swing_distribution_percent": 60,
+    "swing_fulcrum_range": [
+      10,
+      90
+    ],
+    "damage_dice": {
+      "pounding": "2d6"
+    }
+  },
+  "dagger_double": {
+    "attack_type": "A",
+    "general_type": "knives",
+    "price_sp": 30,
+    "weight": 1,
+    "source_page": 435,
+    "size_inches_rule": "11-18",
+    "swing_distribution_percent": null,
+    "swing_fulcrum_range": null,
+    "damage_dice": {
+      "stabbing": "1d10"
+    }
+  },
+  "dirk": {
+    "attack_type": "A",
+    "general_type": "knives",
+    "price_sp": 20,
+    "weight": 2,
+    "source_page": 435,
+    "size_inches_rule": "17-21",
+    "swing_distribution_percent": null,
+    "swing_fulcrum_range": null,
+    "damage_dice": {
+      "stabbing": "1d12"
+    }
+  },
+  "flail_foot_military": {
+    "attack_type": "SA",
+    "general_type": null,
+    "price_sp": 70,
+    "weight": 13,
+    "source_page": 435,
+    "size_inches_rule": "36+15",
+    "swing_distribution_percent": 60,
+    "swing_fulcrum_range": [
+      5,
+      70
+    ],
+    "damage_dice": {
+      "pounding": "3d12+2"
+    }
+  },
+  "flail_foot_sprinkler": {
+    "attack_type": "SA",
+    "general_type": null,
+    "price_sp": 50,
+    "weight": 12,
+    "source_page": 435,
+    "size_inches_rule": "36+8",
+    "swing_distribution_percent": 60,
+    "swing_fulcrum_range": [
+      5,
+      70
+    ],
+    "damage_dice": {
+      "pounding": "3d10+3"
+    }
+  },
+  "flail_horse_one_ball": {
+    "attack_type": "SA",
+    "general_type": null,
+    "price_sp": 30,
+    "weight": 6,
+    "source_page": 435,
+    "size_inches_rule": "24+12",
+    "swing_distribution_percent": 80,
+    "swing_fulcrum_range": [
+      10,
+      60
+    ],
+    "damage_dice": {
+      "pounding": "2d10+1"
+    }
+  },
+  "flail_horse_two_balls": {
+    "attack_type": "SA",
+    "general_type": null,
+    "price_sp": 40,
+    "weight": 7,
+    "source_page": 435,
+    "size_inches_rule": "24+12",
+    "swing_distribution_percent": 80,
+    "swing_fulcrum_range": [
+      10,
+      60
+    ],
+    "damage_dice": {
+      "pounding": "2d10+3"
+    }
+  },
+  "garrote": {
+    "attack_type": "A",
+    "general_type": null,
+    "price_sp": 5,
+    "weight": 1,
+    "source_page": 435,
+    "size_inches_rule": "24",
+    "swing_distribution_percent": null,
+    "swing_fulcrum_range": null,
+    "damage_dice": {}
+  },
+  "great_club": {
+    "attack_type": "S",
+    "general_type": "axes_clubs_hammers",
+    "price_sp": 10,
+    "weight": 4,
+    "source_page": 435,
+    "size_inches_rule": "36-48",
+    "swing_distribution_percent": 60,
+    "swing_fulcrum_range": [
+      5,
+      90
+    ],
+    "damage_dice": {
+      "pounding": "3d8"
+    }
+  },
+  "lance_heavy": {
+    "attack_type": "SA",
+    "general_type": null,
+    "price_sp": 80,
+    "weight": 10,
+    "source_page": 435,
+    "size_inches_rule": "168",
+    "swing_distribution_percent": null,
+    "swing_fulcrum_range": null,
+    "damage_dice": {
+      "stabbing": "1d20+3"
+    }
+  },
+  "lance_jousting": {
+    "attack_type": "SA",
+    "general_type": null,
+    "price_sp": 100,
+    "weight": 6,
+    "source_page": 435,
+    "size_inches_rule": "168",
+    "swing_distribution_percent": null,
+    "swing_fulcrum_range": null,
+    "damage_dice": {
+      "pounding": "1d12+3"
+    }
+  },
+  "lance_light": {
+    "attack_type": "SA",
+    "general_type": null,
+    "price_sp": 20,
+    "weight": 5,
+    "source_page": 435,
+    "size_inches_rule": "60",
+    "swing_distribution_percent": null,
+    "swing_fulcrum_range": null,
+    "damage_dice": {
+      "pounding": "1d12+2"
+    }
+  },
+  "mace_axe": {
+    "attack_type": "SA",
+    "general_type": null,
+    "price_sp": 60,
+    "weight": 7,
+    "source_page": 435,
+    "size_inches_rule": "36",
+    "swing_distribution_percent": 90,
+    "swing_fulcrum_range": [
+      5,
+      90
+    ],
+    "damage_dice": {
+      "hacking": "3d10+4",
+      "pounding": "3d10+4"
+    }
+  },
+  "mace_foot": {
+    "attack_type": "SA",
+    "general_type": null,
+    "price_sp": 40,
+    "weight": 6,
+    "source_page": 435,
+    "size_inches_rule": "36",
+    "swing_distribution_percent": 85,
+    "swing_fulcrum_range": [
+      5,
+      90
+    ],
+    "damage_dice": {
+      "pounding": "3d10+3"
+    }
+  },
+  "mace_horse": {
+    "attack_type": "SA",
+    "general_type": null,
+    "price_sp": 20,
+    "weight": 4,
+    "source_page": 435,
+    "size_inches_rule": "24",
+    "swing_distribution_percent": 90,
+    "swing_fulcrum_range": [
+      10,
+      90
+    ],
+    "damage_dice": {
+      "pounding": "1d20+3"
+    }
+  },
+  "maul": {
+    "attack_type": "S",
+    "general_type": "axes_clubs_hammers",
+    "price_sp": 120,
+    "weight": 10,
+    "source_page": 435,
+    "size_inches_rule": "36",
+    "swing_distribution_percent": 90,
+    "swing_fulcrum_range": [
+      5,
+      90
+    ],
+    "damage_dice": {
+      "pounding": "4d12+4"
+    }
+  },
+  "military_pick_foot": {
+    "attack_type": "SA",
+    "general_type": null,
+    "price_sp": 40,
+    "weight": 6,
+    "source_page": 436,
+    "size_inches_rule": "48",
+    "swing_distribution_percent": 85,
+    "swing_fulcrum_range": [
+      5,
+      90
+    ],
+    "damage_dice": {
+      "hacking": "3d10+3",
+      "stabbing": "3d10+3"
+    }
+  },
+  "military_pick_horse": {
+    "attack_type": "SA",
+    "general_type": null,
+    "price_sp": 30,
+    "weight": 4,
+    "source_page": 436,
+    "size_inches_rule": "24",
+    "swing_distribution_percent": 80,
+    "swing_fulcrum_range": [
+      10,
+      90
+    ],
+    "damage_dice": {
+      "hacking": "1d20+3",
+      "stabbing": "1d20+3"
+    }
+  },
+  "morningstar": {
+    "attack_type": "SA",
+    "general_type": null,
+    "price_sp": 40,
+    "weight": 8,
+    "source_page": 435,
+    "size_inches_rule": "48",
+    "swing_distribution_percent": 80,
+    "swing_fulcrum_range": [
+      5,
+      90
+    ],
+    "damage_dice": {
+      "stabbing": "3d10+3",
+      "pounding": "3d10+3"
+    }
+  },
+  "polearm_awl_pike": {
+    "attack_type": "SA",
+    "general_type": "polearms",
+    "price_sp": 20,
+    "weight": 12,
+    "source_page": 436,
+    "size_inches_rule": "216-264",
+    "swing_distribution_percent": null,
+    "swing_fulcrum_range": null,
+    "damage_dice": {
+      "stabbing": "2d10+2"
+    }
+  },
+  "polearm_bec_de_corbin": {
+    "attack_type": "SA",
+    "general_type": "polearms",
+    "price_sp": 40,
+    "weight": 6,
+    "source_page": 436,
+    "size_inches_rule": "72",
+    "swing_distribution_percent": 80,
+    "swing_fulcrum_range": [
+      5,
+      90
+    ],
+    "damage_dice": {
+      "stabbing": "2d10",
+      "pounding": "2d12+1"
+    }
+  },
+  "polearm_berdeesh": {
+    "attack_type": "SA",
+    "general_type": "polearms",
+    "price_sp": 30,
+    "weight": 7,
+    "source_page": 436,
+    "size_inches_rule": "60",
+    "swing_distribution_percent": 85,
+    "swing_fulcrum_range": [
+      5,
+      90
+    ],
+    "damage_dice": {
+      "hacking": "3d10+3"
+    }
+  },
+  "polearm_bill": {
+    "attack_type": "SA",
+    "general_type": "polearms",
+    "price_sp": 50,
+    "weight": 10,
+    "source_page": 436,
+    "size_inches_rule": ">95",
+    "swing_distribution_percent": 85,
+    "swing_fulcrum_range": [
+      5,
+      90
+    ],
+    "damage_dice": {
+      "stabbing": "2d10",
+      "hacking": "3d10+2"
+    }
+  },
+  "polearm_bipennis": {
+    "attack_type": "SA",
+    "general_type": "polearms",
+    "price_sp": 90,
+    "weight": 12,
+    "source_page": 436,
+    "size_inches_rule": "72",
+    "swing_distribution_percent": 90,
+    "swing_fulcrum_range": [
+      5,
+      90
+    ],
+    "damage_dice": {
+      "hacking": "3d12+2"
+    }
+  },
+  "polearm_fauchard": {
+    "attack_type": "SA",
+    "general_type": "polearms",
+    "price_sp": 20,
+    "weight": 7,
+    "source_page": 436,
+    "size_inches_rule": ">95",
+    "swing_distribution_percent": 75,
+    "swing_fulcrum_range": [
+      5,
+      90
+    ],
+    "damage_dice": {
+      "hacking": "3d10+2"
+    }
+  },
+  "polearm_glaive": {
+    "attack_type": "SA",
+    "general_type": "polearms",
+    "price_sp": 30,
+    "weight": 8,
+    "source_page": 436,
+    "size_inches_rule": ">95",
+    "swing_distribution_percent": 80,
+    "swing_fulcrum_range": [
+      5,
+      90
+    ],
+    "damage_dice": {
+      "hacking": "2d10"
+    }
+  },
+  "polearm_guisarme": {
+    "attack_type": "SA",
+    "general_type": "polearms",
+    "price_sp": 20,
+    "weight": 8,
+    "source_page": 436,
+    "size_inches_rule": ">71",
+    "swing_distribution_percent": 75,
+    "swing_fulcrum_range": [
+      5,
+      90
+    ],
+    "damage_dice": {
+      "hacking": "3d10+2"
+    }
+  },
+  "polearm_halberd": {
+    "attack_type": "SA",
+    "general_type": "polearms",
+    "price_sp": 50,
+    "weight": 10,
+    "source_page": 436,
+    "size_inches_rule": "60-96",
+    "swing_distribution_percent": 85,
+    "swing_fulcrum_range": [
+      5,
+      90
+    ],
+    "damage_dice": {
+      "stabbing": "2d10",
+      "hacking": "3d12+1"
+    }
+  },
+  "polearm_military_fork": {
+    "attack_type": "SA",
+    "general_type": "polearms",
+    "price_sp": 20,
+    "weight": 7,
+    "source_page": 436,
+    "size_inches_rule": ">83",
+    "swing_distribution_percent": 80,
+    "swing_fulcrum_range": null,
+    "damage_dice": {
+      "stabbing": "2d12"
+    }
+  },
+  "polearm_partisan": {
+    "attack_type": "SA",
+    "general_type": "polearms",
+    "price_sp": 50,
+    "weight": 8,
+    "source_page": 436,
+    "size_inches_rule": ">83",
+    "swing_distribution_percent": 75,
+    "swing_fulcrum_range": null,
+    "damage_dice": {
+      "stabbing": "2d12"
+    }
+  },
+  "polearm_poleaxe": {
+    "attack_type": "SA",
+    "general_type": "polearms",
+    "price_sp": 60,
+    "weight": 10,
+    "source_page": 436,
+    "size_inches_rule": "60-72",
+    "swing_distribution_percent": 85,
+    "swing_fulcrum_range": [
+      5,
+      90
+    ],
+    "damage_dice": {
+      "stabbing": "2d10",
+      "hacking": "3d12"
+    }
+  },
+  "polearm_ranseur": {
+    "attack_type": "SA",
+    "general_type": "polearms",
+    "price_sp": 30,
+    "weight": 7,
+    "source_page": 436,
+    "size_inches_rule": ">95",
+    "swing_distribution_percent": 75,
+    "swing_fulcrum_range": null,
+    "damage_dice": {
+      "stabbing": "2d10+1"
+    }
+  },
+  "polearm_spetum": {
+    "attack_type": "SA",
+    "general_type": "polearms",
+    "price_sp": 20,
+    "weight": 7,
+    "source_page": 436,
+    "size_inches_rule": ">95",
+    "swing_distribution_percent": 75,
+    "swing_fulcrum_range": null,
+    "damage_dice": {
+      "stabbing": "2d10+1"
+    }
+  },
+  "polearm_voulge": {
+    "attack_type": "SA",
+    "general_type": "polearms",
+    "price_sp": 30,
+    "weight": 10,
+    "source_page": 436,
+    "size_inches_rule": ">95",
+    "swing_distribution_percent": 85,
+    "swing_fulcrum_range": [
+      5,
+      90
+    ],
+    "damage_dice": {
+      "hacking": "3d10+2"
+    }
+  },
+  "quarterstaff": {
+    "attack_type": "SA",
+    "general_type": null,
+    "price_sp": 1,
+    "weight": 3,
+    "source_page": 436,
+    "size_inches_rule": "60-72",
+    "swing_distribution_percent": 50,
+    "swing_fulcrum_range": [
+      5,
+      90
+    ],
+    "damage_dice": {
+      "pounding": "1d10"
+    }
+  },
+  "sap": {
+    "attack_type": "SA",
+    "general_type": null,
+    "price_sp": 2,
+    "weight": 3,
+    "source_page": 436,
+    "size_inches_rule": "12",
+    "swing_distribution_percent": 90,
+    "swing_fulcrum_range": [
+      5,
+      90
+    ],
+    "damage_dice": {
+      "pounding": "1d8"
+    }
+  },
+  "scourge": {
+    "attack_type": "A",
+    "general_type": null,
+    "price_sp": 10,
+    "weight": 1,
+    "source_page": 437,
+    "size_inches_rule": "18",
+    "swing_distribution_percent": 25,
+    "swing_fulcrum_range": [
+      5,
+      5
+    ],
+    "damage_dice": {
+      "hacking": "1d6"
+    }
+  },
+  "spear_long": {
+    "attack_type": "SA",
+    "general_type": "polearms",
+    "price_sp": 20,
+    "weight": 5,
+    "source_page": 436,
+    "size_inches_rule": "<156",
+    "swing_distribution_percent": 90,
+    "swing_fulcrum_range": null,
+    "damage_dice": {
+      "stabbing": "2d10"
+    }
+  },
+  "spear_medium": {
+    "attack_type": "SA",
+    "general_type": "polearms",
+    "price_sp": 10,
+    "weight": 3,
+    "source_page": 436,
+    "size_inches_rule": "48-84",
+    "swing_distribution_percent": 85,
+    "swing_fulcrum_range": null,
+    "damage_dice": {
+      "stabbing": "2d10"
+    }
+  },
+  "spear_short": {
+    "attack_type": "SA",
+    "general_type": "polearms",
+    "price_sp": 5,
+    "weight": 3,
+    "source_page": 436,
+    "size_inches_rule": "27",
+    "swing_distribution_percent": 80,
+    "swing_fulcrum_range": null,
+    "damage_dice": {
+      "stabbing": "2d10"
+    }
+  },
+  "spear_trident": {
+    "attack_type": "SA",
+    "general_type": "polearms",
+    "price_sp": 8,
+    "weight": 6,
+    "source_page": 436,
+    "size_inches_rule": "48-96",
+    "swing_distribution_percent": 80,
+    "swing_fulcrum_range": null,
+    "damage_dice": {
+      "stabbing": "3d6"
+    }
+  },
+  "stiletto": {
+    "attack_type": "A",
+    "general_type": "knives",
+    "price_sp": 50,
+    "weight": 1,
+    "source_page": 435,
+    "size_inches_rule": "12",
+    "swing_distribution_percent": null,
+    "swing_fulcrum_range": null,
+    "damage_dice": {
+      "stabbing": "1d20"
+    }
+  },
+  "sword_bastard": {
+    "attack_type": "SA",
+    "general_type": "swords",
+    "price_sp": 120,
+    "weight": 7,
+    "source_page": 436,
+    "size_inches_rule": "43-51",
+    "swing_distribution_percent": 25,
+    "swing_fulcrum_range": [
+      5,
+      15
+    ],
+    "damage_dice": {
+      "hacking": "3d12+1"
+    }
+  },
+  "sword_broad": {
+    "attack_type": "SA",
+    "general_type": "swords",
+    "price_sp": 50,
+    "weight": 3,
+    "source_page": 437,
+    "size_inches_rule": "34-46",
+    "swing_distribution_percent": 40,
+    "swing_fulcrum_range": [
+      5,
+      5
+    ],
+    "damage_dice": {
+      "hacking": "2d12"
+    }
+  },
+  "sword_cut_thrust": {
+    "attack_type": "SA",
+    "general_type": "swords",
+    "price_sp": 90,
+    "weight": 4,
+    "source_page": 437,
+    "size_inches_rule": "37-40",
+    "swing_distribution_percent": 30,
+    "swing_fulcrum_range": [
+      10,
+      10
+    ],
+    "damage_dice": {
+      "stabbing": "2d10",
+      "hacking": "2d12"
+    }
+  },
+  "sword_falchion": {
+    "attack_type": "SA",
+    "general_type": "swords",
+    "price_sp": 60,
+    "weight": 4,
+    "source_page": 437,
+    "size_inches_rule": "28-30",
+    "swing_distribution_percent": 50,
+    "swing_fulcrum_range": [
+      10,
+      10
+    ],
+    "damage_dice": {
+      "hacking": "3d6"
+    }
+  },
+  "sword_flamberge": {
+    "attack_type": "SA",
+    "general_type": "swords",
+    "price_sp": 300,
+    "weight": 10,
+    "source_page": 437,
+    "size_inches_rule": "48-64",
+    "swing_distribution_percent": null,
+    "swing_fulcrum_range": null,
+    "damage_dice": {
+      "stabbing": "3d10"
+    }
+  },
+  "sword_gladius": {
+    "attack_type": "SA",
+    "general_type": "swords",
+    "price_sp": 60,
+    "weight": 3,
+    "source_page": 437,
+    "size_inches_rule": "28",
+    "swing_distribution_percent": 20,
+    "swing_fulcrum_range": [
+      10,
+      10
+    ],
+    "damage_dice": {
+      "stabbing": "2d10",
+      "hacking": "4d8"
+    }
+  },
+  "sword_long": {
+    "attack_type": "SA",
+    "general_type": "swords",
+    "price_sp": 70,
+    "weight": 4,
+    "source_page": 437,
+    "size_inches_rule": "34-42",
+    "swing_distribution_percent": null,
+    "swing_fulcrum_range": null,
+    "damage_dice": {
+      "stabbing": "1d20"
+    }
+  },
+  "sword_short": {
+    "attack_type": "SA",
+    "general_type": "swords",
+    "price_sp": 50,
+    "weight": 3,
+    "source_page": 437,
+    "size_inches_rule": "22-31",
+    "swing_distribution_percent": null,
+    "swing_fulcrum_range": null,
+    "damage_dice": {
+      "stabbing": "3d6"
+    }
+  },
+  "sword_zweihander": {
+    "attack_type": "S",
+    "general_type": "swords",
+    "price_sp": 250,
+    "weight": 15,
+    "source_page": 437,
+    "size_inches_rule": "58-75",
+    "swing_distribution_percent": 35,
+    "swing_fulcrum_range": [
+      5,
+      30
+    ],
+    "damage_dice": {
+      "stabbing": "2d10",
+      "hacking": "4d12"
+    }
+  },
+  "war_hammer_foot": {
+    "attack_type": "SA",
+    "general_type": "axes_clubs_hammers",
+    "price_sp": 40,
+    "weight": 3,
+    "source_page": 435,
+    "size_inches_rule": "30-33",
+    "swing_distribution_percent": 70,
+    "swing_fulcrum_range": [
+      5,
+      90
+    ],
+    "damage_dice": {
+      "pounding": "3d10+2",
+      "stabbing": "3d10+2"
+    }
+  },
+  "war_hammer_horse": {
+    "attack_type": "SA",
+    "general_type": "axes_clubs_hammers",
+    "price_sp": 30,
+    "weight": 2,
+    "source_page": 435,
+    "size_inches_rule": "24",
+    "swing_distribution_percent": 80,
+    "swing_fulcrum_range": [
+      10,
+      90
+    ],
+    "damage_dice": {
+      "pounding": "1d20+2",
+      "stabbing": "1d20+2"
+    }
+  },
+  "whip": {
+    "attack_type": "A",
+    "general_type": null,
+    "price_sp": 10,
+    "weight": 2,
+    "source_page": 437,
+    "size_inches_rule": "96",
+    "swing_distribution_percent": 15,
+    "swing_fulcrum_range": [
+      5,
+      5
+    ],
+    "damage_dice": {}
+  }
+}

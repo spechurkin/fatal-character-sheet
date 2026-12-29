@@ -1,0 +1,482 @@
+{
+  "backpack_leather": {
+    "weight": 2,
+    "price_sp": 10,
+    "source_page": 403
+  },
+  "backpack_straw": {
+    "weight": 1,
+    "price_sp": 4,
+    "source_page": 403
+  },
+  "blanket_fur": {
+    "weight": 3,
+    "price_sp": 5,
+    "source_page": 403
+  },
+  "blanket_wool": {
+    "weight": 3,
+    "price_sp": 4,
+    "source_page": 403
+  },
+  "bucket_metal": {
+    "weight": 3,
+    "price_sp": 6,
+    "source_page": 403
+  },
+  "bucket_wood": {
+    "weight": 2,
+    "price_sp": 4,
+    "source_page": 403
+  },
+  "flask": {
+    "weight": 0.5,
+    "price_sp": 4,
+    "source_page": 403
+  },
+  "lantern": {
+    "weight": 3,
+    "price_sp": 50,
+    "source_page": 404
+  },
+  "mirror_iron": {
+    "weight": 2,
+    "price_sp": 80,
+    "source_page": 404
+  },
+  "oil_flask": {
+    "weight": 2,
+    "price_sp": 20,
+    "source_page": 404
+  },
+  "rope_50ft": {
+    "weight": 10,
+    "price_sp": 10,
+    "source_page": 404
+  },
+  "sack": {
+    "weight": 0.25,
+    "price_sp": 2,
+    "source_page": 404
+  },
+  "saddle_blanket": {
+    "weight": 1,
+    "price_sp": 3,
+    "source_page": 404
+  },
+  "tent_two": {
+    "weight": 20,
+    "price_sp": 60,
+    "source_page": 404
+  },
+  "anvil": {
+    "weight": 100,
+    "price_sp": 200,
+    "source_page": 403
+  },
+  "apron": {
+    "weight": 1,
+    "price_sp": 3,
+    "source_page": 403
+  },
+  "purse": {
+    "weight": 1,
+    "price_sp": 2,
+    "source_page": 403
+  },
+  "barrel": {
+    "weight": 30,
+    "price_sp": 15,
+    "source_page": 403
+  },
+  "bed_canopy": {
+    "weight": 300,
+    "price_sp": 300,
+    "source_page": 403
+  },
+  "bed_double": {
+    "weight": 150,
+    "price_sp": 100,
+    "source_page": 403
+  },
+  "bed_single": {
+    "weight": 90,
+    "price_sp": 50,
+    "source_page": 403
+  },
+  "belt_leather": {
+    "weight": 1,
+    "price_sp": 3,
+    "source_page": 403
+  },
+  "bench": {
+    "weight": 15,
+    "price_sp": 30,
+    "source_page": 403
+  },
+  "bridle": {
+    "weight": 4,
+    "price_sp": 10,
+    "source_page": 403
+  },
+  "book_blank": {
+    "weight": 20,
+    "price_sp": 200,
+    "source_page": 403
+  },
+  "bookcase": {
+    "weight": 100,
+    "price_sp": 30,
+    "source_page": 403
+  },
+  "boots_calf": {
+    "weight": 3,
+    "price_sp": 20,
+    "source_page": 403
+  },
+  "boots_knee": {
+    "weight": 4,
+    "price_sp": 30,
+    "source_page": 403
+  },
+  "boots_thigh": {
+    "weight": 5,
+    "price_sp": 40,
+    "source_page": 403
+  },
+  "bowl": {
+    "weight": 1,
+    "price_sp": 3,
+    "source_page": 403
+  },
+  "bracers_leather": {
+    "weight": 2,
+    "price_sp": 10,
+    "source_page": 403
+  },
+  "breeches": {
+    "weight": 2,
+    "price_sp": 4,
+    "source_page": 403
+  },
+  "brooch": {
+    "weight": 0.125,
+    "price_sp": 9,
+    "source_page": 403
+  },
+  "candle_small": {
+    "weight": 0.25,
+    "price_sp": 1,
+    "source_page": 403
+  },
+  "candle_medium": {
+    "weight": 2,
+    "price_sp": 2,
+    "source_page": 403
+  },
+  "candle_large": {
+    "weight": 5,
+    "price_sp": 4,
+    "source_page": 403
+  },
+  "walking_cane": {
+    "weight": 3,
+    "price_sp": 3,
+    "source_page": 403
+  },
+  "cape_lacerna": {
+    "weight": 3,
+    "price_sp": 30,
+    "source_page": 403
+  },
+  "cape_paenula": {
+    "weight": 3,
+    "price_sp": 30,
+    "source_page": 403
+  },
+  "cape_birrus": {
+    "weight": 3,
+    "price_sp": 30,
+    "source_page": 403
+  },
+  "cauldron": {
+    "weight": 200,
+    "price_sp": 300,
+    "source_page": 403
+  },
+  "chair": {
+    "weight": 10,
+    "price_sp": 10,
+    "source_page": 403
+  },
+  "chalk": {
+    "weight": 0.0625,
+    "price_sp": 1,
+    "source_page": 403
+  },
+  "chamberpot": {
+    "weight": 5,
+    "price_sp": 10,
+    "source_page": 403
+  },
+  "chemise": {
+    "weight": 3,
+    "price_sp": 20,
+    "source_page": 403
+  },
+  "chest_wood": {
+    "weight": 25,
+    "price_sp": 50,
+    "source_page": 403
+  },
+  "cloak": {
+    "weight": 3,
+    "price_sp": 25,
+    "source_page": 403
+  },
+  "coal_lump": {
+    "weight": 0.125,
+    "price_sp": 1,
+    "source_page": 403
+  },
+  "dice_pair": {
+    "weight": 0.0625,
+    "price_sp": 2,
+    "source_page": 403
+  },
+  "dice_loaded": {
+    "weight": 0.0625,
+    "price_sp": 5,
+    "source_page": 403
+  },
+  "door": {
+    "weight": 20,
+    "price_sp": 50,
+    "source_page": 403
+  },
+  "dress_noble": {
+    "weight": 3,
+    "price_sp": 300,
+    "source_page": 403
+  },
+  "fishing_net": {
+    "weight": 5,
+    "price_sp": 10,
+    "source_page": 403
+  },
+  "flint": {
+    "weight": 1,
+    "price_sp": 2,
+    "source_page": 403
+  },
+  "flute_wood": {
+    "weight": 1,
+    "price_sp": 30,
+    "source_page": 404
+  },
+  "garter": {
+    "weight": 1,
+    "price_sp": 50,
+    "source_page": 404
+  },
+  "gloves_leather": {
+    "weight": 1,
+    "price_sp": 10,
+    "source_page": 404
+  },
+  "goblet": {
+    "weight": 1,
+    "price_sp": 3,
+    "source_page": 404
+  },
+  "hat": {
+    "weight": 1,
+    "price_sp": 9,
+    "source_page": 404
+  },
+  "horn": {
+    "weight": 7,
+    "price_sp": 10,
+    "source_page": 404
+  },
+  "horseshoes": {
+    "weight": 12,
+    "price_sp": 6,
+    "source_page": 404
+  },
+  "incense_stick": {
+    "weight": 0.0625,
+    "price_sp": 1,
+    "source_page": 404
+  },
+  "kettle_iron": {
+    "weight": 5,
+    "price_sp": 15,
+    "source_page": 404
+  },
+  "ladder_10ft": {
+    "weight": 20,
+    "price_sp": 8,
+    "source_page": 404
+  },
+  "lock_key": {
+    "weight": 3,
+    "price_sp": 40,
+    "source_page": 404
+  },
+  "lockpicks": {
+    "weight": 2,
+    "price_sp": 50,
+    "source_page": 404
+  },
+  "lute": {
+    "weight": 3,
+    "price_sp": 80,
+    "source_page": 404
+  },
+  "manacles_arm": {
+    "weight": 8,
+    "price_sp": 20,
+    "source_page": 404
+  },
+  "manacles_leg": {
+    "weight": 10,
+    "price_sp": 25,
+    "source_page": 404
+  },
+  "marbles": {
+    "weight": 1,
+    "price_sp": 2,
+    "source_page": 404
+  },
+  "mattress": {
+    "weight": 50,
+    "price_sp": 30,
+    "source_page": 404
+  },
+  "paper": {
+    "weight": 0.0625,
+    "price_sp": 20,
+    "source_page": 404
+  },
+  "pillow": {
+    "weight": 2,
+    "price_sp": 7,
+    "source_page": 404
+  },
+  "musical_pipes": {
+    "weight": 3,
+    "price_sp": 20,
+    "source_page": 404
+  },
+  "belt_pouch": {
+    "weight": 1,
+    "price_sp": 6,
+    "source_page": 404
+  },
+  "robe": {
+    "weight": 5,
+    "price_sp": 10,
+    "source_page": 404
+  },
+  "rug": {
+    "weight": 3,
+    "price_sp": 8,
+    "source_page": 404
+  },
+  "saddle": {
+    "weight": 20,
+    "price_sp": 30,
+    "source_page": 404
+  },
+  "saddlebags": {
+    "weight": 8,
+    "price_sp": 10,
+    "source_page": 404
+  },
+  "sandals": {
+    "weight": 1,
+    "price_sp": 4,
+    "source_page": 404
+  },
+  "saw": {
+    "weight": 20,
+    "price_sp": 24,
+    "source_page": 404
+  },
+  "wall_sconce": {
+    "weight": 4,
+    "price_sp": 3,
+    "source_page": 404
+  },
+  "scroll": {
+    "weight": 3,
+    "price_sp": 40,
+    "source_page": 404
+  },
+  "scroll_case": {
+    "weight": 0.5,
+    "price_sp": 50,
+    "source_page": 404
+  },
+  "sheets": {
+    "weight": 3,
+    "price_sp": 5,
+    "source_page": 404
+  },
+  "shirt": {
+    "weight": 2,
+    "price_sp": 4,
+    "source_page": 404
+  },
+  "shoes": {
+    "weight": 2,
+    "price_sp": 10,
+    "source_page": 404
+  },
+  "clogs": {
+    "weight": 4,
+    "price_sp": 13,
+    "source_page": 404
+  },
+  "felt_shoes": {
+    "weight": 2,
+    "price_sp": 25,
+    "source_page": 404
+  },
+  "iron_spike": {
+    "weight": 3,
+    "price_sp": 2,
+    "source_page": 404
+  },
+  "stool": {
+    "weight": 6,
+    "price_sp": 8,
+    "source_page": 404
+  },
+  "sundial": {
+    "weight": 50,
+    "price_sp": 50,
+    "source_page": 404
+  },
+  "sundial_pocket": {
+    "weight": 2,
+    "price_sp": 75,
+    "source_page": 404
+  },
+  "religious_symbol": {
+    "weight": 1,
+    "price_sp": 10,
+    "source_page": 404
+  },
+  "table": {
+    "weight": 100,
+    "price_sp": 50,
+    "source_page": 404
+  },
+  "tankard": {
+    "weight": 1,
+    "price_sp": 2,
+    "source_page": 404
+  }
+}

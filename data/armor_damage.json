@@ -1,0 +1,898 @@
+{
+  "armor_arming_cap": {
+    "modifiers": {
+      "brawling": -10,
+      "hacking": -5,
+      "pounding": -5,
+      "stabbing": null,
+      "burning": 5,
+      "freezing": -10,
+      "electrocution": -5,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_articulated_arms": {
+    "modifiers": {
+      "brawling": -90,
+      "hacking": -60,
+      "pounding": -70,
+      "stabbing": -20,
+      "burning": 100,
+      "freezing": 50,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_articulated_legs": {
+    "modifiers": {
+      "brawling": -90,
+      "hacking": -60,
+      "pounding": -70,
+      "stabbing": -20,
+      "burning": 100,
+      "freezing": 50,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_banded_mail": {
+    "modifiers": {
+      "brawling": -70,
+      "hacking": -50,
+      "pounding": -40,
+      "stabbing": -20,
+      "burning": 50,
+      "freezing": 20,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_bracers_leather": {
+    "modifiers": {
+      "brawling": -40,
+      "hacking": -20,
+      "pounding": -10,
+      "stabbing": -10,
+      "burning": -20,
+      "freezing": -30,
+      "electrocution": -30,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_bracers_steel": {
+    "modifiers": {
+      "brawling": -90,
+      "hacking": -60,
+      "pounding": -70,
+      "stabbing": -20,
+      "burning": 100,
+      "freezing": 50,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_breastplate_backplate": {
+    "modifiers": {
+      "brawling": -90,
+      "hacking": -60,
+      "pounding": -70,
+      "stabbing": -20,
+      "burning": 100,
+      "freezing": 50,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_brigandine": {
+    "modifiers": {
+      "brawling": -80,
+      "hacking": -50,
+      "pounding": -30,
+      "stabbing": -15,
+      "burning": 50,
+      "freezing": -30,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_buckler_steel": {
+    "modifiers": {
+      "brawling": -90,
+      "hacking": -60,
+      "pounding": -70,
+      "stabbing": -20,
+      "burning": 10,
+      "freezing": null,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_buckler_wood": {
+    "modifiers": {
+      "brawling": -90,
+      "hacking": -60,
+      "pounding": -70,
+      "stabbing": -20,
+      "burning": -30,
+      "freezing": null,
+      "electrocution": -90,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_chainmail_breastplate": {
+    "modifiers": {
+      "brawling": -75,
+      "hacking": null,
+      "pounding": -50,
+      "stabbing": -20,
+      "burning": 90,
+      "freezing": 40,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_chainmail_chausses_4": {
+    "modifiers": {
+      "brawling": -50,
+      "hacking": -50,
+      "pounding": -30,
+      "stabbing": -20,
+      "burning": 70,
+      "freezing": 30,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_chainmail_chausses_6": {
+    "modifiers": {
+      "brawling": -80,
+      "hacking": -50,
+      "pounding": -40,
+      "stabbing": -20,
+      "burning": 80,
+      "freezing": 30,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_chainmail_coif_4": {
+    "modifiers": {
+      "brawling": -50,
+      "hacking": -50,
+      "pounding": -30,
+      "stabbing": -20,
+      "burning": 70,
+      "freezing": 30,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_chainmail_coif_6": {
+    "modifiers": {
+      "brawling": -80,
+      "hacking": -50,
+      "pounding": -40,
+      "stabbing": -20,
+      "burning": 80,
+      "freezing": 30,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_chainmail_hauberk_4": {
+    "modifiers": {
+      "brawling": -50,
+      "hacking": -50,
+      "pounding": -30,
+      "stabbing": -20,
+      "burning": 70,
+      "freezing": 30,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_chainmail_hauberk_6": {
+    "modifiers": {
+      "brawling": -80,
+      "hacking": -50,
+      "pounding": -40,
+      "stabbing": -20,
+      "burning": 80,
+      "freezing": 30,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_chainmail_suit_4": {
+    "modifiers": {
+      "brawling": -50,
+      "hacking": -50,
+      "pounding": -30,
+      "stabbing": -20,
+      "burning": 70,
+      "freezing": 30,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_chainmail_suit_6": {
+    "modifiers": {
+      "brawling": -80,
+      "hacking": -50,
+      "pounding": -40,
+      "stabbing": -20,
+      "burning": 80,
+      "freezing": 30,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_clothing": {
+    "modifiers": {
+      "brawling": -10,
+      "hacking": -5,
+      "pounding": -5,
+      "stabbing": null,
+      "burning": 5,
+      "freezing": -20,
+      "electrocution": -5,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_gambeson": {
+    "modifiers": {
+      "brawling": -30,
+      "hacking": -10,
+      "pounding": -20,
+      "stabbing": null,
+      "burning": 5,
+      "freezing": -30,
+      "electrocution": -10,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_gauntlets_bell_cuffed": {
+    "modifiers": {
+      "brawling": -90,
+      "hacking": -60,
+      "pounding": -70,
+      "stabbing": -20,
+      "burning": 100,
+      "freezing": 50,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_gauntlets_clamshell": {
+    "modifiers": {
+      "brawling": -90,
+      "hacking": -60,
+      "pounding": -70,
+      "stabbing": -20,
+      "burning": 100,
+      "freezing": 50,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_gorget": {
+    "modifiers": {
+      "brawling": -90,
+      "hacking": -60,
+      "pounding": -70,
+      "stabbing": -20,
+      "burning": 100,
+      "freezing": 50,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_greaves": {
+    "modifiers": {
+      "brawling": -90,
+      "hacking": -60,
+      "pounding": -70,
+      "stabbing": -20,
+      "burning": 100,
+      "freezing": 50,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_helm_conical": {
+    "modifiers": {
+      "brawling": -50,
+      "hacking": -40,
+      "pounding": -50,
+      "stabbing": -15,
+      "burning": 70,
+      "freezing": 40,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_helm_conical_cheek": {
+    "modifiers": {
+      "brawling": -50,
+      "hacking": -40,
+      "pounding": -50,
+      "stabbing": -15,
+      "burning": 70,
+      "freezing": 40,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_helm_conical_face": {
+    "modifiers": {
+      "brawling": -50,
+      "hacking": -40,
+      "pounding": -50,
+      "stabbing": -15,
+      "burning": 70,
+      "freezing": 40,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_helm_conical_nasal": {
+    "modifiers": {
+      "brawling": -50,
+      "hacking": -40,
+      "pounding": -50,
+      "stabbing": -15,
+      "burning": 70,
+      "freezing": 40,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_helm_gladiatorial": {
+    "modifiers": {
+      "brawling": -90,
+      "hacking": -60,
+      "pounding": -70,
+      "stabbing": -20,
+      "burning": 100,
+      "freezing": 50,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_helm_great": {
+    "modifiers": {
+      "brawling": -90,
+      "hacking": -60,
+      "pounding": -70,
+      "stabbing": -20,
+      "burning": 100,
+      "freezing": 50,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_helm_ribbed": {
+    "modifiers": {
+      "brawling": -20,
+      "hacking": -30,
+      "pounding": -40,
+      "stabbing": -10,
+      "burning": 50,
+      "freezing": 30,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_helm_spangen_cheek": {
+    "modifiers": {
+      "brawling": -50,
+      "hacking": -50,
+      "pounding": -60,
+      "stabbing": -20,
+      "burning": 70,
+      "freezing": 40,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_helm_spangen_face": {
+    "modifiers": {
+      "brawling": -50,
+      "hacking": -50,
+      "pounding": -60,
+      "stabbing": -20,
+      "burning": 70,
+      "freezing": 40,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_helm_spangen_nasal": {
+    "modifiers": {
+      "brawling": -50,
+      "hacking": -50,
+      "pounding": -60,
+      "stabbing": -20,
+      "burning": 70,
+      "freezing": 40,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_lamellar": {
+    "modifiers": {
+      "brawling": -60,
+      "hacking": -50,
+      "pounding": -30,
+      "stabbing": -15,
+      "burning": 100,
+      "freezing": 30,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_leather": {
+    "modifiers": {
+      "brawling": -40,
+      "hacking": -30,
+      "pounding": -20,
+      "stabbing": -10,
+      "burning": -20,
+      "freezing": -30,
+      "electrocution": -30,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_leather_studded": {
+    "modifiers": {
+      "brawling": -20,
+      "hacking": -10,
+      "pounding": -5,
+      "stabbing": null,
+      "burning": -10,
+      "freezing": -25,
+      "electrocution": -30,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_muscle_mail": {
+    "modifiers": {
+      "brawling": -90,
+      "hacking": -60,
+      "pounding": -70,
+      "stabbing": -20,
+      "burning": 100,
+      "freezing": 50,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_pauldrons": {
+    "modifiers": {
+      "brawling": -90,
+      "hacking": -60,
+      "pounding": -70,
+      "stabbing": -20,
+      "burning": 100,
+      "freezing": 50,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_platemail_ceremonial": {
+    "modifiers": {
+      "brawling": -90,
+      "hacking": -60,
+      "pounding": -70,
+      "stabbing": -20,
+      "burning": 100,
+      "freezing": 50,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_platemail_suit": {
+    "modifiers": {
+      "brawling": -90,
+      "hacking": -60,
+      "pounding": -70,
+      "stabbing": -20,
+      "burning": 100,
+      "freezing": 50,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_sabatons": {
+    "modifiers": {
+      "brawling": -90,
+      "hacking": -60,
+      "pounding": -70,
+      "stabbing": -20,
+      "burning": 100,
+      "freezing": 50,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_scalemail_brass": {
+    "modifiers": {
+      "brawling": -80,
+      "hacking": -50,
+      "pounding": -30,
+      "stabbing": -10,
+      "burning": 70,
+      "freezing": 30,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_scalemail_brass_iron": {
+    "modifiers": {
+      "brawling": -80,
+      "hacking": -50,
+      "pounding": -30,
+      "stabbing": -10,
+      "burning": 70,
+      "freezing": 30,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_scalemail_bronze": {
+    "modifiers": {
+      "brawling": -80,
+      "hacking": -50,
+      "pounding": -30,
+      "stabbing": -10,
+      "burning": 70,
+      "freezing": 30,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_scalemail_iron": {
+    "modifiers": {
+      "brawling": -80,
+      "hacking": -50,
+      "pounding": -30,
+      "stabbing": -10,
+      "burning": 70,
+      "freezing": 30,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_scalemail_steel": {
+    "modifiers": {
+      "brawling": -80,
+      "hacking": -50,
+      "pounding": -30,
+      "stabbing": -10,
+      "burning": 70,
+      "freezing": 30,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_segmented": {
+    "modifiers": {
+      "brawling": -60,
+      "hacking": -50,
+      "pounding": -70,
+      "stabbing": -20,
+      "burning": 100,
+      "freezing": 50,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_shield_body_wood": {
+    "modifiers": {
+      "brawling": -90,
+      "hacking": -60,
+      "pounding": -70,
+      "stabbing": -20,
+      "burning": -30,
+      "freezing": null,
+      "electrocution": -90,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_shield_heater_steel": {
+    "modifiers": {
+      "brawling": -90,
+      "hacking": -60,
+      "pounding": -70,
+      "stabbing": -20,
+      "burning": 20,
+      "freezing": null,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_shield_heater_wood": {
+    "modifiers": {
+      "brawling": -90,
+      "hacking": -60,
+      "pounding": -70,
+      "stabbing": -20,
+      "burning": -30,
+      "freezing": null,
+      "electrocution": -90,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_shield_kite_wood": {
+    "modifiers": {
+      "brawling": -90,
+      "hacking": -60,
+      "pounding": -70,
+      "stabbing": -20,
+      "burning": -30,
+      "freezing": null,
+      "electrocution": -90,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_shield_round_bronze": {
+    "modifiers": {
+      "brawling": -90,
+      "hacking": -60,
+      "pounding": -70,
+      "stabbing": -20,
+      "burning": 20,
+      "freezing": null,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_shield_round_steel": {
+    "modifiers": {
+      "brawling": -90,
+      "hacking": -60,
+      "pounding": -70,
+      "stabbing": -20,
+      "burning": 20,
+      "freezing": null,
+      "electrocution": null,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  },
+  "armor_shield_round_wood": {
+    "modifiers": {
+      "brawling": -90,
+      "hacking": -60,
+      "pounding": -70,
+      "stabbing": -20,
+      "burning": -30,
+      "freezing": null,
+      "electrocution": -90,
+      "corrosion": null,
+      "sonic": null,
+      "wind": null
+    },
+    "source_page": 479,
+    "additional_source_page": 480
+  }
+}

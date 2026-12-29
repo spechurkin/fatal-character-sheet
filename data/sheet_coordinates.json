@@ -1,0 +1,2441 @@
+{
+  "abilities": {
+    "font_size": 8,
+    "modifier_width": 70,
+    "modifier_x": 215,
+    "page": 0,
+    "rows": [
+      [
+        "Physique",
+        "Physical Fitness",
+        469.9
+      ],
+      [
+        "Physique",
+        "Strength",
+        456.5
+      ],
+      [
+        "Physique",
+        "Bodily Attractiveness",
+        443.1
+      ],
+      [
+        "Physique",
+        "Health",
+        429.7
+      ],
+      [
+        "Charisma",
+        "Facial",
+        403.0
+      ],
+      [
+        "Charisma",
+        "Vocal",
+        389.6
+      ],
+      [
+        "Charisma",
+        "Kinetic",
+        376.3
+      ],
+      [
+        "Charisma",
+        "Rhetorical",
+        362.9
+      ],
+      [
+        "Dexterity",
+        "Hand-Eye Coordination",
+        336.2
+      ],
+      [
+        "Dexterity",
+        "Agility",
+        322.8
+      ],
+      [
+        "Dexterity",
+        "Reaction Speed",
+        309.4
+      ],
+      [
+        "Dexterity",
+        "Enunciation",
+        296.1
+      ],
+      [
+        "Intelligence",
+        "Language",
+        269.3
+      ],
+      [
+        "Intelligence",
+        "Math",
+        256.0
+      ],
+      [
+        "Intelligence",
+        "Analytic",
+        242.6
+      ],
+      [
+        "Intelligence",
+        "Spatial",
+        229.2
+      ],
+      [
+        "Wisdom",
+        "Drive",
+        202.5
+      ],
+      [
+        "Wisdom",
+        "Intuition",
+        189.1
+      ],
+      [
+        "Wisdom",
+        "Common Sense",
+        175.8
+      ],
+      [
+        "Wisdom",
+        "Reflection",
+        162.4
+      ]
+    ],
+    "score_width": 29,
+    "score_x": 181
+  },
+  "fields": {
+    "age": {
+      "page": 0,
+      "x": 99,
+      "y": 647.2,
+      "width": 60,
+      "font_size": 8
+    },
+    "anal_circumference": {
+      "page": 1,
+      "x": 188,
+      "y": 84.8,
+      "width": 107,
+      "font_size": 8,
+      "adult_only": true
+    },
+    "areola_diameter": {
+      "page": 1,
+      "x": 371,
+      "y": 113.4,
+      "width": 42,
+      "font_size": 8,
+      "adult_only": true
+    },
+    "areola_hue": {
+      "page": 1,
+      "x": 468,
+      "y": 113.4,
+      "width": 60,
+      "font_size": 8,
+      "adult_only": true
+    },
+    "attractive_feature": {
+      "page": 0,
+      "x": 190,
+      "y": 571.7,
+      "width": 80,
+      "font_size": 8
+    },
+    "base_current_armor": {
+      "page": 9,
+      "x": 57,
+      "y": 194,
+      "width": 73,
+      "font_size": 9
+    },
+    "bench_press": {
+      "page": 0,
+      "x": 465,
+      "y": 456.5,
+      "width": 32,
+      "font_size": 8
+    },
+    "birth_day": {
+      "page": 0,
+      "x": 357,
+      "y": 590.6,
+      "width": 25,
+      "font_size": 8
+    },
+    "birth_month": {
+      "page": 0,
+      "x": 321,
+      "y": 590.6,
+      "width": 25,
+      "font_size": 8
+    },
+    "birth_rank": {
+      "page": 0,
+      "x": 491,
+      "y": 647.2,
+      "width": 59,
+      "font_size": 8
+    },
+    "birth_status": {
+      "page": 0,
+      "x": 493,
+      "y": 628.3,
+      "width": 58,
+      "font_size": 8
+    },
+    "birth_year": {
+      "page": 0,
+      "x": 393,
+      "y": 590.6,
+      "width": 31,
+      "font_size": 8
+    },
+    "birthplace": {
+      "page": 0,
+      "x": 485,
+      "y": 609.5,
+      "width": 66,
+      "font_size": 8
+    },
+    "bmi": {
+      "page": 0,
+      "x": 459,
+      "y": 571.7,
+      "width": 92,
+      "font_size": 8
+    },
+    "brawling_attacks": {
+      "page": 0,
+      "x": 409,
+      "y": 322.8,
+      "width": 20,
+      "font_size": 8
+    },
+    "breadth": {
+      "page": 0,
+      "x": 318,
+      "y": 571.7,
+      "width": 106,
+      "font_size": 8
+    },
+    "casting_percent": {
+      "page": 0,
+      "x": 471,
+      "y": 296.1,
+      "width": 80,
+      "font_size": 8
+    },
+    "choleric": {
+      "page": 1,
+      "x": 392,
+      "y": 699.0,
+      "width": 68,
+      "font_size": 8
+    },
+    "clean_and_jerk": {
+      "page": 0,
+      "x": 389,
+      "y": 456.5,
+      "width": 39,
+      "font_size": 8
+    },
+    "cup_size": {
+      "page": 1,
+      "x": 340,
+      "y": 84.8,
+      "width": 73,
+      "font_size": 8,
+      "adult_only": true,
+      "gender": "Female"
+    },
+    "dead_lift": {
+      "page": 0,
+      "x": 522,
+      "y": 456.5,
+      "width": 29,
+      "font_size": 8
+    },
+    "debauchery": {
+      "page": 0,
+      "x": 232,
+      "y": 628.3,
+      "width": 32,
+      "font_size": 8,
+      "adult_only": true
+    },
+    "disposition": {
+      "page": 1,
+      "x": 194,
+      "y": 686.3,
+      "width": 88,
+      "font_size": 8
+    },
+    "disposition_morality": {
+      "page": 1,
+      "x": 144,
+      "y": 673.5,
+      "width": 138,
+      "font_size": 8
+    },
+    "ethical_points": {
+      "page": 1,
+      "x": 205,
+      "y": 711.8,
+      "width": 77,
+      "font_size": 8
+    },
+    "eyes": {
+      "page": 0,
+      "x": 196,
+      "y": 647.2,
+      "width": 68,
+      "font_size": 8
+    },
+    "facial_feature": {
+      "page": 0,
+      "x": 344,
+      "y": 609.5,
+      "width": 84,
+      "font_size": 8
+    },
+    "finger_precision": {
+      "page": 0,
+      "x": 156,
+      "y": 533.9,
+      "width": 395,
+      "font_size": 8
+    },
+    "fist_circumference": {
+      "page": 1,
+      "x": 496.5,
+      "y": 84.8,
+      "width": 33.0,
+      "font_size": 8
+    },
+    "foot_size": {
+      "page": 1,
+      "x": 459,
+      "y": 99.1,
+      "width": 69,
+      "font_size": 8
+    },
+    "gender": {
+      "page": 0,
+      "x": 315,
+      "y": 722.7,
+      "width": 110,
+      "font_size": 8
+    },
+    "hair_color": {
+      "page": 0,
+      "x": 134,
+      "y": 609.5,
+      "width": 29,
+      "font_size": 8
+    },
+    "hair_length": {
+      "page": 0,
+      "x": 138,
+      "y": 590.6,
+      "width": 27,
+      "font_size": 8
+    },
+    "hair_thickness": {
+      "page": 0,
+      "x": 244,
+      "y": 609.5,
+      "width": 26,
+      "font_size": 8
+    },
+    "hair_type": {
+      "page": 0,
+      "x": 221.5,
+      "y": 595.0,
+      "width": 48.0,
+      "font_size": 6.5,
+      "max_lines": 2,
+      "line_height": 6.5
+    },
+    "handedness": {
+      "page": 1,
+      "x": 470,
+      "y": 56.3,
+      "width": 58,
+      "font_size": 8
+    },
+    "head_circumference": {
+      "page": 1,
+      "x": 503,
+      "y": 70.6,
+      "width": 25,
+      "font_size": 8
+    },
+    "health_immunity": {
+      "page": 0,
+      "x": 467,
+      "y": 429.7,
+      "width": 30,
+      "font_size": 8
+    },
+    "health_intoxication": {
+      "page": 0,
+      "x": 336,
+      "y": 429.7,
+      "width": 26,
+      "font_size": 8
+    },
+    "height": {
+      "page": 0,
+      "x": 114,
+      "y": 666.1,
+      "width": 49,
+      "font_size": 8
+    },
+    "homeland": {
+      "page": 0,
+      "x": 131,
+      "y": 685.0,
+      "width": 133,
+      "font_size": 8
+    },
+    "hymen_resistance": {
+      "page": 1,
+      "x": 379,
+      "y": 56.3,
+      "width": 34,
+      "font_size": 8,
+      "adult_only": true,
+      "gender": "Female"
+    },
+    "language_limit": {
+      "page": 0,
+      "x": 306,
+      "y": 269.3,
+      "width": 56,
+      "font_size": 8
+    },
+    "level": {
+      "page": 0,
+      "x": 304,
+      "y": 685.0,
+      "width": 120,
+      "font_size": 8
+    },
+    "life_points": {
+      "page": 0,
+      "x": 261,
+      "y": 134,
+      "width": 50,
+      "font_size": 10
+    },
+    "magic_points": {
+      "page": 0,
+      "x": 322,
+      "y": 134,
+      "width": 50,
+      "font_size": 10
+    },
+    "manhood_circumference": {
+      "page": 1,
+      "x": 169,
+      "y": 99.1,
+      "width": 126,
+      "font_size": 8,
+      "adult_only": true,
+      "gender": "Male"
+    },
+    "manhood_length": {
+      "page": 1,
+      "x": 139,
+      "y": 113.4,
+      "width": 156,
+      "font_size": 8,
+      "adult_only": true,
+      "gender": "Male"
+    },
+    "marital_status": {
+      "page": 0,
+      "x": 345,
+      "y": 628.3,
+      "width": 83,
+      "font_size": 8
+    },
+    "math_level": {
+      "page": 0,
+      "x": 391,
+      "y": 256.0,
+      "width": 106,
+      "font_size": 8
+    },
+    "maximum_speech": {
+      "page": 0,
+      "x": 395,
+      "y": 296.1,
+      "width": 29,
+      "font_size": 8
+    },
+    "melancholic": {
+      "page": 1,
+      "x": 392,
+      "y": 686.3,
+      "width": 68,
+      "font_size": 8
+    },
+    "melee_damage": {
+      "page": 0,
+      "x": 321,
+      "y": 456.5,
+      "width": 41,
+      "font_size": 8
+    },
+    "moral_points": {
+      "page": 1,
+      "x": 199,
+      "y": 699.0,
+      "width": 83,
+      "font_size": 8
+    },
+    "name": {
+      "page": 0,
+      "x": 160,
+      "y": 722.7,
+      "width": 104,
+      "font_size": 8
+    },
+    "nipple_length": {
+      "page": 1,
+      "x": 362,
+      "y": 99.1,
+      "width": 51,
+      "font_size": 8,
+      "adult_only": true
+    },
+    "object_assembly": {
+      "page": 0,
+      "x": 458,
+      "y": 229.2,
+      "width": 39,
+      "font_size": 8
+    },
+    "occupation": {
+      "page": 0,
+      "x": 335,
+      "y": 703.9,
+      "width": 216,
+      "font_size": 8
+    },
+    "phlegmatic": {
+      "page": 1,
+      "x": 392,
+      "y": 673.5,
+      "width": 68,
+      "font_size": 8
+    },
+    "piety": {
+      "page": 0,
+      "x": 322,
+      "y": 77,
+      "width": 50,
+      "font_size": 10
+    },
+    "player_name": {
+      "page": 0,
+      "x": 141,
+      "y": 703.9,
+      "width": 123,
+      "font_size": 8
+    },
+    "primary_temperament": {
+      "page": 1,
+      "x": 380,
+      "y": 660.7,
+      "width": 80,
+      "font_size": 8
+    },
+    "race": {
+      "page": 0,
+      "x": 459,
+      "y": 722.7,
+      "width": 92,
+      "font_size": 8
+    },
+    "religion": {
+      "page": 0,
+      "x": 476,
+      "y": 685.0,
+      "width": 75,
+      "font_size": 8
+    },
+    "repulsive_feature": {
+      "page": 0,
+      "x": 188,
+      "y": 552.8,
+      "width": 82,
+      "font_size": 8
+    },
+    "rest_hours": {
+      "page": 0,
+      "x": 499,
+      "y": 202.5,
+      "width": 52,
+      "font_size": 8
+    },
+    "sanguine": {
+      "page": 1,
+      "x": 392,
+      "y": 711.8,
+      "width": 68,
+      "font_size": 8
+    },
+    "secondary_temperament": {
+      "page": 1,
+      "x": 390,
+      "y": 648.0,
+      "width": 70,
+      "font_size": 8
+    },
+    "sexuality": {
+      "page": 0,
+      "x": 122,
+      "y": 628.3,
+      "width": 42,
+      "font_size": 8,
+      "adult_only": true
+    },
+    "siblings": {
+      "page": 0,
+      "x": 316,
+      "y": 666.1,
+      "width": 108,
+      "font_size": 8
+    },
+    "skin": {
+      "page": 0,
+      "x": 333,
+      "y": 647.2,
+      "width": 91,
+      "font_size": 8
+    },
+    "sleep_recovery": {
+      "page": 0,
+      "x": 385,
+      "y": 309.4,
+      "width": 112,
+      "font_size": 8
+    },
+    "social_class": {
+      "page": 0,
+      "x": 491,
+      "y": 666.1,
+      "width": 60,
+      "font_size": 8
+    },
+    "sprint": {
+      "page": 0,
+      "x": 325,
+      "y": 469.9,
+      "width": 37,
+      "font_size": 8
+    },
+    "stand_seconds": {
+      "page": 0,
+      "x": 463,
+      "y": 322.8,
+      "width": 34,
+      "font_size": 8
+    },
+    "tongue_size": {
+      "page": 1,
+      "x": 354,
+      "y": 70.6,
+      "width": 59,
+      "font_size": 8
+    },
+    "unconscious_lp": {
+      "page": 0,
+      "x": 261,
+      "y": 87,
+      "width": 50,
+      "font_size": 10
+    },
+    "vaginal_circumference": {
+      "page": 1,
+      "x": 199,
+      "y": 70.6,
+      "width": 96,
+      "font_size": 8,
+      "adult_only": true,
+      "gender": "Female"
+    },
+    "vaginal_depth": {
+      "page": 1,
+      "x": 167,
+      "y": 56.3,
+      "width": 128,
+      "font_size": 8,
+      "adult_only": true,
+      "gender": "Female"
+    },
+    "vision": {
+      "page": 0,
+      "x": 465,
+      "y": 590.6,
+      "width": 91,
+      "font_size": 8
+    },
+    "vocabulary": {
+      "page": 0,
+      "x": 418,
+      "y": 269.3,
+      "width": 133,
+      "font_size": 8
+    },
+    "weight": {
+      "page": 0,
+      "x": 208,
+      "y": 666.1,
+      "width": 56,
+      "font_size": 8
+    }
+  },
+  "ru": {
+    "fields": {
+      "name": {
+        "page": 0,
+        "x": 74.2,
+        "y": 721.8,
+        "width": 195.0,
+        "font_size": 8
+      },
+      "gender": {
+        "page": 0,
+        "x": 273.2,
+        "y": 721.8,
+        "width": 153.0,
+        "font_size": 8
+      },
+      "race": {
+        "page": 0,
+        "x": 432.4,
+        "y": 721.8,
+        "width": 123.0,
+        "font_size": 8
+      },
+      "player_name": {
+        "page": 0,
+        "x": 74.2,
+        "y": 702.9,
+        "width": 195.0,
+        "font_size": 8
+      },
+      "occupation": {
+        "page": 0,
+        "x": 273.2,
+        "y": 702.9,
+        "width": 282.0,
+        "font_size": 8
+      },
+      "homeland": {
+        "page": 0,
+        "x": 74.2,
+        "y": 684.0,
+        "width": 195.0,
+        "font_size": 8
+      },
+      "level": {
+        "page": 0,
+        "x": 273.2,
+        "y": 684.0,
+        "width": 153.0,
+        "font_size": 8
+      },
+      "religion": {
+        "page": 0,
+        "x": 432.4,
+        "y": 684.0,
+        "width": 123.0,
+        "font_size": 8
+      },
+      "height": {
+        "page": 0,
+        "x": 74.2,
+        "y": 665.1,
+        "width": 90.0,
+        "font_size": 8
+      },
+      "weight": {
+        "page": 0,
+        "x": 168.0,
+        "y": 665.1,
+        "width": 101.0,
+        "font_size": 8
+      },
+      "siblings": {
+        "page": 0,
+        "x": 273.2,
+        "y": 665.1,
+        "width": 153.0,
+        "font_size": 8
+      },
+      "social_class": {
+        "page": 0,
+        "x": 432.4,
+        "y": 665.1,
+        "width": 123.0,
+        "font_size": 8
+      },
+      "age": {
+        "page": 0,
+        "x": 74.2,
+        "y": 646.3,
+        "width": 90.0,
+        "font_size": 8
+      },
+      "eyes": {
+        "page": 0,
+        "x": 168.0,
+        "y": 646.3,
+        "width": 101.0,
+        "font_size": 8
+      },
+      "skin": {
+        "page": 0,
+        "x": 273.2,
+        "y": 646.3,
+        "width": 153.0,
+        "font_size": 8
+      },
+      "birth_rank": {
+        "page": 0,
+        "x": 432.4,
+        "y": 646.3,
+        "width": 123.0,
+        "font_size": 8
+      },
+      "sexuality": {
+        "page": 0,
+        "x": 74.2,
+        "y": 627.4,
+        "width": 90.0,
+        "font_size": 8,
+        "adult_only": true
+      },
+      "debauchery": {
+        "page": 0,
+        "x": 168.0,
+        "y": 627.4,
+        "width": 101.0,
+        "font_size": 8,
+        "adult_only": true
+      },
+      "marital_status": {
+        "page": 0,
+        "x": 273.2,
+        "y": 627.4,
+        "width": 153.0,
+        "font_size": 8
+      },
+      "birth_status": {
+        "page": 0,
+        "x": 432.4,
+        "y": 627.4,
+        "width": 123.0,
+        "font_size": 8
+      },
+      "hair_color": {
+        "page": 0,
+        "x": 74.2,
+        "y": 608.5,
+        "width": 90.0,
+        "font_size": 8
+      },
+      "hair_thickness": {
+        "page": 0,
+        "x": 168.0,
+        "y": 608.5,
+        "width": 101.0,
+        "font_size": 8
+      },
+      "facial_feature": {
+        "page": 0,
+        "x": 273.2,
+        "y": 608.5,
+        "width": 153.0,
+        "font_size": 8
+      },
+      "birthplace": {
+        "page": 0,
+        "x": 432.4,
+        "y": 608.5,
+        "width": 123.0,
+        "font_size": 8
+      },
+      "hair_length": {
+        "page": 0,
+        "x": 74.2,
+        "y": 589.6,
+        "width": 90.0,
+        "font_size": 8
+      },
+      "hair_type": {
+        "page": 0,
+        "x": 168.0,
+        "y": 589.6,
+        "width": 101.0,
+        "font_size": 6.5
+      },
+      "birth_month": {
+        "page": 0,
+        "x": 321.0,
+        "y": 590.1,
+        "width": 25.0,
+        "font_size": 8
+      },
+      "birth_day": {
+        "page": 0,
+        "x": 357.0,
+        "y": 590.1,
+        "width": 25.0,
+        "font_size": 8
+      },
+      "birth_year": {
+        "page": 0,
+        "x": 393.0,
+        "y": 590.1,
+        "width": 31.0,
+        "font_size": 8
+      },
+      "vision": {
+        "page": 0,
+        "x": 432.4,
+        "y": 589.6,
+        "width": 123.0,
+        "font_size": 8
+      },
+      "attractive_feature": {
+        "page": 0,
+        "x": 74.2,
+        "y": 570.7,
+        "width": 195.0,
+        "font_size": 8
+      },
+      "breadth": {
+        "page": 0,
+        "x": 273.2,
+        "y": 570.7,
+        "width": 153.0,
+        "font_size": 8
+      },
+      "bmi": {
+        "page": 0,
+        "x": 432.4,
+        "y": 570.7,
+        "width": 123.0,
+        "font_size": 8
+      },
+      "repulsive_feature": {
+        "page": 0,
+        "x": 74.2,
+        "y": 551.8,
+        "width": 195.0,
+        "font_size": 8
+      },
+      "finger_precision": {
+        "page": 0,
+        "x": 74.2,
+        "y": 533.0,
+        "width": 480.0,
+        "font_size": 8
+      },
+      "sprint": {
+        "page": 0,
+        "x": 319.0,
+        "y": 472.1,
+        "width": 42.0,
+        "font_size": 8
+      },
+      "melee_damage": {
+        "page": 0,
+        "x": 314.5,
+        "y": 458.8,
+        "width": 46.5,
+        "font_size": 8
+      },
+      "clean_and_jerk": {
+        "page": 0,
+        "x": 394.0,
+        "y": 458.8,
+        "width": 34.5,
+        "font_size": 8
+      },
+      "bench_press": {
+        "page": 0,
+        "x": 454.0,
+        "y": 458.8,
+        "width": 43.5,
+        "font_size": 8
+      },
+      "dead_lift": {
+        "page": 0,
+        "x": 521.0,
+        "y": 458.8,
+        "width": 34.5,
+        "font_size": 8
+      },
+      "health_intoxication": {
+        "page": 0,
+        "x": 336.0,
+        "y": 432.0,
+        "width": 25.0,
+        "font_size": 8
+      },
+      "health_immunity": {
+        "page": 0,
+        "x": 470.5,
+        "y": 432.0,
+        "width": 27.0,
+        "font_size": 8
+      },
+      "brawling_attacks": {
+        "page": 0,
+        "x": 399.0,
+        "y": 325.1,
+        "width": 29.5,
+        "font_size": 8
+      },
+      "stand_seconds": {
+        "page": 0,
+        "x": 468.5,
+        "y": 325.1,
+        "width": 29.0,
+        "font_size": 8
+      },
+      "sleep_recovery": {
+        "page": 0,
+        "x": 398.0,
+        "y": 311.7,
+        "width": 99.5,
+        "font_size": 8
+      },
+      "maximum_speech": {
+        "page": 0,
+        "x": 364.0,
+        "y": 298.4,
+        "width": 64.5,
+        "font_size": 8
+      },
+      "casting_percent": {
+        "page": 0,
+        "x": 475.5,
+        "y": 298.4,
+        "width": 80.0,
+        "font_size": 8
+      },
+      "language_limit": {
+        "page": 0,
+        "x": 303.0,
+        "y": 271.6,
+        "width": 58.0,
+        "font_size": 8
+      },
+      "vocabulary": {
+        "page": 0,
+        "x": 424.0,
+        "y": 271.6,
+        "width": 131.5,
+        "font_size": 8
+      },
+      "math_level": {
+        "page": 0,
+        "x": 384.5,
+        "y": 258.2,
+        "width": 113.0,
+        "font_size": 8
+      },
+      "object_assembly": {
+        "page": 0,
+        "x": 402.5,
+        "y": 231.5,
+        "width": 95.0,
+        "font_size": 8
+      },
+      "rest_hours": {
+        "page": 0,
+        "x": 479.5,
+        "y": 204.8,
+        "width": 76.0,
+        "font_size": 8
+      },
+      "life_points": {
+        "page": 0,
+        "x": 261,
+        "y": 134,
+        "width": 50,
+        "font_size": 10
+      },
+      "magic_points": {
+        "page": 0,
+        "x": 322,
+        "y": 134,
+        "width": 50,
+        "font_size": 10
+      },
+      "unconscious_lp": {
+        "page": 0,
+        "x": 261,
+        "y": 87,
+        "width": 50,
+        "font_size": 10
+      },
+      "piety": {
+        "page": 0,
+        "x": 322,
+        "y": 87,
+        "width": 50,
+        "font_size": 10
+      },
+      "ethical_points": {
+        "page": 1,
+        "x": 200.5,
+        "y": 714.0,
+        "width": 81.5,
+        "font_size": 8
+      },
+      "moral_points": {
+        "page": 1,
+        "x": 191.5,
+        "y": 701.2,
+        "width": 90.5,
+        "font_size": 8
+      },
+      "disposition": {
+        "page": 1,
+        "x": 178.0,
+        "y": 688.5,
+        "width": 104.0,
+        "font_size": 8
+      },
+      "disposition_morality": {
+        "page": 1,
+        "x": 143.0,
+        "y": 675.7,
+        "width": 139.0,
+        "font_size": 8
+      },
+      "sanguine": {
+        "page": 1,
+        "x": 392.0,
+        "y": 714.0,
+        "width": 68.0,
+        "font_size": 8
+      },
+      "choleric": {
+        "page": 1,
+        "x": 392.0,
+        "y": 701.2,
+        "width": 68.0,
+        "font_size": 8
+      },
+      "melancholic": {
+        "page": 1,
+        "x": 392.0,
+        "y": 688.5,
+        "width": 68.0,
+        "font_size": 8
+      },
+      "phlegmatic": {
+        "page": 1,
+        "x": 392.0,
+        "y": 675.7,
+        "width": 68.0,
+        "font_size": 8
+      },
+      "primary_temperament": {
+        "page": 1,
+        "x": 364.0,
+        "y": 663.0,
+        "width": 96.0,
+        "font_size": 8
+      },
+      "secondary_temperament": {
+        "page": 1,
+        "x": 369.0,
+        "y": 650.2,
+        "width": 91.0,
+        "font_size": 8
+      },
+      "manhood_length": {
+        "page": 1,
+        "x": 124.5,
+        "y": 115.5,
+        "width": 170.5,
+        "font_size": 8,
+        "adult_only": true,
+        "gender": "Male"
+      },
+      "manhood_circumference": {
+        "page": 1,
+        "x": 142.5,
+        "y": 101.3,
+        "width": 152.5,
+        "font_size": 8,
+        "adult_only": true,
+        "gender": "Male"
+      },
+      "anal_circumference": {
+        "page": 1,
+        "x": 161.5,
+        "y": 87.0,
+        "width": 133.5,
+        "font_size": 8,
+        "adult_only": true
+      },
+      "vaginal_circumference": {
+        "page": 1,
+        "x": 171.5,
+        "y": 72.7,
+        "width": 123.5,
+        "font_size": 8,
+        "adult_only": true,
+        "gender": "Female"
+      },
+      "vaginal_depth": {
+        "page": 1,
+        "x": 160.0,
+        "y": 58.5,
+        "width": 135.0,
+        "font_size": 8,
+        "adult_only": true,
+        "gender": "Female"
+      },
+      "areola_diameter": {
+        "page": 1,
+        "x": 356.0,
+        "y": 115.5,
+        "width": 56.0,
+        "font_size": 8,
+        "adult_only": true
+      },
+      "nipple_length": {
+        "page": 1,
+        "x": 342.5,
+        "y": 101.3,
+        "width": 69.5,
+        "font_size": 8,
+        "adult_only": true
+      },
+      "cup_size": {
+        "page": 1,
+        "x": 349.0,
+        "y": 87.0,
+        "width": 63.0,
+        "font_size": 8,
+        "adult_only": true,
+        "gender": "Female"
+      },
+      "tongue_size": {
+        "page": 1,
+        "x": 345.0,
+        "y": 72.7,
+        "width": 67.0,
+        "font_size": 8
+      },
+      "hymen_resistance": {
+        "page": 1,
+        "x": 372.5,
+        "y": 58.5,
+        "width": 39.5,
+        "font_size": 8,
+        "adult_only": true,
+        "gender": "Female"
+      },
+      "areola_hue": {
+        "page": 1,
+        "x": 470.0,
+        "y": 115.5,
+        "width": 59.0,
+        "font_size": 8,
+        "adult_only": true
+      },
+      "foot_size": {
+        "page": 1,
+        "x": 460.5,
+        "y": 101.3,
+        "width": 68.5,
+        "font_size": 8
+      },
+      "fist_circumference": {
+        "page": 1,
+        "x": 478.0,
+        "y": 87.0,
+        "width": 51.0,
+        "font_size": 8
+      },
+      "head_circumference": {
+        "page": 1,
+        "x": 479.5,
+        "y": 72.7,
+        "width": 49.5,
+        "font_size": 8
+      },
+      "handedness": {
+        "page": 1,
+        "x": 462.5,
+        "y": 58.5,
+        "width": 66.5,
+        "font_size": 8
+      }
+    },
+    "health_notes": {
+      "allergy_x": 136.0,
+      "mental_x": 205.5
+    },
+    "spells": {
+      "name_x": 133.2,
+      "name_width": 160.0,
+      "discipline_x": 349.1,
+      "discipline_width": 194.0,
+      "level_x": 119.6,
+      "level_width": 58.0,
+      "chant_x": 181.3,
+      "chant_width": 132.0,
+      "points_x": 406.4,
+      "points_width": 136.0,
+      "ingredients_x": 138.9,
+      "ingredients_width": 404.0
+    }
+  },
+  "skills": {
+    "columns": {
+      "4": [
+        371.9,
+        426.8,
+        470.1,
+        513.5,
+        557.6
+      ],
+      "5": [
+        356.2,
+        410.4,
+        453.2,
+        496.1,
+        539.6
+      ],
+      "6": [
+        376.7,
+        430.2,
+        472.4,
+        514.7,
+        557.7
+      ],
+      "7": [
+        359.0,
+        412.4,
+        454.6,
+        496.7,
+        539.7
+      ],
+      "8": [
+        376.7,
+        430.2,
+        472.4,
+        514.7,
+        557.7
+      ]
+    },
+    "rows": [
+      {
+        "id": "acting_drama",
+        "page": 4,
+        "y": 686.0
+      },
+      {
+        "id": "agriculture",
+        "page": 4,
+        "y": 673.4
+      },
+      {
+        "id": "aim",
+        "page": 4,
+        "y": 660.8
+      },
+      {
+        "id": "ambidexterity",
+        "page": 4,
+        "y": 648.2
+      },
+      {
+        "id": "anatomy",
+        "page": 4,
+        "y": 635.6
+      },
+      {
+        "id": "animal_conditioning",
+        "page": 4,
+        "y": 623.0
+      },
+      {
+        "id": "animal_handling",
+        "page": 4,
+        "y": 610.4
+      },
+      {
+        "id": "appraise",
+        "page": 4,
+        "y": 597.8
+      },
+      {
+        "id": "architecture",
+        "page": 4,
+        "y": 585.2
+      },
+      {
+        "id": "armor_general_type",
+        "page": 4,
+        "y": 572.6
+      },
+      {
+        "id": "armor_specific",
+        "page": 4,
+        "y": 560.0
+      },
+      {
+        "id": "armorsmithing",
+        "page": 4,
+        "y": 547.3
+      },
+      {
+        "id": "balance",
+        "page": 4,
+        "y": 534.7
+      },
+      {
+        "id": "basketweaving",
+        "page": 4,
+        "y": 522.1
+      },
+      {
+        "id": "blacksmithing",
+        "page": 4,
+        "y": 509.5
+      },
+      {
+        "id": "blindfighting",
+        "page": 4,
+        "y": 496.9
+      },
+      {
+        "id": "bookbinding",
+        "page": 4,
+        "y": 484.3
+      },
+      {
+        "id": "brass_smithing",
+        "page": 4,
+        "y": 471.7
+      },
+      {
+        "id": "brawling",
+        "page": 4,
+        "y": 459.1
+      },
+      {
+        "id": "brewing",
+        "page": 4,
+        "y": 446.5
+      },
+      {
+        "id": "brickmaking",
+        "page": 4,
+        "y": 433.9
+      },
+      {
+        "id": "candlemaking",
+        "page": 4,
+        "y": 421.3
+      },
+      {
+        "id": "carpentry",
+        "page": 4,
+        "y": 408.7
+      },
+      {
+        "id": "cartography",
+        "page": 4,
+        "y": 396.1
+      },
+      {
+        "id": "catching",
+        "page": 4,
+        "y": 383.5
+      },
+      {
+        "id": "charioteering",
+        "page": 4,
+        "y": 370.9
+      },
+      {
+        "id": "chemistry",
+        "page": 4,
+        "y": 358.3
+      },
+      {
+        "id": "cleaning",
+        "page": 4,
+        "y": 345.7
+      },
+      {
+        "id": "climb",
+        "page": 4,
+        "y": 333.1
+      },
+      {
+        "id": "clockmaking",
+        "page": 4,
+        "y": 320.5
+      },
+      {
+        "id": "cobbling",
+        "page": 4,
+        "y": 307.9
+      },
+      {
+        "id": "comedy_buffoonery",
+        "page": 4,
+        "y": 295.3
+      },
+      {
+        "id": "comedy_physical",
+        "page": 4,
+        "y": 282.7
+      },
+      {
+        "id": "comedy_pun",
+        "page": 4,
+        "y": 270.1
+      },
+      {
+        "id": "constellations",
+        "page": 4,
+        "y": 257.5
+      },
+      {
+        "id": "contortion",
+        "page": 4,
+        "y": 244.9
+      },
+      {
+        "id": "cooking",
+        "page": 4,
+        "y": 232.3
+      },
+      {
+        "id": "coppersmithing",
+        "page": 4,
+        "y": 219.7
+      },
+      {
+        "id": "cosmetics",
+        "page": 4,
+        "y": 207.1
+      },
+      {
+        "id": "cosmos_general_planes",
+        "page": 4,
+        "y": 194.5
+      },
+      {
+        "id": "cosmos_specific_plane",
+        "page": 4,
+        "y": 181.9
+      },
+      {
+        "id": "dance",
+        "page": 4,
+        "y": 169.2
+      },
+      {
+        "id": "delousing",
+        "page": 4,
+        "y": 156.6
+      },
+      {
+        "id": "diagnosing",
+        "page": 4,
+        "y": 144.0
+      },
+      {
+        "id": "direction_sense",
+        "page": 4,
+        "y": 131.4
+      },
+      {
+        "id": "disarm",
+        "page": 4,
+        "y": 118.8
+      },
+      {
+        "id": "disguise",
+        "page": 4,
+        "y": 106.2
+      },
+      {
+        "id": "dismemberment",
+        "page": 4,
+        "y": 93.6
+      },
+      {
+        "id": "divination_alectromancy",
+        "page": 4,
+        "y": 81.0
+      },
+      {
+        "id": "divination_anthropomancy",
+        "page": 4,
+        "y": 68.4
+      },
+      {
+        "id": "divination_aspidomancy",
+        "page": 4,
+        "y": 55.8
+      },
+      {
+        "id": "divination_astrology",
+        "page": 5,
+        "y": 686.0
+      },
+      {
+        "id": "divination_austromancy",
+        "page": 5,
+        "y": 673.4
+      },
+      {
+        "id": "divination_axinomancy",
+        "page": 5,
+        "y": 660.8
+      },
+      {
+        "id": "divination_belomancy",
+        "page": 5,
+        "y": 648.2
+      },
+      {
+        "id": "divination_ceraunoscopy",
+        "page": 5,
+        "y": 635.6
+      },
+      {
+        "id": "divination_chiromancy",
+        "page": 5,
+        "y": 623.0
+      },
+      {
+        "id": "divination_cleromancy",
+        "page": 5,
+        "y": 610.4
+      },
+      {
+        "id": "divination_crystalomancy",
+        "page": 5,
+        "y": 597.8
+      },
+      {
+        "id": "divination_dririmancy",
+        "page": 5,
+        "y": 585.2
+      },
+      {
+        "id": "divination_gastromancy",
+        "page": 5,
+        "y": 572.6
+      },
+      {
+        "id": "divination_gyromancy",
+        "page": 5,
+        "y": 560.0
+      },
+      {
+        "id": "divination_hydromancy",
+        "page": 5,
+        "y": 547.3
+      },
+      {
+        "id": "divination_libanomancy",
+        "page": 5,
+        "y": 534.7
+      },
+      {
+        "id": "divination_lithomancy",
+        "page": 5,
+        "y": 522.1
+      },
+      {
+        "id": "divination_lunomancy",
+        "page": 5,
+        "y": 509.5
+      },
+      {
+        "id": "divination_necromancy",
+        "page": 5,
+        "y": 496.9
+      },
+      {
+        "id": "divination_numerology",
+        "page": 5,
+        "y": 484.3
+      },
+      {
+        "id": "divination_omphalomancy",
+        "page": 5,
+        "y": 471.7
+      },
+      {
+        "id": "divination_oneiromancy",
+        "page": 5,
+        "y": 459.1
+      },
+      {
+        "id": "divination_onomancy",
+        "page": 5,
+        "y": 446.5
+      },
+      {
+        "id": "divination_oomancy",
+        "page": 5,
+        "y": 433.9
+      },
+      {
+        "id": "divination_ornithomancy",
+        "page": 5,
+        "y": 421.3
+      },
+      {
+        "id": "divination_pyromancy",
+        "page": 5,
+        "y": 408.7
+      },
+      {
+        "id": "divination_scatomancy",
+        "page": 5,
+        "y": 396.1
+      },
+      {
+        "id": "divination_sortilege",
+        "page": 5,
+        "y": 383.5
+      },
+      {
+        "id": "divination_stichomancy",
+        "page": 5,
+        "y": 370.9
+      },
+      {
+        "id": "divination_urimancy",
+        "page": 5,
+        "y": 358.3
+      },
+      {
+        "id": "divination_xenomancy",
+        "page": 5,
+        "y": 345.7
+      },
+      {
+        "id": "dying",
+        "page": 5,
+        "y": 320.5
+      },
+      {
+        "id": "enameling",
+        "page": 5,
+        "y": 307.9
+      },
+      {
+        "id": "engraving",
+        "page": 5,
+        "y": 295.3
+      },
+      {
+        "id": "etiquette",
+        "page": 5,
+        "y": 282.7
+      },
+      {
+        "id": "fishing",
+        "page": 5,
+        "y": 270.1
+      },
+      {
+        "id": "fletching",
+        "page": 5,
+        "y": 257.5
+      },
+      {
+        "id": "foresting",
+        "page": 5,
+        "y": 244.9
+      },
+      {
+        "id": "forgery",
+        "page": 5,
+        "y": 232.3
+      },
+      {
+        "id": "gambling",
+        "page": 5,
+        "y": 219.7
+      },
+      {
+        "id": "gemcutting",
+        "page": 5,
+        "y": 207.1
+      },
+      {
+        "id": "genealogy",
+        "page": 5,
+        "y": 194.5
+      },
+      {
+        "id": "girdlemaking",
+        "page": 5,
+        "y": 181.9
+      },
+      {
+        "id": "glassblowing",
+        "page": 5,
+        "y": 169.2
+      },
+      {
+        "id": "glovemaking",
+        "page": 5,
+        "y": 156.6
+      },
+      {
+        "id": "goldsmithing",
+        "page": 5,
+        "y": 144.0
+      },
+      {
+        "id": "grooming",
+        "page": 5,
+        "y": 131.4
+      },
+      {
+        "id": "haggling",
+        "page": 5,
+        "y": 118.8
+      },
+      {
+        "id": "hairstyling",
+        "page": 5,
+        "y": 106.2
+      },
+      {
+        "id": "hatmaking",
+        "page": 5,
+        "y": 93.6
+      },
+      {
+        "id": "heraldry",
+        "page": 5,
+        "y": 81.0
+      },
+      {
+        "id": "herbalism",
+        "page": 5,
+        "y": 68.4
+      },
+      {
+        "id": "hewing",
+        "page": 5,
+        "y": 55.8
+      },
+      {
+        "id": "hide",
+        "page": 6,
+        "y": 685.0
+      },
+      {
+        "id": "history_cultural",
+        "page": 6,
+        "y": 672.2
+      },
+      {
+        "id": "history_legendary",
+        "page": 6,
+        "y": 659.3
+      },
+      {
+        "id": "history_local",
+        "page": 6,
+        "y": 646.5
+      },
+      {
+        "id": "history_military",
+        "page": 6,
+        "y": 633.6
+      },
+      {
+        "id": "hunting",
+        "page": 6,
+        "y": 620.8
+      },
+      {
+        "id": "hurl",
+        "page": 6,
+        "y": 608.0
+      },
+      {
+        "id": "impaling",
+        "page": 6,
+        "y": 595.1
+      },
+      {
+        "id": "inkmaking",
+        "page": 6,
+        "y": 582.3
+      },
+      {
+        "id": "intimidation",
+        "page": 6,
+        "y": 569.4
+      },
+      {
+        "id": "juggling",
+        "page": 6,
+        "y": 556.6
+      },
+      {
+        "id": "jump",
+        "page": 6,
+        "y": 543.8
+      },
+      {
+        "id": "language_read_write",
+        "page": 6,
+        "y": 530.9
+      },
+      {
+        "id": "language_speak",
+        "page": 6,
+        "y": 518.1
+      },
+      {
+        "id": "law",
+        "page": 6,
+        "y": 505.2
+      },
+      {
+        "id": "locksmithing",
+        "page": 6,
+        "y": 492.4
+      },
+      {
+        "id": "lock_picking",
+        "page": 6,
+        "y": 479.6
+      },
+      {
+        "id": "logic",
+        "page": 6,
+        "y": 466.7
+      },
+      {
+        "id": "mangling",
+        "page": 6,
+        "y": 453.9
+      },
+      {
+        "id": "massage",
+        "page": 6,
+        "y": 441.1
+      },
+      {
+        "id": "math_algebra",
+        "page": 6,
+        "y": 428.2
+      },
+      {
+        "id": "math_fundamental",
+        "page": 6,
+        "y": 415.4
+      },
+      {
+        "id": "math_geometry",
+        "page": 6,
+        "y": 402.5
+      },
+      {
+        "id": "math_trigonometry",
+        "page": 6,
+        "y": 389.7
+      },
+      {
+        "id": "milking",
+        "page": 6,
+        "y": 376.9
+      },
+      {
+        "id": "milling",
+        "page": 6,
+        "y": 364.0
+      },
+      {
+        "id": "mining",
+        "page": 6,
+        "y": 351.2
+      },
+      {
+        "id": "minting",
+        "page": 6,
+        "y": 338.3
+      },
+      {
+        "id": "mountaineering",
+        "page": 6,
+        "y": 325.5
+      },
+      {
+        "id": "mounted_archery",
+        "page": 6,
+        "y": 312.7
+      },
+      {
+        "id": "music_counterpoint",
+        "page": 6,
+        "y": 299.8
+      },
+      {
+        "id": "music_theory",
+        "page": 6,
+        "y": 287.0
+      },
+      {
+        "id": "musical_instrument",
+        "page": 6,
+        "y": 274.1
+      },
+      {
+        "id": "nature_animals",
+        "page": 6,
+        "y": 261.3
+      },
+      {
+        "id": "nature_beasts",
+        "page": 6,
+        "y": 248.5
+      },
+      {
+        "id": "nature_birds",
+        "page": 6,
+        "y": 235.6
+      },
+      {
+        "id": "nature_fish",
+        "page": 6,
+        "y": 222.8
+      },
+      {
+        "id": "nature_geography",
+        "page": 6,
+        "y": 209.9
+      },
+      {
+        "id": "nature_humanoids",
+        "page": 6,
+        "y": 197.1
+      },
+      {
+        "id": "nature_minerals",
+        "page": 6,
+        "y": 184.3
+      },
+      {
+        "id": "nature_mycology",
+        "page": 6,
+        "y": 171.4
+      },
+      {
+        "id": "nature_plants",
+        "page": 6,
+        "y": 158.6
+      },
+      {
+        "id": "nature_trees",
+        "page": 6,
+        "y": 145.7
+      },
+      {
+        "id": "painting",
+        "page": 6,
+        "y": 132.9
+      },
+      {
+        "id": "papermaking",
+        "page": 6,
+        "y": 120.1
+      },
+      {
+        "id": "parry",
+        "page": 6,
+        "y": 107.2
+      },
+      {
+        "id": "perfumemaking",
+        "page": 6,
+        "y": 94.4
+      },
+      {
+        "id": "persuasion",
+        "page": 6,
+        "y": 81.5
+      },
+      {
+        "id": "pewtersmithing",
+        "page": 6,
+        "y": 68.7
+      },
+      {
+        "id": "philosophy",
+        "page": 6,
+        "y": 55.9
+      },
+      {
+        "id": "pick_pocket",
+        "page": 7,
+        "y": 685.0
+      },
+      {
+        "id": "pottery",
+        "page": 7,
+        "y": 672.2
+      },
+      {
+        "id": "pursemaking",
+        "page": 7,
+        "y": 659.3
+      },
+      {
+        "id": "read_lips",
+        "page": 7,
+        "y": 646.5
+      },
+      {
+        "id": "religion_cultural",
+        "page": 7,
+        "y": 633.6
+      },
+      {
+        "id": "religion_specific",
+        "page": 7,
+        "y": 620.8
+      },
+      {
+        "id": "remember_detail",
+        "page": 7,
+        "y": 608.0
+      },
+      {
+        "id": "research_library",
+        "page": 7,
+        "y": 595.1
+      },
+      {
+        "id": "riding",
+        "page": 7,
+        "y": 582.3
+      },
+      {
+        "id": "ritual_complex",
+        "page": 7,
+        "y": 569.4
+      },
+      {
+        "id": "ropemaking",
+        "page": 7,
+        "y": 556.6
+      },
+      {
+        "id": "rope_use",
+        "page": 7,
+        "y": 543.8
+      },
+      {
+        "id": "saddlemaking",
+        "page": 7,
+        "y": 530.9
+      },
+      {
+        "id": "sailing",
+        "page": 7,
+        "y": 518.1
+      },
+      {
+        "id": "sailmaking",
+        "page": 7,
+        "y": 505.2
+      },
+      {
+        "id": "sculpture",
+        "page": 7,
+        "y": 492.4
+      },
+      {
+        "id": "search",
+        "page": 7,
+        "y": 479.6
+      },
+      {
+        "id": "seduction",
+        "page": 7,
+        "y": 466.7
+      },
+      {
+        "id": "sexual_adeptness",
+        "page": 7,
+        "y": 453.9
+      },
+      {
+        "id": "sheathmaking",
+        "page": 7,
+        "y": 441.1
+      },
+      {
+        "id": "shipwright",
+        "page": 7,
+        "y": 428.2
+      },
+      {
+        "id": "sight",
+        "page": 7,
+        "y": 415.4
+      },
+      {
+        "id": "silence",
+        "page": 7,
+        "y": 402.5
+      },
+      {
+        "id": "silversmithing",
+        "page": 7,
+        "y": 389.7
+      },
+      {
+        "id": "skinning",
+        "page": 7,
+        "y": 376.9
+      },
+      {
+        "id": "smell",
+        "page": 7,
+        "y": 364.0
+      },
+      {
+        "id": "soapmaking",
+        "page": 7,
+        "y": 351.2
+      },
+      {
+        "id": "sound",
+        "page": 7,
+        "y": 338.3
+      },
+      {
+        "id": "spellcasting_combat",
+        "page": 7,
+        "y": 325.5
+      },
+      {
+        "id": "spellcasting_familiarity",
+        "page": 7,
+        "y": 312.7
+      },
+      {
+        "id": "spellcasting_specific",
+        "page": 7,
+        "y": 299.8
+      },
+      {
+        "id": "spitting",
+        "page": 7,
+        "y": 287.0
+      },
+      {
+        "id": "sprint",
+        "page": 7,
+        "y": 274.1
+      },
+      {
+        "id": "stonemasonry",
+        "page": 7,
+        "y": 261.3
+      },
+      {
+        "id": "storytelling",
+        "page": 7,
+        "y": 248.5
+      },
+      {
+        "id": "surgery",
+        "page": 7,
+        "y": 235.6
+      },
+      {
+        "id": "swim",
+        "page": 7,
+        "y": 222.8
+      },
+      {
+        "id": "symbology",
+        "page": 7,
+        "y": 209.9
+      },
+      {
+        "id": "tailoring",
+        "page": 7,
+        "y": 197.1
+      },
+      {
+        "id": "tanning",
+        "page": 7,
+        "y": 184.3
+      },
+      {
+        "id": "taste",
+        "page": 7,
+        "y": 171.4
+      },
+      {
+        "id": "teaching",
+        "page": 7,
+        "y": 158.6
+      },
+      {
+        "id": "thatching",
+        "page": 7,
+        "y": 145.7
+      },
+      {
+        "id": "tilemaking",
+        "page": 7,
+        "y": 132.9
+      },
+      {
+        "id": "tinkering",
+        "page": 7,
+        "y": 120.1
+      },
+      {
+        "id": "touch",
+        "page": 7,
+        "y": 107.2
+      },
+      {
+        "id": "toxicology",
+        "page": 7,
+        "y": 94.4
+      },
+      {
+        "id": "tracking",
+        "page": 7,
+        "y": 81.5
+      },
+      {
+        "id": "transcribing",
+        "page": 7,
+        "y": 68.7
+      },
+      {
+        "id": "trapping",
+        "page": 7,
+        "y": 55.9
+      },
+      {
+        "id": "trickery",
+        "page": 8,
+        "y": 685.0
+      },
+      {
+        "id": "tumble",
+        "page": 8,
+        "y": 672.2
+      },
+      {
+        "id": "urinating",
+        "page": 8,
+        "y": 659.3
+      },
+      {
+        "id": "ventriloquism",
+        "page": 8,
+        "y": 646.5
+      },
+      {
+        "id": "wainwrighting",
+        "page": 8,
+        "y": 633.6
+      },
+      {
+        "id": "weapon_specific",
+        "page": 8,
+        "y": 608.0
+      },
+      {
+        "id": "weapon_mastery",
+        "page": 8,
+        "y": 595.1
+      },
+      {
+        "id": "weapon_trick",
+        "page": 8,
+        "y": 582.3
+      },
+      {
+        "id": "weaponsmithing",
+        "page": 8,
+        "y": 569.4
+      },
+      {
+        "id": "weather_prediction",
+        "page": 8,
+        "y": 556.6
+      },
+      {
+        "id": "weaving",
+        "page": 8,
+        "y": 543.7
+      },
+      {
+        "id": "wheelwrighting",
+        "page": 8,
+        "y": 530.9
+      },
+      {
+        "id": "wilderness_lore",
+        "page": 8,
+        "y": 518.1
+      },
+      {
+        "id": "wrestling",
+        "page": 8,
+        "y": 505.2
+      }
+    ],
+    "specialization_rows": {
+      "page": 8,
+      "count": 35,
+      "first_y": 492.36,
+      "step": 12.84,
+      "name_x": 75,
+      "name_width": 120,
+      "related_x": 200,
+      "related_width": 173
+    }
+  }
+}

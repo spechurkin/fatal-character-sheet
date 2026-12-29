@@ -1,0 +1,1897 @@
+{
+  "acrobat": {
+    "source_page": 207,
+    "abilities": {
+      "Physical Fitness": 110,
+      "Hand-Eye Coordination": 110,
+      "Agility": 110,
+      "Intelligence": 80,
+      "Drive": 105
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll"
+    ],
+    "unresolved": "bench_press_body_weight"
+  },
+  "animal_conditioner": {
+    "source_page": 207,
+    "abilities": {
+      "Intelligence": 75,
+      "Drive": 100,
+      "Intuition": 110
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll"
+    ]
+  },
+  "appraiser": {
+    "source_page": 208,
+    "abilities": {
+      "Analytic": 90,
+      "Intelligence": 75
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "armorer": {
+    "source_page": 208,
+    "abilities": {
+      "Strength": 90,
+      "Spatial": 90,
+      "Intelligence": 85
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "artist": {
+    "source_page": 209,
+    "abilities": {
+      "Hand-Eye Coordination": 110,
+      "Spatial": 100,
+      "Intuition": 90
+    }
+  },
+  "assassin": {
+    "source_page": 211,
+    "abilities": {
+      "Physical Fitness": 105,
+      "Hand-Eye Coordination": 110,
+      "Agility": 110,
+      "Reaction Speed": 105,
+      "Intelligence": 85,
+      "Drive": 105,
+      "Intuition": 105
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "bailiff": {
+    "source_page": 212,
+    "abilities": {
+      "Intelligence": 85
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ],
+    "gender": "Male"
+  },
+  "baker": {
+    "source_page": 212,
+    "abilities": {
+      "Intelligence": 75
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll"
+    ]
+  },
+  "bandit": {
+    "source_page": 213,
+    "abilities": {}
+  },
+  "barber": {
+    "source_page": 213,
+    "abilities": {
+      "Hand-Eye Coordination": 100,
+      "Spatial": 100,
+      "Intelligence": 80
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "bard": {
+    "source_page": 214,
+    "abilities": {
+      "Charisma": 105,
+      "Hand-Eye Coordination": 105,
+      "Enunciation": 105,
+      "Language": 105,
+      "Math": 90,
+      "Analytic": 90
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "baron_baroness": {
+    "source_page": 216,
+    "abilities": {
+      "Intelligence": 85,
+      "Common Sense": 115
+    },
+    "allowed_races": [
+      "Anakim",
+      "Bugbear",
+      "Dwarf",
+      "Human",
+      "Kobold"
+    ]
+  },
+  "barrister": {
+    "source_page": 216,
+    "abilities": {
+      "Rhetorical": 120,
+      "Intelligence": 100
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ],
+    "gender": "Male"
+  },
+  "beadle": {
+    "source_page": 217,
+    "abilities": {
+      "Intelligence": 75
+    },
+    "allowed_races": [
+      "Human"
+    ]
+  },
+  "beggar": {
+    "source_page": 217,
+    "abilities": {},
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "berserker": {
+    "source_page": 217,
+    "abilities": {
+      "Strength": 110
+    },
+    "allowed_races": [
+      "Anakim",
+      "Bugbear",
+      "Human",
+      "Kobold"
+    ],
+    "disposition": {
+      "ethicality": [
+        "unethical",
+        "unethical_neutral"
+      ]
+    }
+  },
+  "blacksmith": {
+    "source_page": 218,
+    "abilities": {
+      "Strength": 100,
+      "Spatial": 90,
+      "Intelligence": 75
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "bladesmith": {
+    "source_page": 219,
+    "abilities": {
+      "Strength": 90,
+      "Spatial": 90,
+      "Intelligence": 85
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "bookbinder": {
+    "source_page": 220,
+    "abilities": {
+      "Hand-Eye Coordination": 90,
+      "Intelligence": 85
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "bounty_hunter": {
+    "source_page": 220,
+    "abilities": {
+      "Strength": 100,
+      "Drive": 100,
+      "Intelligence": 85,
+      "Intuition": 105,
+      "Common Sense": 100
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "bowyer": {
+    "source_page": 221,
+    "abilities": {
+      "Hand-Eye Coordination": 100,
+      "Spatial": 100,
+      "Intelligence": 90
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "brazier": {
+    "source_page": 221,
+    "abilities": {
+      "Intelligence": 85
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "brewer": {
+    "source_page": 222,
+    "abilities": {
+      "Intelligence": 80
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "brickmaker": {
+    "source_page": 223,
+    "abilities": {
+      "Intelligence": 75
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "brotheler": {
+    "source_page": 224,
+    "abilities": {
+      "Intelligence": 85
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "butcher": {
+    "source_page": 225,
+    "abilities": {
+      "Strength": 90,
+      "Hand-Eye Coordination": 100,
+      "Intelligence": 85
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "cabinetmaker": {
+    "source_page": 225,
+    "abilities": {
+      "Hand-Eye Coordination": 90,
+      "Spatial": 90,
+      "Intelligence": 85
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "carpenter": {
+    "source_page": 226,
+    "abilities": {
+      "Hand-Eye Coordination": 90,
+      "Spatial": 90,
+      "Intelligence": 80
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "carter_teamster": {
+    "source_page": 226,
+    "abilities": {
+      "Intelligence": 75
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "cartwright": {
+    "source_page": 227,
+    "abilities": {
+      "Hand-Eye Coordination": 100,
+      "Spatial": 90,
+      "Intelligence": 85
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "carver": {
+    "source_page": 227,
+    "abilities": {
+      "Hand-Eye Coordination": 90,
+      "Intelligence": 75
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "chambermaid": {
+    "source_page": 228,
+    "abilities": {
+      "Common Sense": 90
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ],
+    "gender": "Female"
+  },
+  "chancellor": {
+    "source_page": 229,
+    "abilities": {
+      "Intelligence": 100
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ],
+    "unresolved": "chancellor_priesthood"
+  },
+  "chandler": {
+    "source_page": 229,
+    "abilities": {
+      "Intelligence": 80
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "charioteer": {
+    "source_page": 230,
+    "abilities": {
+      "Hand-Eye Coordination": 100,
+      "Agility": 100,
+      "Intelligence": 85
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll"
+    ]
+  },
+  "cheesemaker": {
+    "source_page": 230,
+    "abilities": {
+      "Intelligence": 80
+    },
+    "allowed_races": [
+      "Human"
+    ]
+  },
+  "chieftain": {
+    "source_page": 231,
+    "abilities": {},
+    "allowed_races": [
+      "Anakim",
+      "Human",
+      "Ogre, Cliff",
+      "Ogre, Gruagach"
+    ]
+  },
+  "claspmaker": {
+    "source_page": 231,
+    "abilities": {
+      "Spatial": 90,
+      "Intelligence": 75
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "clerk": {
+    "source_page": 233,
+    "abilities": {
+      "Language": 100,
+      "Intelligence": 90
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "clockmaker": {
+    "source_page": 233,
+    "abilities": {
+      "Spatial": 100,
+      "Intelligence": 90
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "cobbler": {
+    "source_page": 234,
+    "abilities": {
+      "Hand-Eye Coordination": 100,
+      "Intelligence": 85
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "collier": {
+    "source_page": 235,
+    "abilities": {
+      "Intelligence": 75
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "cook": {
+    "source_page": 235,
+    "abilities": {
+      "Intelligence": 75
+    }
+  },
+  "cooper": {
+    "source_page": 236,
+    "abilities": {
+      "Intelligence": 75
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "coppersmith": {
+    "source_page": 236,
+    "abilities": {
+      "Intelligence": 90
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "courtesan": {
+    "source_page": 237,
+    "abilities": {
+      "Physical Fitness": 100,
+      "Bodily Attractiveness": 130,
+      "Facial": 130,
+      "Vocal": 90,
+      "Kinetic": 100,
+      "Intelligence": 90
+    },
+    "allowed_races": [
+      "Bugbear",
+      "Dwarf, Black",
+      "Elf, Dark",
+      "Human",
+      "Kobold"
+    ],
+    "gender": "Female"
+  },
+  "cowherd": {
+    "source_page": 237,
+    "abilities": {
+      "Intelligence": 75
+    },
+    "allowed_races": [
+      "Human"
+    ]
+  },
+  "cupbearer": {
+    "source_page": 237,
+    "abilities": {
+      "Hand-Eye Coordination": 90,
+      "Intelligence": 75
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "cutler": {
+    "source_page": 238,
+    "abilities": {
+      "Strength": 85,
+      "Hand-Eye Coordination": 90,
+      "Intelligence": 80
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "dairymaid": {
+    "source_page": 238,
+    "abilities": {
+      "Hand-Eye Coordination": 90,
+      "Intelligence": 75
+    },
+    "allowed_races": [
+      "Human"
+    ],
+    "gender": "Female"
+  },
+  "dancer": {
+    "source_page": 239,
+    "abilities": {
+      "Physical Fitness": 90,
+      "Bodily Attractiveness": 100,
+      "Kinetic": 115,
+      "Agility": 115,
+      "Intelligence": 80
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "delouser": {
+    "source_page": 239,
+    "abilities": {
+      "Hand-Eye Coordination": 90,
+      "Intelligence": 75
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ],
+    "gender": "Female"
+  },
+  "dicemaker": {
+    "source_page": 240,
+    "abilities": {
+      "Hand-Eye Coordination": 100,
+      "Intelligence": 75
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "dockwalloper": {
+    "source_page": 241,
+    "abilities": {
+      "Physical Fitness": 85,
+      "Intelligence": 75
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ],
+    "gender": "Male"
+  },
+  "doctor": {
+    "source_page": 242,
+    "abilities": {
+      "Analytic": 115,
+      "Intelligence": 105,
+      "Intuition": 100
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ],
+    "gender": "Male"
+  },
+  "draper": {
+    "source_page": 242,
+    "abilities": {
+      "Hand-Eye Coordination": 85,
+      "Intelligence": 80
+    },
+    "allowed_races": [
+      "Human"
+    ],
+    "gender": "Female"
+  },
+  "druid": {
+    "source_page": 245,
+    "abilities": {
+      "Intelligence": 115,
+      "Wisdom": 115
+    },
+    "allowed_races": [
+      "Human"
+    ],
+    "gender": "Male",
+    "disposition": {
+      "ethicality": [
+        "neutral_unethical",
+        "neutral",
+        "neutral_ethical"
+      ],
+      "morality": [
+        "neutral_immoral",
+        "neutral",
+        "neutral_moral"
+      ]
+    }
+  },
+  "duke_duchess": {
+    "source_page": 246,
+    "abilities": {
+      "Intelligence": 85,
+      "Common Sense": 115
+    },
+    "allowed_races": [
+      "Anakim",
+      "Bugbear",
+      "Dwarf",
+      "Human",
+      "Kobold"
+    ]
+  },
+  "dyer": {
+    "source_page": 247,
+    "abilities": {
+      "Intelligence": 75
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "enameler": {
+    "source_page": 248,
+    "abilities": {
+      "Intelligence": 85
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "engineer": {
+    "source_page": 248,
+    "abilities": {
+      "Intelligence": 100
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "engraver": {
+    "source_page": 249,
+    "abilities": {
+      "Intelligence": 85
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "farmer": {
+    "source_page": 250,
+    "abilities": {
+      "Strength": 80,
+      "Intelligence": 75
+    },
+    "allowed_races": [
+      "Human"
+    ]
+  },
+  "fisherman": {
+    "source_page": 250,
+    "abilities": {
+      "Intelligence": 75
+    },
+    "excluded_races": [
+      "Elf",
+      "Ogre",
+      "Troll"
+    ]
+  },
+  "fishmonger": {
+    "source_page": 251,
+    "abilities": {
+      "Intelligence": 75
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll"
+    ]
+  },
+  "fletcher": {
+    "source_page": 251,
+    "abilities": {
+      "Hand-Eye Coordination": 90,
+      "Spatial": 90,
+      "Intelligence": 85
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "forester": {
+    "source_page": 252,
+    "abilities": {
+      "Strength": 90,
+      "Intelligence": 75
+    },
+    "allowed_races": [
+      "Anakim",
+      "Bugbear",
+      "Human"
+    ]
+  },
+  "fuller": {
+    "source_page": 252,
+    "abilities": {
+      "Intelligence": 80
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll"
+    ]
+  },
+  "furrier": {
+    "source_page": 253,
+    "abilities": {
+      "Intelligence": 85
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "gardener": {
+    "source_page": 253,
+    "abilities": {
+      "Intelligence": 80
+    },
+    "allowed_races": [
+      "Bugbear",
+      "Elf",
+      "Human"
+    ]
+  },
+  "gemcutter": {
+    "source_page": 254,
+    "abilities": {
+      "Hand-Eye Coordination": 100,
+      "Intelligence": 100
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "gilder": {
+    "source_page": 254,
+    "abilities": {
+      "Hand-Eye Coordination": 90,
+      "Intelligence": 90
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "girdler": {
+    "source_page": 255,
+    "abilities": {
+      "Hand-Eye Coordination": 85,
+      "Intelligence": 80
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "gladiator": {
+    "source_page": 256,
+    "abilities": {},
+    "unresolved": "gladiator_culture_age"
+  },
+  "glassblower": {
+    "source_page": 257,
+    "abilities": {
+      "Hand-Eye Coordination": 100,
+      "Intelligence": 90
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "glover": {
+    "source_page": 257,
+    "abilities": {
+      "Hand-Eye Coordination": 85,
+      "Intelligence": 85
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "goldsmith": {
+    "source_page": 258,
+    "abilities": {
+      "Hand-Eye Coordination": 100,
+      "Intelligence": 100
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "grocer": {
+    "source_page": 258,
+    "abilities": {
+      "Intelligence": 75
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "groom": {
+    "source_page": 259,
+    "abilities": {
+      "Intelligence": 75
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "hatter": {
+    "source_page": 259,
+    "abilities": {
+      "Intelligence": 80
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "healer": {
+    "source_page": 260,
+    "abilities": {
+      "Analytic": 100,
+      "Intelligence": 90,
+      "Intuition": 100
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "herbalist": {
+    "source_page": 260,
+    "abilities": {
+      "Intelligence": 100,
+      "Intuition": 100
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "hewer": {
+    "source_page": 261,
+    "abilities": {
+      "Strength": 100
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "hierophant": {
+    "source_page": 261,
+    "abilities": {},
+    "spell_level_based": true
+  },
+  "hunter": {
+    "source_page": 263,
+    "abilities": {
+      "Hand-Eye Coordination": 100,
+      "Intelligence": 80
+    }
+  },
+  "inkmaker": {
+    "source_page": 263,
+    "abilities": {
+      "Intelligence": 90
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "innkeeper_hosteler": {
+    "source_page": 264,
+    "abilities": {
+      "Intelligence": 80
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll"
+    ]
+  },
+  "interpreter": {
+    "source_page": 264,
+    "abilities": {
+      "Language": 100,
+      "Intelligence": 85
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "ironmonger": {
+    "source_page": 265,
+    "abilities": {
+      "Strength": 90,
+      "Intelligence": 75
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "jeweler": {
+    "source_page": 265,
+    "abilities": {
+      "Analytic": 100,
+      "Intelligence": 95
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "juggler": {
+    "source_page": 266,
+    "abilities": {
+      "Hand-Eye Coordination": 100,
+      "Intelligence": 75
+    },
+    "allowed_races": [
+      "Human"
+    ]
+  },
+  "king_queen": {
+    "source_page": 267,
+    "abilities": {
+      "Intelligence": 75
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "knacker": {
+    "source_page": 267,
+    "abilities": {
+      "Intelligence": 75
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "knight": {
+    "source_page": 268,
+    "abilities": {
+      "Intelligence": 75
+    },
+    "allowed_races": [
+      "Human"
+    ]
+  },
+  "laborer": {
+    "source_page": 269,
+    "abilities": {
+      "Strength": 90
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "lacemaker": {
+    "source_page": 269,
+    "abilities": {
+      "Intelligence": 75
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ],
+    "gender": "Female"
+  },
+  "laundress": {
+    "source_page": 269,
+    "abilities": {
+      "Intelligence": 75
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ],
+    "gender": "Female"
+  },
+  "linkboy": {
+    "source_page": 270,
+    "abilities": {
+      "Intelligence": 75
+    },
+    "allowed_races": [
+      "Human"
+    ],
+    "gender": "Male"
+  },
+  "locksmith": {
+    "source_page": 270,
+    "abilities": {
+      "Intelligence": 90
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "lord_lady": {
+    "source_page": 271,
+    "abilities": {
+      "Intelligence": 75
+    },
+    "allowed_races": [
+      "Anakim",
+      "Bugbear",
+      "Dwarf",
+      "Human",
+      "Kobold"
+    ]
+  },
+  "mage": {
+    "source_page": 274,
+    "abilities": {},
+    "spell_level_based": true,
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "marbler": {
+    "source_page": 275,
+    "abilities": {
+      "Strength": 100,
+      "Intelligence": 80
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "mason": {
+    "source_page": 275,
+    "abilities": {
+      "Strength": 100,
+      "Intelligence": 75
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "mercenary": {
+    "source_page": 276,
+    "abilities": {
+      "Intelligence": 75
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "messenger": {
+    "source_page": 276,
+    "abilities": {
+      "Physical Fitness": 110,
+      "Intelligence": 75,
+      "Drive": 110
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "militiaman": {
+    "source_page": 277,
+    "abilities": {
+      "Physical Fitness": 90,
+      "Agility": 100,
+      "Intelligence": 85
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll"
+    ],
+    "unresolved": "racial_strength_average"
+  },
+  "miller": {
+    "source_page": 278,
+    "abilities": {
+      "Intelligence": 80
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "miner": {
+    "source_page": 278,
+    "abilities": {
+      "Common Sense": 75
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "minter": {
+    "source_page": 279,
+    "abilities": {
+      "Intelligence": 80
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "money_lender": {
+    "source_page": 280,
+    "abilities": {
+      "Intelligence": 90,
+      "Common Sense": 90
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "mountaineer": {
+    "source_page": 281,
+    "abilities": {
+      "Physical Fitness": 110,
+      "Agility": 100,
+      "Intelligence": 75
+    },
+    "excluded_races": [
+      "Elf",
+      "Ogre",
+      "Troll"
+    ],
+    "unresolved": "bench_press_body_weight"
+  },
+  "musician_minstrel": {
+    "source_page": 281,
+    "abilities": {
+      "Hand-Eye Coordination": 100,
+      "Math": 85,
+      "Analytic": 95,
+      "Spatial": 100
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ],
+    "unresolved": "singer_vocal"
+  },
+  "navigator": {
+    "source_page": 282,
+    "abilities": {
+      "Intelligence": 90
+    },
+    "allowed_races": [
+      "Bugbear",
+      "Human"
+    ]
+  },
+  "papermaker": {
+    "source_page": 283,
+    "abilities": {
+      "Spatial": 90,
+      "Intelligence": 80
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "pawnshopman": {
+    "source_page": 283,
+    "abilities": {
+      "Intelligence": 80,
+      "Common Sense": 85
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll"
+    ]
+  },
+  "perfumer": {
+    "source_page": 284,
+    "abilities": {
+      "Intelligence": 90
+    },
+    "allowed_races": [
+      "Human"
+    ]
+  },
+  "pewterer": {
+    "source_page": 284,
+    "abilities": {
+      "Hand-Eye Coordination": 90,
+      "Intelligence": 80
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "pick_pocket_cutpurse": {
+    "source_page": 285,
+    "abilities": {
+      "Hand-Eye Coordination": 90,
+      "Agility": 90,
+      "Intelligence": 75
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll"
+    ]
+  },
+  "potter": {
+    "source_page": 285,
+    "abilities": {
+      "Intelligence": 75
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "poulterer": {
+    "source_page": 286,
+    "abilities": {
+      "Intelligence": 75
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll"
+    ]
+  },
+  "prince_princess": {
+    "source_page": 286,
+    "abilities": {
+      "Intelligence": 75
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "public_executioner": {
+    "source_page": 287,
+    "abilities": {
+      "Strength": 100,
+      "Intelligence": 75
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "pursemaker": {
+    "source_page": 287,
+    "abilities": {
+      "Intelligence": 75
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "ranger": {
+    "source_page": 288,
+    "abilities": {
+      "Physical Fitness": 90,
+      "Health": 90
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "reeve": {
+    "source_page": 289,
+    "abilities": {
+      "Intelligence": 75
+    },
+    "allowed_races": [
+      "Human"
+    ],
+    "gender": "Male"
+  },
+  "ropemaker": {
+    "source_page": 289,
+    "abilities": {
+      "Intelligence": 75
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "ruffian": {
+    "source_page": 290,
+    "abilities": {
+      "Strength": 115,
+      "Agility": 90,
+      "Intelligence": 75
+    },
+    "excluded_races": [
+      "Elf, Light",
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "saddler": {
+    "source_page": 291,
+    "abilities": {
+      "Intelligence": 75
+    },
+    "allowed_races": [
+      "Human"
+    ]
+  },
+  "sage": {
+    "source_page": 291,
+    "abilities": {
+      "Intelligence": 120,
+      "Drive": 115
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ],
+    "min_age": 10
+  },
+  "sailmaker": {
+    "source_page": 292,
+    "abilities": {
+      "Intelligence": 75
+    },
+    "allowed_races": [
+      "Bugbear",
+      "Human"
+    ]
+  },
+  "sailor": {
+    "source_page": 293,
+    "abilities": {
+      "Intelligence": 75
+    },
+    "allowed_races": [
+      "Bugbear",
+      "Human"
+    ]
+  },
+  "scholar": {
+    "source_page": 293,
+    "abilities": {
+      "Language": 100,
+      "Intelligence": 100
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ],
+    "gender": "Male"
+  },
+  "schoolmaster": {
+    "source_page": 294,
+    "abilities": {
+      "Language": 100,
+      "Intelligence": 100
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ],
+    "gender": "Male"
+  },
+  "scribe": {
+    "source_page": 295,
+    "abilities": {
+      "Language": 100,
+      "Intelligence": 85
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ],
+    "gender": "Male"
+  },
+  "sheather": {
+    "source_page": 295,
+    "abilities": {
+      "Intelligence": 80
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "shepherd": {
+    "source_page": 296,
+    "abilities": {
+      "Intelligence": 75
+    },
+    "allowed_races": [
+      "Human"
+    ]
+  },
+  "sheriff": {
+    "source_page": 296,
+    "abilities": {
+      "Intelligence": 80
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "shipwright": {
+    "source_page": 296,
+    "abilities": {
+      "Strength": 90,
+      "Intelligence": 100
+    },
+    "allowed_races": [
+      "Bugbear",
+      "Human"
+    ]
+  },
+  "silversmith": {
+    "source_page": 297,
+    "abilities": {
+      "Hand-Eye Coordination": 90,
+      "Intelligence": 85
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "skinner": {
+    "source_page": 297,
+    "abilities": {
+      "Hand-Eye Coordination": 90,
+      "Intelligence": 85
+    },
+    "excluded_races": [
+      "Elf, Light",
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "slave_trader": {
+    "source_page": 299,
+    "abilities": {
+      "Intelligence": 75
+    },
+    "excluded_races": [
+      "Dwarf",
+      "Elf",
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "soapmaker": {
+    "source_page": 299,
+    "abilities": {
+      "Intelligence": 75
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "soldier": {
+    "source_page": 300,
+    "abilities": {
+      "Physical Fitness": 90,
+      "Drive": 100,
+      "Hand-Eye Coordination": 100,
+      "Agility": 100,
+      "Intelligence": 80
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ],
+    "unresolved": "racial_strength_average"
+  },
+  "sorcerer": {
+    "source_page": 302,
+    "abilities": {},
+    "spell_level_based": true,
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "spy": {
+    "source_page": 303,
+    "abilities": {
+      "Physical Fitness": 90,
+      "Intelligence": 85,
+      "Drive": 100,
+      "Intuition": 100
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "squire": {
+    "source_page": 303,
+    "abilities": {
+      "Intelligence": 75
+    },
+    "allowed_races": [
+      "Human"
+    ]
+  },
+  "stabler": {
+    "source_page": 303,
+    "abilities": {
+      "Intelligence": 85,
+      "Intuition": 75
+    },
+    "allowed_races": [
+      "Human"
+    ]
+  },
+  "swineherd": {
+    "source_page": 304,
+    "abilities": {
+      "Intelligence": 75
+    },
+    "allowed_races": [
+      "Human"
+    ]
+  },
+  "tailor": {
+    "source_page": 304,
+    "abilities": {
+      "Hand-Eye Coordination": 100,
+      "Intelligence": 85
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "tanner": {
+    "source_page": 305,
+    "abilities": {
+      "Intelligence": 80
+    },
+    "excluded_races": [
+      "Elf, Light",
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "tavernkeeper": {
+    "source_page": 306,
+    "abilities": {
+      "Intelligence": 80
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "thatcher": {
+    "source_page": 306,
+    "abilities": {
+      "Intelligence": 80
+    },
+    "allowed_races": [
+      "Anakim",
+      "Bugbear",
+      "Human"
+    ]
+  },
+  "tilemaker": {
+    "source_page": 307,
+    "abilities": {
+      "Intelligence": 80
+    },
+    "excluded_races": [
+      "Elf",
+      "Kobold",
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "tinker": {
+    "source_page": 307,
+    "abilities": {
+      "Intelligence": 80
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "trapper": {
+    "source_page": 308,
+    "abilities": {
+      "Intelligence": 75
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "vintner": {
+    "source_page": 308,
+    "abilities": {
+      "Intelligence": 80
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "wainwright": {
+    "source_page": 309,
+    "abilities": {
+      "Intelligence": 85
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "weaponsmith": {
+    "source_page": 309,
+    "abilities": {
+      "Strength": 100,
+      "Intelligence": 85
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "weaver_embroiderer": {
+    "source_page": 310,
+    "abilities": {
+      "Intelligence": 75
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ],
+    "gender": "Female"
+  },
+  "wench": {
+    "source_page": 310,
+    "abilities": {
+      "Intelligence": 75
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ],
+    "gender": "Female"
+  },
+  "wheelwright": {
+    "source_page": 311,
+    "abilities": {
+      "Intelligence": 80
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "whore": {
+    "source_page": 312,
+    "abilities": {
+      "Bodily Attractiveness": 90,
+      "Facial": 90
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  },
+  "wine_crier": {
+    "source_page": 313,
+    "abilities": {
+      "Intelligence": 80
+    },
+    "excluded_races": [
+      "Ogre",
+      "Troll, Borbytingarna",
+      "Troll, Hill"
+    ]
+  }
+}

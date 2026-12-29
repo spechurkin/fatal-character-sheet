@@ -1,0 +1,1242 @@
+{
+  "names": {
+    "acrobat": "Acrobat",
+    "animal_conditioner": "Animal Conditioner",
+    "appraiser": "Appraiser",
+    "armorer": "Armorer",
+    "artist": "Artist",
+    "assassin": "Assassin",
+    "bailiff": "Bailiff",
+    "baker": "Baker",
+    "bandit": "Bandit",
+    "barber": "Barber",
+    "bard": "Bard",
+    "baron_baroness": "Baron/Baroness",
+    "barrister": "Barrister",
+    "beadle": "Beadle",
+    "beggar": "Beggar",
+    "berserker": "Berserker",
+    "blacksmith": "Blacksmith",
+    "bladesmith": "Bladesmith",
+    "bookbinder": "Bookbinder",
+    "bounty_hunter": "Bounty Hunter",
+    "bowyer": "Bowyer",
+    "brazier": "Brazier",
+    "brewer": "Brewer",
+    "brickmaker": "Brickmaker",
+    "brotheler": "Brotheler",
+    "butcher": "Butcher",
+    "cabinetmaker": "Cabinetmaker",
+    "carpenter": "Carpenter",
+    "carter_teamster": "Carter/Teamster",
+    "cartwright": "Cartwright",
+    "carver": "Carver",
+    "chambermaid": "Chambermaid",
+    "chancellor": "Chancellor",
+    "chandler": "Chandler",
+    "charioteer": "Charioteer",
+    "cheesemaker": "Cheesemaker",
+    "chieftain": "Chieftain",
+    "claspmaker": "Claspmaker",
+    "clerk": "Clerk",
+    "clockmaker": "Clockmaker",
+    "cobbler": "Cobbler",
+    "collier": "Collier",
+    "cook": "Cook",
+    "cooper": "Cooper",
+    "coppersmith": "Coppersmith",
+    "courtesan": "Courtesan",
+    "cowherd": "Cowherd",
+    "cupbearer": "Cupbearer",
+    "cutler": "Cutler",
+    "dairymaid": "Dairymaid",
+    "dancer": "Dancer",
+    "delouser": "Delouser",
+    "dicemaker": "Dicemaker",
+    "dockwalloper": "Dockwalloper",
+    "doctor": "Doctor",
+    "draper": "Draper",
+    "druid": "Druid",
+    "duke_duchess": "Duke/Duchess",
+    "dyer": "Dyer",
+    "enameler": "Enameler",
+    "engineer": "Engineer",
+    "engraver": "Engraver",
+    "farmer": "Farmer",
+    "fisherman": "Fisherman",
+    "fishmonger": "Fishmonger",
+    "fletcher": "Fletcher",
+    "forester": "Forester",
+    "fuller": "Fuller",
+    "furrier": "Furrier",
+    "gardener": "Gardener",
+    "gemcutter": "Gemcutter",
+    "gilder": "Gilder",
+    "girdler": "Girdler",
+    "gladiator": "Gladiator",
+    "glassblower": "Glassblower",
+    "glover": "Glover",
+    "goldsmith": "Goldsmith",
+    "grocer": "Grocer",
+    "groom": "Groom",
+    "hatter": "Hatter",
+    "healer": "Healer",
+    "herbalist": "Herbalist",
+    "hewer": "Hewer",
+    "hierophant": "Hierophant",
+    "hunter": "Hunter",
+    "inkmaker": "Inkmaker",
+    "innkeeper_hosteler": "Innkeeper/Hosteler",
+    "interpreter": "Interpreter",
+    "ironmonger": "Ironmonger",
+    "jeweler": "Jeweler",
+    "juggler": "Juggler",
+    "king_queen": "King/Queen",
+    "knacker": "Knacker",
+    "knight": "Knight",
+    "laborer": "Laborer",
+    "lacemaker": "Lacemaker",
+    "laundress": "Laundress",
+    "linkboy": "Linkboy",
+    "locksmith": "Locksmith",
+    "lord_lady": "Lord/Lady",
+    "mage": "Mage",
+    "marbler": "Marbler",
+    "mason": "Mason",
+    "mercenary": "Mercenary",
+    "messenger": "Messenger",
+    "militiaman": "Militiaman",
+    "miller": "Miller",
+    "miner": "Miner",
+    "minter": "Minter",
+    "money_lender": "Money-Lender",
+    "mountaineer": "Mountaineer",
+    "musician_minstrel": "Musician/Minstrel",
+    "navigator": "Navigator",
+    "papermaker": "Papermaker",
+    "pawnshopman": "Pawnshopman",
+    "perfumer": "Perfumer",
+    "pewterer": "Pewterer",
+    "pick_pocket_cutpurse": "Pick Pocket/Cutpurse",
+    "potter": "Potter",
+    "poulterer": "Poulterer",
+    "prince_princess": "Prince/Princess",
+    "public_executioner": "Public Executioner",
+    "pursemaker": "Pursemaker",
+    "ranger": "Ranger",
+    "reeve": "Reeve",
+    "ropemaker": "Ropemaker",
+    "ruffian": "Ruffian",
+    "saddler": "Saddler",
+    "sage": "Sage",
+    "sailmaker": "Sailmaker",
+    "sailor": "Sailor",
+    "scholar": "Scholar",
+    "schoolmaster": "Schoolmaster",
+    "scribe": "Scribe",
+    "sheather": "Sheather",
+    "shepherd": "Shepherd",
+    "sheriff": "Sheriff",
+    "shipwright": "Shipwright",
+    "silversmith": "Silversmith",
+    "skinner": "Skinner",
+    "slave_trader": "Slave-Trader",
+    "soapmaker": "Soapmaker",
+    "soldier": "Soldier",
+    "sorcerer": "Sorcerer",
+    "spy": "Spy",
+    "squire": "Squire",
+    "stabler": "Stabler",
+    "swineherd": "Swineherd",
+    "tailor": "Tailor",
+    "tanner": "Tanner",
+    "tavernkeeper": "Tavernkeeper",
+    "thatcher": "Thatcher",
+    "tilemaker": "Tilemaker",
+    "tinker": "Tinker",
+    "trapper": "Trapper",
+    "vintner": "Vintner",
+    "wainwright": "Wainwright",
+    "weaponsmith": "Weaponsmith",
+    "weaver_embroiderer": "Weaver/Embroiderer",
+    "wench": "Wench",
+    "wheelwright": "Wheelwright",
+    "whore": "Whore",
+    "wine_crier": "Wine-Crier"
+  },
+  "tables": {
+    "peasant": [
+      [
+        1,
+        20,
+        "animal_conditioner"
+      ],
+      [
+        21,
+        40,
+        "baker"
+      ],
+      [
+        41,
+        41,
+        "bailiff"
+      ],
+      [
+        42,
+        100,
+        "bandit"
+      ],
+      [
+        101,
+        105,
+        "barber"
+      ],
+      [
+        106,
+        106,
+        "beadle"
+      ],
+      [
+        107,
+        150,
+        "beggar"
+      ],
+      [
+        151,
+        200,
+        "berserker"
+      ],
+      [
+        201,
+        220,
+        "blacksmith"
+      ],
+      [
+        221,
+        230,
+        "bladesmith"
+      ],
+      [
+        231,
+        250,
+        "brewer"
+      ],
+      [
+        251,
+        270,
+        "butcher"
+      ],
+      [
+        271,
+        290,
+        "carpenter"
+      ],
+      [
+        291,
+        295,
+        "carver"
+      ],
+      [
+        296,
+        325,
+        "chambermaid"
+      ],
+      [
+        326,
+        360,
+        "cook"
+      ],
+      [
+        361,
+        365,
+        "cowherd"
+      ],
+      [
+        366,
+        375,
+        "dairymaid"
+      ],
+      [
+        376,
+        380,
+        "dockwalloper"
+      ],
+      [
+        381,
+        381,
+        "druid"
+      ],
+      [
+        382,
+        700,
+        "farmer"
+      ],
+      [
+        701,
+        750,
+        "gardener"
+      ],
+      [
+        751,
+        751,
+        "gladiator"
+      ],
+      [
+        752,
+        760,
+        "hewer"
+      ],
+      [
+        761,
+        780,
+        "hierophant"
+      ],
+      [
+        781,
+        830,
+        "laborer"
+      ],
+      [
+        831,
+        860,
+        "laundress"
+      ],
+      [
+        861,
+        865,
+        "messenger"
+      ],
+      [
+        866,
+        870,
+        "miller"
+      ],
+      [
+        871,
+        875,
+        "poulterer"
+      ],
+      [
+        876,
+        879,
+        "ranger"
+      ],
+      [
+        880,
+        880,
+        "reeve"
+      ],
+      [
+        881,
+        910,
+        "shepherd"
+      ],
+      [
+        911,
+        911,
+        "sorcerer"
+      ],
+      [
+        912,
+        920,
+        "stabler"
+      ],
+      [
+        921,
+        940,
+        "swineherd"
+      ],
+      [
+        941,
+        950,
+        "trapper"
+      ],
+      [
+        951,
+        1000,
+        "whore"
+      ]
+    ],
+    "serf": [
+      [
+        1,
+        2,
+        "acrobat"
+      ],
+      [
+        3,
+        7,
+        "animal_conditioner"
+      ],
+      [
+        8,
+        11,
+        "appraiser"
+      ],
+      [
+        12,
+        20,
+        "armorer"
+      ],
+      [
+        21,
+        24,
+        "artist"
+      ],
+      [
+        25,
+        28,
+        "assassin"
+      ],
+      [
+        29,
+        35,
+        "baker"
+      ],
+      [
+        36,
+        40,
+        "barber"
+      ],
+      [
+        41,
+        45,
+        "bard"
+      ],
+      [
+        46,
+        50,
+        "beggar"
+      ],
+      [
+        51,
+        55,
+        "blacksmith"
+      ],
+      [
+        56,
+        60,
+        "bladesmith"
+      ],
+      [
+        61,
+        63,
+        "bookbinder"
+      ],
+      [
+        64,
+        70,
+        "bounty_hunter"
+      ],
+      [
+        71,
+        75,
+        "bowyer"
+      ],
+      [
+        76,
+        80,
+        "brazier"
+      ],
+      [
+        81,
+        85,
+        "brewer"
+      ],
+      [
+        86,
+        90,
+        "brickmaker"
+      ],
+      [
+        91,
+        95,
+        "brotheler"
+      ],
+      [
+        96,
+        100,
+        "butcher"
+      ],
+      [
+        101,
+        103,
+        "cabinetmaker"
+      ],
+      [
+        104,
+        112,
+        "carpenter"
+      ],
+      [
+        113,
+        115,
+        "carter_teamster"
+      ],
+      [
+        116,
+        119,
+        "cartwright"
+      ],
+      [
+        120,
+        124,
+        "carver"
+      ],
+      [
+        125,
+        145,
+        "chambermaid"
+      ],
+      [
+        146,
+        147,
+        "chandler"
+      ],
+      [
+        148,
+        149,
+        "charioteer"
+      ],
+      [
+        150,
+        152,
+        "cheesemaker"
+      ],
+      [
+        153,
+        155,
+        "claspmaker"
+      ],
+      [
+        156,
+        163,
+        "clerk"
+      ],
+      [
+        164,
+        164,
+        "clockmaker"
+      ],
+      [
+        165,
+        170,
+        "cobbler"
+      ],
+      [
+        171,
+        172,
+        "collier"
+      ],
+      [
+        173,
+        181,
+        "cook"
+      ],
+      [
+        182,
+        185,
+        "cooper"
+      ],
+      [
+        186,
+        190,
+        "coppersmith"
+      ],
+      [
+        191,
+        200,
+        "courtesan"
+      ],
+      [
+        201,
+        201,
+        "cowherd"
+      ],
+      [
+        202,
+        202,
+        "cupbearer"
+      ],
+      [
+        203,
+        204,
+        "cutler"
+      ],
+      [
+        205,
+        206,
+        "dairymaid"
+      ],
+      [
+        207,
+        210,
+        "dancer"
+      ],
+      [
+        211,
+        212,
+        "delouser"
+      ],
+      [
+        213,
+        213,
+        "dicemaker"
+      ],
+      [
+        214,
+        216,
+        "dockwalloper"
+      ],
+      [
+        217,
+        219,
+        "draper"
+      ],
+      [
+        220,
+        220,
+        "druid"
+      ],
+      [
+        221,
+        224,
+        "dyer"
+      ],
+      [
+        225,
+        228,
+        "enameler"
+      ],
+      [
+        229,
+        232,
+        "engraver"
+      ],
+      [
+        233,
+        238,
+        "fisherman"
+      ],
+      [
+        239,
+        240,
+        "fishmonger"
+      ],
+      [
+        241,
+        245,
+        "fletcher"
+      ],
+      [
+        246,
+        250,
+        "forester"
+      ],
+      [
+        251,
+        255,
+        "fuller"
+      ],
+      [
+        256,
+        260,
+        "furrier"
+      ],
+      [
+        261,
+        265,
+        "gardener"
+      ],
+      [
+        266,
+        270,
+        "gemcutter"
+      ],
+      [
+        271,
+        273,
+        "gilder"
+      ],
+      [
+        274,
+        278,
+        "girdler"
+      ],
+      [
+        279,
+        290,
+        "gladiator"
+      ],
+      [
+        291,
+        295,
+        "glassblower"
+      ],
+      [
+        296,
+        300,
+        "glover"
+      ],
+      [
+        301,
+        305,
+        "goldsmith"
+      ],
+      [
+        306,
+        310,
+        "grocer"
+      ],
+      [
+        311,
+        315,
+        "groom"
+      ],
+      [
+        316,
+        320,
+        "hatter"
+      ],
+      [
+        321,
+        325,
+        "healer"
+      ],
+      [
+        326,
+        330,
+        "herbalist"
+      ],
+      [
+        331,
+        335,
+        "hewer"
+      ],
+      [
+        336,
+        340,
+        "hierophant"
+      ],
+      [
+        341,
+        345,
+        "hunter"
+      ],
+      [
+        346,
+        350,
+        "inkmaker"
+      ],
+      [
+        351,
+        355,
+        "innkeeper_hosteler"
+      ],
+      [
+        356,
+        360,
+        "interpreter"
+      ],
+      [
+        361,
+        365,
+        "ironmonger"
+      ],
+      [
+        366,
+        370,
+        "jeweler"
+      ],
+      [
+        371,
+        375,
+        "juggler"
+      ],
+      [
+        376,
+        380,
+        "knacker"
+      ],
+      [
+        381,
+        382,
+        "knight"
+      ],
+      [
+        383,
+        387,
+        "laborer"
+      ],
+      [
+        388,
+        390,
+        "lacemaker"
+      ],
+      [
+        391,
+        395,
+        "laundress"
+      ],
+      [
+        396,
+        400,
+        "linkboy"
+      ],
+      [
+        401,
+        405,
+        "locksmith"
+      ],
+      [
+        406,
+        410,
+        "mage"
+      ],
+      [
+        411,
+        415,
+        "marbler"
+      ],
+      [
+        416,
+        420,
+        "mason"
+      ],
+      [
+        421,
+        440,
+        "mercenary"
+      ],
+      [
+        441,
+        445,
+        "messenger"
+      ],
+      [
+        446,
+        455,
+        "militiaman"
+      ],
+      [
+        456,
+        460,
+        "miller"
+      ],
+      [
+        461,
+        465,
+        "miner"
+      ],
+      [
+        466,
+        470,
+        "minter"
+      ],
+      [
+        471,
+        476,
+        "money_lender"
+      ],
+      [
+        476,
+        480,
+        "mountaineer"
+      ],
+      [
+        481,
+        485,
+        "musician_minstrel"
+      ],
+      [
+        486,
+        490,
+        "navigator"
+      ],
+      [
+        491,
+        495,
+        "papermaker"
+      ],
+      [
+        496,
+        500,
+        "pawnshopman"
+      ],
+      [
+        501,
+        505,
+        "perfumer"
+      ],
+      [
+        506,
+        510,
+        "pewterer"
+      ],
+      [
+        511,
+        555,
+        "pick_pocket_cutpurse"
+      ],
+      [
+        556,
+        560,
+        "potter"
+      ],
+      [
+        561,
+        565,
+        "poulterer"
+      ],
+      [
+        566,
+        570,
+        "public_executioner"
+      ],
+      [
+        571,
+        575,
+        "pursemaker"
+      ],
+      [
+        576,
+        580,
+        "ranger"
+      ],
+      [
+        581,
+        585,
+        "ropemaker"
+      ],
+      [
+        586,
+        590,
+        "ruffian"
+      ],
+      [
+        591,
+        595,
+        "saddler"
+      ],
+      [
+        596,
+        600,
+        "sage"
+      ],
+      [
+        601,
+        605,
+        "sailmaker"
+      ],
+      [
+        606,
+        635,
+        "sailor"
+      ],
+      [
+        636,
+        645,
+        "scholar"
+      ],
+      [
+        646,
+        650,
+        "schoolmaster"
+      ],
+      [
+        651,
+        660,
+        "scribe"
+      ],
+      [
+        661,
+        665,
+        "sheather"
+      ],
+      [
+        666,
+        670,
+        "shipwright"
+      ],
+      [
+        671,
+        675,
+        "silversmith"
+      ],
+      [
+        676,
+        685,
+        "skinner"
+      ],
+      [
+        686,
+        686,
+        "slave_trader"
+      ],
+      [
+        687,
+        690,
+        "soapmaker"
+      ],
+      [
+        691,
+        790,
+        "soldier"
+      ],
+      [
+        791,
+        795,
+        "sorcerer"
+      ],
+      [
+        796,
+        800,
+        "spy"
+      ],
+      [
+        801,
+        830,
+        "squire"
+      ],
+      [
+        831,
+        835,
+        "stabler"
+      ],
+      [
+        836,
+        840,
+        "tailor"
+      ],
+      [
+        841,
+        850,
+        "tanner"
+      ],
+      [
+        851,
+        865,
+        "tavernkeeper"
+      ],
+      [
+        866,
+        875,
+        "thatcher"
+      ],
+      [
+        876,
+        880,
+        "tilemaker"
+      ],
+      [
+        881,
+        885,
+        "tinker"
+      ],
+      [
+        886,
+        890,
+        "trapper"
+      ],
+      [
+        891,
+        900,
+        "vintner"
+      ],
+      [
+        901,
+        905,
+        "wainwright"
+      ],
+      [
+        906,
+        910,
+        "weaponsmith"
+      ],
+      [
+        911,
+        920,
+        "weaver_embroiderer"
+      ],
+      [
+        921,
+        945,
+        "wench"
+      ],
+      [
+        946,
+        950,
+        "wheelwright"
+      ],
+      [
+        951,
+        999,
+        "whore"
+      ],
+      [
+        1000,
+        1000,
+        "wine_crier"
+      ]
+    ],
+    "nobility": [
+      [
+        1,
+        50,
+        "artist"
+      ],
+      [
+        51,
+        75,
+        "assassin"
+      ],
+      [
+        76,
+        100,
+        "bard"
+      ],
+      [
+        101,
+        140,
+        "barrister"
+      ],
+      [
+        141,
+        150,
+        "brotheler"
+      ],
+      [
+        151,
+        151,
+        "chancellor"
+      ],
+      [
+        152,
+        250,
+        "clerk"
+      ],
+      [
+        251,
+        350,
+        "courtesan"
+      ],
+      [
+        351,
+        400,
+        "doctor"
+      ],
+      [
+        401,
+        410,
+        "druid"
+      ],
+      [
+        411,
+        425,
+        "engineer"
+      ],
+      [
+        426,
+        450,
+        "gladiator"
+      ],
+      [
+        451,
+        550,
+        "hierophant"
+      ],
+      [
+        551,
+        600,
+        "interpreter"
+      ],
+      [
+        601,
+        675,
+        "knight"
+      ],
+      [
+        676,
+        710,
+        "mage"
+      ],
+      [
+        711,
+        750,
+        "money_lender"
+      ],
+      [
+        751,
+        800,
+        "musician_minstrel"
+      ],
+      [
+        801,
+        805,
+        "sage"
+      ],
+      [
+        806,
+        810,
+        "schoolmaster"
+      ],
+      [
+        811,
+        875,
+        "scribe"
+      ],
+      [
+        876,
+        876,
+        "sheriff"
+      ],
+      [
+        877,
+        900,
+        "spy"
+      ],
+      [
+        901,
+        975,
+        "squire"
+      ],
+      [
+        976,
+        1000,
+        "whore"
+      ]
+    ],
+    "royalty": [
+      [
+        1,
+        300,
+        "chieftain"
+      ],
+      [
+        301,
+        800,
+        "lord_lady"
+      ],
+      [
+        801,
+        975,
+        "baron_baroness"
+      ],
+      [
+        976,
+        997,
+        "duke_duchess"
+      ],
+      [
+        998,
+        999,
+        "prince_princess"
+      ],
+      [
+        1000,
+        1000,
+        "king_queen"
+      ]
+    ]
+  }
+}

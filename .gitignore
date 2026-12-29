@@ -1,0 +1,134 @@
+# Project runtime, reference sources, and local tooling
+.tools/
+.venv-pdf/
+source/*
+!source/F.A.T.A.L. - Character Sheet.pdf
+!source/F.A.T.A.L. - Character Sheet (RU).pdf
+workspace/
+graphify-out/
+*.autosave.json
+*.json.bak
+*.tmp.*
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.crt
+*.cer
+
+# Ruby, Bundler, and JRuby
+.bundle/
+vendor/bundle/
+pkg/
+*.gem
+*.rbc
+coverage/
+.yardoc/
+doc/
+.byebug_history
+.irb_history
+.pry_history
+.rbenv-vars
+.rbenv-gemsets
+tmp/
+log/
+
+# Java, JVM, and JavaFX
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*.log
+replay_pid*.log
+*.hprof
+*.jfr
+*.dump
+.gradle/
+build/
+dist/
+target/
+out/
+
+# Native binaries and archives
+*.exe
+*.dll
+*.so
+*.dylib
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+
+# Logs, backups, and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+*.swp
+*.swo
+*.swn
+*~
+#*#
+.#*
+*.pid
+*.seed
+*.pid.lock
+
+# IDEs, editors, and AI agent tooling
+.idea/
+.openidea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.code-workspace
+**.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.settings/
+.windsurf/
+.aider*
+book_ru/
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.lnk
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.stackdump
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+
+# Linux
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*

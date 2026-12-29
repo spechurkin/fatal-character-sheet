@@ -1,0 +1,340 @@
+{
+  "anthrax": {
+    "contagious": true,
+    "effects": {
+      "mortality_percent": 20
+    },
+    "incubation_days": [
+      0,
+      5
+    ],
+    "roll_range": [
+      1,
+      7
+    ],
+    "source_page": 63,
+    "transmission": "soil_water_carcass_insects_spores"
+  },
+  "bubonic_plague": {
+    "contagious": true,
+    "effects": {
+      "mortality_dice": "20 + 1d6 * 10"
+    },
+    "incubation_days": [
+      1,
+      6
+    ],
+    "roll_range": [
+      8,
+      17
+    ],
+    "source_page": 63,
+    "transmission": "rat_flea_bite"
+  },
+  "cancer": {
+    "contagious": false,
+    "effects": {
+      "aedile_ruled": true,
+      "location_roll": "1d10"
+    },
+    "incubation_days": null,
+    "roll_range": [
+      18,
+      22
+    ],
+    "source_page": 64,
+    "transmission": "non_infectious"
+  },
+  "chicken_pox": {
+    "confers_immunity": true,
+    "contagious": true,
+    "effects": {
+      "adult_mortality_percent": 50,
+      "shingles_risk_over_50": true
+    },
+    "incubation_days": [
+      14,
+      14
+    ],
+    "roll_range": [
+      23,
+      24
+    ],
+    "source_page": 64,
+    "transmission": "airborne_droplets_blister_fluid"
+  },
+  "common_cold": {
+    "contagious": true,
+    "duration_days": [
+      7,
+      7
+    ],
+    "effects": {},
+    "incubation_days": [
+      1,
+      3
+    ],
+    "roll_range": [
+      25,
+      52
+    ],
+    "source_page": 64,
+    "transmission": "upper_respiratory"
+  },
+  "diabetes_insipidus": {
+    "contagious": false,
+    "effects": {
+      "excessive_urination": true,
+      "intense_thirst": true
+    },
+    "incubation_days": null,
+    "roll_range": [
+      53,
+      55
+    ],
+    "source_page": 64,
+    "transmission": "non_infectious"
+  },
+  "encephalitis": {
+    "contagious": false,
+    "effects": {
+      "coma_risk": true,
+      "sequelae": [
+        "deafness",
+        "epilepsy",
+        "dementia"
+      ]
+    },
+    "incubation_days": null,
+    "roll_range": [
+      56,
+      56
+    ],
+    "source_page": 64,
+    "transmission": "mosquito_tick"
+  },
+  "epilepsy": {
+    "contagious": false,
+    "effects": {
+      "seizure_minutes_dice": "1d100",
+      "unconscious_during_seizure": true
+    },
+    "incubation_days": null,
+    "roll_range": [
+      57,
+      58
+    ],
+    "source_page": 64,
+    "transmission": "non_infectious"
+  },
+  "gangrene": {
+    "contagious": false,
+    "effects": {
+      "bloodstream_mortality_percent": 25,
+      "early_treatment_survival_percent": 80,
+      "limb_amputation_risk_percent": [
+        15,
+        20
+      ]
+    },
+    "incubation_days": null,
+    "roll_range": [
+      59,
+      60
+    ],
+    "source_page": 64,
+    "transmission": "wound_ischemia"
+  },
+  "influenza": {
+    "contagious": true,
+    "duration_days": [
+      1,
+      4
+    ],
+    "effects": {
+      "uncomplicated_percent": 90
+    },
+    "incubation_days": [
+      1,
+      3
+    ],
+    "roll_range": [
+      61,
+      80
+    ],
+    "source_page": 65,
+    "transmission": "respiratory"
+  },
+  "leprosy": {
+    "contagious": true,
+    "effects": {
+      "extremity_loss_risk": true,
+      "nerve_damage_paralysis": true,
+      "susceptible_population_percent": 5
+    },
+    "incubation_days": null,
+    "roll_range": [
+      81,
+      81
+    ],
+    "source_page": 65,
+    "transmission": "touch_breath"
+  },
+  "measles": {
+    "confers_immunity": true,
+    "contagious": true,
+    "effects": {
+      "brain_damage_int_wis_loss": "-1d100",
+      "mortality_percent": 5
+    },
+    "incubation_days": [
+      12,
+      12
+    ],
+    "roll_range": [
+      82,
+      83
+    ],
+    "source_page": 65,
+    "transmission": "respiratory"
+  },
+  "mumps": {
+    "confers_immunity": true,
+    "contagious": true,
+    "duration_days": [
+      12,
+      12
+    ],
+    "effects": {
+      "mortality_percent": 5
+    },
+    "incubation_days": [
+      15,
+      21
+    ],
+    "roll_range": [
+      84,
+      85
+    ],
+    "source_page": 65,
+    "transmission": "respiratory_droplets"
+  },
+  "muscular_dystrophy": {
+    "contagious": false,
+    "effects": {
+      "progressive_weakness": true,
+      "unable_to_walk": true
+    },
+    "hereditary": true,
+    "incubation_days": null,
+    "roll_range": [
+      86,
+      86
+    ],
+    "source_page": 66,
+    "transmission": "hereditary"
+  },
+  "rabies": {
+    "contagious": true,
+    "effects": {
+      "mortality_percent": 99
+    },
+    "incubation_days": [
+      21,
+      120
+    ],
+    "roll_range": [
+      87,
+      91
+    ],
+    "source_page": 66,
+    "transmission": "animal_bite"
+  },
+  "smallpox": {
+    "confers_immunity": true,
+    "contagious": true,
+    "effects": {
+      "blindness_percent": 5,
+      "male_infertility_percent": 5,
+      "mortality_percent": 90
+    },
+    "incubation_days": [
+      12,
+      12
+    ],
+    "roll_range": [
+      92,
+      93
+    ],
+    "source_page": 66,
+    "transmission": "respiratory_droplets"
+  },
+  "tourettes_syndrome": {
+    "contagious": false,
+    "effects": {
+      "involuntary_vocalizations": true
+    },
+    "incubation_days": null,
+    "roll_range": [
+      94,
+      94
+    ],
+    "source_page": 66,
+    "transmission": "non_infectious"
+  },
+  "tuberculosis": {
+    "contagious": true,
+    "effects": {
+      "infection_rate_percent": 10,
+      "mortality_percent": 50
+    },
+    "incubation_days": [
+      730,
+      730
+    ],
+    "roll_range": [
+      95,
+      97
+    ],
+    "source_page": 67,
+    "transmission": "airborne_droplets"
+  },
+  "typhoid_fever": {
+    "contagious": true,
+    "duration_days": [
+      21,
+      28
+    ],
+    "effects": {
+      "bugbear_mortality_percent": 40,
+      "untreated_complication_percent": 20
+    },
+    "incubation_days": [
+      7,
+      21
+    ],
+    "roll_range": [
+      98,
+      99
+    ],
+    "source_page": 67,
+    "transmission": "contaminated_food_water_milk"
+  },
+  "undulant_fever": {
+    "contagious": false,
+    "duration_weeks_dice": "6d10",
+    "effects": {
+      "ogre_mortality_percent": 30
+    },
+    "incubation_days": [
+      7,
+      21
+    ],
+    "roll_range": [
+      100,
+      100
+    ],
+    "source_page": 67,
+    "transmission": "livestock_raw_milk"
+  }
+}

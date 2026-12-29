@@ -1,0 +1,4232 @@
+{
+  "ablutophobia": {
+    "adult": false,
+    "description": "Fear of washing or bathing.",
+    "name": "Ablutophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 1,
+    "source_page": 887
+  },
+  "acarophobia": {
+    "adult": false,
+    "description": "Fear of itching, or of the insects that cause itching.",
+    "name": "Acarophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 2,
+    "source_page": 887
+  },
+  "acerophobia": {
+    "adult": false,
+    "description": "Fear of sourness.",
+    "name": "Acerophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 3,
+    "source_page": 887
+  },
+  "achluophobia": {
+    "adult": false,
+    "description": "Fear of darkness.",
+    "name": "Achluophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 4,
+    "source_page": 887
+  },
+  "acousticophobia": {
+    "adult": false,
+    "description": "Fear of noise.",
+    "name": "Acousticophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 5,
+    "source_page": 887
+  },
+  "acrophobia": {
+    "adult": false,
+    "description": "Fear of heights.",
+    "name": "Acrophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 6,
+    "source_page": 887
+  },
+  "aeroacrophobia": {
+    "adult": false,
+    "description": "Fear of open, high places.",
+    "name": "Aeroacrophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 8,
+    "source_page": 887
+  },
+  "aeronausiphobia": {
+    "adult": false,
+    "description": "Fear of vomiting secondary to airsickness.",
+    "name": "Aeronausiphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 9,
+    "source_page": 887
+  },
+  "aerophobia": {
+    "adult": false,
+    "description": "Fear of drafts, air swallowing, or airbourne noxious substances.",
+    "name": "Aerophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 7,
+    "source_page": 887
+  },
+  "agateophobia": {
+    "adult": false,
+    "description": "Fear of insanity.",
+    "name": "Agateophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 10,
+    "source_page": 887
+  },
+  "agliophobia": {
+    "adult": false,
+    "description": "Fear of pain.",
+    "name": "Agliophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 11,
+    "source_page": 887
+  },
+  "agoraphobia": {
+    "adult": false,
+    "description": "Fear of open spaces, being in crowded and public places like markets, or leaving a safe place.",
+    "name": "Agoraphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 12,
+    "source_page": 887
+  },
+  "agraphobia": {
+    "adult": true,
+    "description": "Fear of sexual abuse.",
+    "name": "Agraphobia",
+    "out_of_scope": true,
+    "polyphobia": false,
+    "roll": 13,
+    "source_page": 887
+  },
+  "agrizoophobia": {
+    "adult": false,
+    "description": "Fear of wild animals.",
+    "name": "Agrizoophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 14,
+    "source_page": 887
+  },
+  "agyrophobia": {
+    "adult": false,
+    "description": "Fear of streets or crossing the street.",
+    "name": "Agyrophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 15,
+    "source_page": 887
+  },
+  "aichmophobia": {
+    "adult": false,
+    "description": "Fear of needles or pointed objects.",
+    "name": "Aichmophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 16,
+    "source_page": 887
+  },
+  "ailurophobia": {
+    "adult": false,
+    "description": "Fear of cats.",
+    "name": "Ailurophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 17,
+    "source_page": 887
+  },
+  "albuminurophobia": {
+    "adult": false,
+    "description": "Fear of kidney disease.",
+    "name": "Albuminurophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 18,
+    "source_page": 887
+  },
+  "alektorophobia": {
+    "adult": false,
+    "description": "Fear of chickens.",
+    "name": "Alektorophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 19,
+    "source_page": 887
+  },
+  "algophobia": {
+    "adult": false,
+    "description": "Fear of pain.",
+    "name": "Algophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 20,
+    "source_page": 887
+  },
+  "alliumphobia": {
+    "adult": false,
+    "description": "Fear of garlic.",
+    "name": "Alliumphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 21,
+    "source_page": 887
+  },
+  "allodoxaphobia": {
+    "adult": false,
+    "description": "Fear of opinions.",
+    "name": "Allodoxaphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 22,
+    "source_page": 887
+  },
+  "altophobia": {
+    "adult": false,
+    "description": "Fear of heights.",
+    "name": "Altophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 23,
+    "source_page": 887
+  },
+  "amathophobia": {
+    "adult": false,
+    "description": "Fear of dust.",
+    "name": "Amathophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 24,
+    "source_page": 887
+  },
+  "ambulophobia": {
+    "adult": false,
+    "description": "Fear of walking.",
+    "name": "Ambulophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 25,
+    "source_page": 887
+  },
+  "amnesiphobia": {
+    "adult": false,
+    "description": "Fear of amnesia.",
+    "name": "Amnesiphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 26,
+    "source_page": 887
+  },
+  "amychophobia": {
+    "adult": false,
+    "description": "Fear of scratches or being scratched.",
+    "name": "Amychophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 27,
+    "source_page": 887
+  },
+  "anablephobia": {
+    "adult": false,
+    "description": "Fear of looking up.",
+    "name": "Anablephobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 28,
+    "source_page": 888
+  },
+  "ancraophobia": {
+    "adult": false,
+    "description": "Fear of wind.",
+    "name": "Ancraophobia or Anemophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 29,
+    "source_page": 888
+  },
+  "androphobia": {
+    "adult": false,
+    "description": "Fear of men.",
+    "name": "Androphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 30,
+    "source_page": 888
+  },
+  "anemophobia": {
+    "adult": false,
+    "description": "Fear of air drafts or wind.",
+    "name": "Anemophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 31,
+    "source_page": 888
+  },
+  "anginophobia": {
+    "adult": false,
+    "description": "Fear of angina, choking, or narrowness.",
+    "name": "Anginophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 32,
+    "source_page": 888
+  },
+  "angrophobia": {
+    "adult": false,
+    "description": "Fear of anger or of becoming angry.",
+    "name": "Angrophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 33,
+    "source_page": 888
+  },
+  "ankylophobia": {
+    "adult": false,
+    "description": "Fear of immobility of a joint.",
+    "name": "Ankylophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 34,
+    "source_page": 888
+  },
+  "anthrophobia": {
+    "adult": false,
+    "description": "Fear of flowers.",
+    "name": "Anthrophobia or Anthophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 35,
+    "source_page": 888
+  },
+  "anthropophobia": {
+    "adult": false,
+    "description": "Fear of characters or society.",
+    "name": "Anthropophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 36,
+    "source_page": 888
+  },
+  "antlophobia": {
+    "adult": false,
+    "description": "Fear of floods.",
+    "name": "Antlophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 37,
+    "source_page": 888
+  },
+  "anuptaphobia": {
+    "adult": false,
+    "description": "Fear of staying single.",
+    "name": "Anuptaphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 38,
+    "source_page": 888
+  },
+  "apeirophobia": {
+    "adult": false,
+    "description": "Fear of infinity.",
+    "name": "Apeirophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 39,
+    "source_page": 888
+  },
+  "aphenphosmphobia": {
+    "adult": false,
+    "description": "Fear of being touched. (Haphephobia)",
+    "name": "Aphenphosmphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 40,
+    "source_page": 888
+  },
+  "apiphobia": {
+    "adult": false,
+    "description": "Fear of bees.",
+    "name": "Apiphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 41,
+    "source_page": 888
+  },
+  "apotemnophobia": {
+    "adult": false,
+    "description": "Fear of characters with amputations.",
+    "name": "Apotemnophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 42,
+    "source_page": 888
+  },
+  "arachibutyrophobia": {
+    "adult": false,
+    "description": "Fear of food sticking to the roof of the mouth.",
+    "name": "Arachibutyrophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 43,
+    "source_page": 888
+  },
+  "arachnephobia": {
+    "adult": false,
+    "description": "Fear of spiders.",
+    "name": "Arachnephobia or Arachnophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 44,
+    "source_page": 888
+  },
+  "arithmophobia": {
+    "adult": false,
+    "description": "Fear of numbers.",
+    "name": "Arithmophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 45,
+    "source_page": 888
+  },
+  "arrhenphobia": {
+    "adult": false,
+    "description": "Fear of men.",
+    "name": "Arrhenphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 46,
+    "source_page": 888
+  },
+  "arsonphobia": {
+    "adult": false,
+    "description": "Fear of fire.",
+    "name": "Arsonphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 47,
+    "source_page": 888
+  },
+  "asthenophobia": {
+    "adult": false,
+    "description": "Fear of fainting or weakness.",
+    "name": "Asthenophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 48,
+    "source_page": 888
+  },
+  "astraphobia": {
+    "adult": false,
+    "description": "Fear of thunder and lightning.",
+    "name": "Astraphobia or Astrapophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 49,
+    "source_page": 888
+  },
+  "astrophobia": {
+    "adult": false,
+    "description": "Fear of stars and celestial space.",
+    "name": "Astrophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 50,
+    "source_page": 888
+  },
+  "asymmetriphobia": {
+    "adult": false,
+    "description": "Fear of asymmetrical things.",
+    "name": "Asymmetriphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 51,
+    "source_page": 888
+  },
+  "ataxiophobia": {
+    "adult": false,
+    "description": "Fear of ataxia (muscular incoordination)",
+    "name": "Ataxiophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 52,
+    "source_page": 888
+  },
+  "ataxophobia": {
+    "adult": false,
+    "description": "Fear of disorder or untidiness.",
+    "name": "Ataxophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 53,
+    "source_page": 888
+  },
+  "atelophobia": {
+    "adult": false,
+    "description": "Fear of imperfection.",
+    "name": "Atelophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 54,
+    "source_page": 888
+  },
+  "atephobia": {
+    "adult": false,
+    "description": "Fear of ruin or ruins.",
+    "name": "Atephobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 55,
+    "source_page": 888
+  },
+  "athazagoraphobia": {
+    "adult": false,
+    "description": "Fear of being forgotton, ignored, or of forgetting.",
+    "name": "Athazagoraphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 56,
+    "source_page": 888
+  },
+  "atomosophobia": {
+    "adult": false,
+    "description": "Fear of explosions.",
+    "name": "Atomosophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 57,
+    "source_page": 888
+  },
+  "atychiphobia": {
+    "adult": false,
+    "description": "Fear of failure.",
+    "name": "Atychiphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 58,
+    "source_page": 888
+  },
+  "aulophobia": {
+    "adult": false,
+    "description": "Fear of flutes.",
+    "name": "Aulophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 59,
+    "source_page": 888
+  },
+  "aurophobia": {
+    "adult": false,
+    "description": "Fear of gold.",
+    "name": "Aurophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 60,
+    "source_page": 888
+  },
+  "auroraphobia": {
+    "adult": false,
+    "description": "Fear of Northern lights.",
+    "name": "Auroraphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 61,
+    "source_page": 888
+  },
+  "autodysomophobia": {
+    "adult": false,
+    "description": "Fear of one who has a vile odor.",
+    "name": "Autodysomophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 62,
+    "source_page": 888
+  },
+  "automatonophobia": {
+    "adult": false,
+    "description": "Fear of anything that falsely represents a sentient being.",
+    "name": "Automatonophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 63,
+    "source_page": 888
+  },
+  "automysophobia": {
+    "adult": false,
+    "description": "Fear of being dirty.",
+    "name": "Automysophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 64,
+    "source_page": 888
+  },
+  "autophobia": {
+    "adult": false,
+    "description": "Fear of being alone, or of oneself.",
+    "name": "Autophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 65,
+    "source_page": 888
+  },
+  "aviophobia": {
+    "adult": false,
+    "description": "Fear of flying.",
+    "name": "Aviophobia or Aviatophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 66,
+    "source_page": 888
+  },
+  "ballistophobia": {
+    "adult": false,
+    "description": "Fear of missiles or projectiles.",
+    "name": "Ballistophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 67,
+    "source_page": 888
+  },
+  "basophobia": {
+    "adult": false,
+    "description": "Inability to stand. Fear of walking or falling.",
+    "name": "Basophobia or Basiphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 68,
+    "source_page": 888
+  },
+  "bathmophobia": {
+    "adult": false,
+    "description": "Fear of stairs or steep slopes.",
+    "name": "Bathmophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 69,
+    "source_page": 888
+  },
+  "bathophobia": {
+    "adult": false,
+    "description": "Fear of depth.",
+    "name": "Bathophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 70,
+    "source_page": 888
+  },
+  "batophobia": {
+    "adult": false,
+    "description": "Fear of heights or being close to high buildings.",
+    "name": "Batophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 71,
+    "source_page": 888
+  },
+  "batrachophobia": {
+    "adult": false,
+    "description": "Fear of amphibians, such as frogs, newts, salamanders, etc.",
+    "name": "Batrachophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 72,
+    "source_page": 888
+  },
+  "belonephobia": {
+    "adult": false,
+    "description": "Fear of pins and needles. (Aichmophobia)",
+    "name": "Belonephobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 73,
+    "source_page": 888
+  },
+  "bibliophobia": {
+    "adult": false,
+    "description": "Fear of books.",
+    "name": "Bibliophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 74,
+    "source_page": 888
+  },
+  "blennophobia": {
+    "adult": false,
+    "description": "Fear of slime.",
+    "name": "Blennophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 75,
+    "source_page": 888
+  },
+  "botanophobia": {
+    "adult": false,
+    "description": "Fear of plants.",
+    "name": "Botanophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 76,
+    "source_page": 888
+  },
+  "bromidrosiphobia": {
+    "adult": false,
+    "description": "Fear of body smells.",
+    "name": "Bromidrosiphobia or Bromidrophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 77,
+    "source_page": 888
+  },
+  "brontophobia": {
+    "adult": false,
+    "description": "Fear of thunder and lightning.",
+    "name": "Brontophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 78,
+    "source_page": 888
+  },
+  "bufonophobia": {
+    "adult": false,
+    "description": "Fear of toads.",
+    "name": "Bufonophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 79,
+    "source_page": 889
+  },
+  "cacophobia": {
+    "adult": false,
+    "description": "Fear of ugliness.",
+    "name": "Cacophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 80,
+    "source_page": 889
+  },
+  "cainophobia": {
+    "adult": false,
+    "description": "Fear of newness, novelty.",
+    "name": "Cainophobia or Cainotophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 81,
+    "source_page": 889
+  },
+  "caligynephobia": {
+    "adult": false,
+    "description": "Fear of beautiful women.",
+    "name": "Caligynephobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 82,
+    "source_page": 889
+  },
+  "cardiophobia": {
+    "adult": false,
+    "description": "Fear of the heart.",
+    "name": "Cardiophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 83,
+    "source_page": 889
+  },
+  "carnophobia": {
+    "adult": false,
+    "description": "Fear of meat.",
+    "name": "Carnophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 84,
+    "source_page": 889
+  },
+  "catagelophobia": {
+    "adult": false,
+    "description": "Fear of being ridiculed.",
+    "name": "Catagelophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 85,
+    "source_page": 889
+  },
+  "catapedaphobia": {
+    "adult": false,
+    "description": "Fear of jumping from high and low places.",
+    "name": "Catapedaphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 86,
+    "source_page": 889
+  },
+  "cathisophobia": {
+    "adult": false,
+    "description": "Fear of sitting.",
+    "name": "Cathisophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 87,
+    "source_page": 889
+  },
+  "catoptrophobia": {
+    "adult": false,
+    "description": "Fear of mirrors.",
+    "name": "Catoptrophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 88,
+    "source_page": 889
+  },
+  "cenophobia": {
+    "adult": false,
+    "description": "Fear of new things or ideas.",
+    "name": "Cenophobia or Centophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 89,
+    "source_page": 889
+  },
+  "ceraunophobia": {
+    "adult": false,
+    "description": "Fear of thunder.",
+    "name": "Ceraunophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 90,
+    "source_page": 889
+  },
+  "chaetophobia": {
+    "adult": false,
+    "description": "Fear of hair.",
+    "name": "Chaetophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 91,
+    "source_page": 889
+  },
+  "cheimaphobia": {
+    "adult": false,
+    "description": "Fear of cold.",
+    "name": "Cheimaphobia or Cheimatophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 92,
+    "source_page": 889
+  },
+  "chemophobia": {
+    "adult": false,
+    "description": "Fear of chemicals or working with chemicals.",
+    "name": "Chemophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 93,
+    "source_page": 889
+  },
+  "cherophobia": {
+    "adult": false,
+    "description": "Fear of gaiety.",
+    "name": "Cherophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 94,
+    "source_page": 889
+  },
+  "chionophobia": {
+    "adult": false,
+    "description": "Fear of snow.",
+    "name": "Chionophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 95,
+    "source_page": 889
+  },
+  "chiraptophobia": {
+    "adult": false,
+    "description": "Fear of being touched.",
+    "name": "Chiraptophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 96,
+    "source_page": 889
+  },
+  "chirophobia": {
+    "adult": false,
+    "description": "Fear of hands.",
+    "name": "Chirophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 97,
+    "source_page": 889
+  },
+  "cholerophobia": {
+    "adult": false,
+    "description": "Fear of anger.",
+    "name": "Cholerophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 98,
+    "source_page": 889
+  },
+  "chorophobia": {
+    "adult": false,
+    "description": "Fear of dancing.",
+    "name": "Chorophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 99,
+    "source_page": 889
+  },
+  "chrometophobia": {
+    "adult": false,
+    "description": "Fear of money.",
+    "name": "Chrometophobia or Chrematophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 100,
+    "source_page": 889
+  },
+  "chromophobia": {
+    "adult": false,
+    "description": "Fear of colors.",
+    "name": "Chromophobia or Chromatophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 101,
+    "source_page": 889
+  },
+  "chronomentrophobia": {
+    "adult": false,
+    "description": "Fear of clocks.",
+    "name": "Chronomentrophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 103,
+    "source_page": 889
+  },
+  "chronophobia": {
+    "adult": false,
+    "description": "Fear of time.",
+    "name": "Chronophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 102,
+    "source_page": 889
+  },
+  "cibophobia": {
+    "adult": false,
+    "description": "Fear of food.",
+    "name": "Cibophobia or Sitophobia or Sitiophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 104,
+    "source_page": 889
+  },
+  "claustrophobia": {
+    "adult": false,
+    "description": "Fear of confined spaces.",
+    "name": "Claustrophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 105,
+    "source_page": 889
+  },
+  "cleithrophobia": {
+    "adult": false,
+    "description": "Fear of being locked in an enclosed place.",
+    "name": "Cleithrophobia or Cleisiophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 106,
+    "source_page": 889
+  },
+  "cleptophobia": {
+    "adult": false,
+    "description": "Fear of stealing.",
+    "name": "Cleptophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 107,
+    "source_page": 889
+  },
+  "climacophobia": {
+    "adult": false,
+    "description": "Fear of stairs, climbing, or falling downstairs.",
+    "name": "Climacophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 108,
+    "source_page": 889
+  },
+  "clinophobia": {
+    "adult": false,
+    "description": "Fear of going to bed.",
+    "name": "Clinophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 109,
+    "source_page": 889
+  },
+  "clithrophobia": {
+    "adult": false,
+    "description": "Fear of being enclosed.",
+    "name": "Clithrophobia or Cleithrophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 110,
+    "source_page": 889
+  },
+  "cnidophobia": {
+    "adult": false,
+    "description": "Fear of stings.",
+    "name": "Cnidophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 111,
+    "source_page": 889
+  },
+  "coitophobia": {
+    "adult": true,
+    "description": "Fear of coitus.",
+    "name": "Coitophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 113,
+    "source_page": 889
+  },
+  "cometophobia": {
+    "adult": false,
+    "description": "Fear of comets.",
+    "name": "Cometophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 112,
+    "source_page": 889
+  },
+  "contreltophobia": {
+    "adult": true,
+    "description": "Fear of sexual abuse.",
+    "name": "Contreltophobia",
+    "out_of_scope": true,
+    "polyphobia": false,
+    "roll": 114,
+    "source_page": 889
+  },
+  "coprastasophobia": {
+    "adult": false,
+    "description": "Fear of constipation.",
+    "name": "Coprastasophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 115,
+    "source_page": 889
+  },
+  "coprophobia": {
+    "adult": false,
+    "description": "Fear of feces.",
+    "name": "Coprophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 116,
+    "source_page": 889
+  },
+  "coulrophobia": {
+    "adult": false,
+    "description": "Fear of jesters.",
+    "name": "Coulrophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 117,
+    "source_page": 889
+  },
+  "counterphobia": {
+    "adult": false,
+    "description": "The preference by a phobic for fearful situations.",
+    "name": "Counterphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 118,
+    "source_page": 889
+  },
+  "cremnophobia": {
+    "adult": false,
+    "description": "Fear of precipices.",
+    "name": "Cremnophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 119,
+    "source_page": 889
+  },
+  "cryophobia": {
+    "adult": false,
+    "description": "Fear of extreme cold, ice, or frost.",
+    "name": "Cryophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 120,
+    "source_page": 889
+  },
+  "crystallophobia": {
+    "adult": false,
+    "description": "Fear of crystals or glass.",
+    "name": "Crystallophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 121,
+    "source_page": 889
+  },
+  "cymophobia": {
+    "adult": false,
+    "description": "Fear of waves or wave-like motions.",
+    "name": "Cymophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 122,
+    "source_page": 889
+  },
+  "cynophobia": {
+    "adult": false,
+    "description": "Fear of dogs or rabies.",
+    "name": "Cynophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 123,
+    "source_page": 889
+  },
+  "cypridophobia": {
+    "adult": true,
+    "description": "Fear of prostitutes or venereal disease.",
+    "name": "Cypridophobia, Cypriphobia, Cyprianophobia, or Cyprinophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 124,
+    "source_page": 889
+  },
+  "decidophobia": {
+    "adult": false,
+    "description": "Fear of making decisions.",
+    "name": "Decidophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 125,
+    "source_page": 889
+  },
+  "defecaloesiophobia": {
+    "adult": false,
+    "description": "Fear of painful bowels movements.",
+    "name": "Defecaloesiophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 126,
+    "source_page": 889
+  },
+  "deipnophobia": {
+    "adult": false,
+    "description": "Fear of dining or dinner conversations.",
+    "name": "Deipnophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 127,
+    "source_page": 889
+  },
+  "dementophobia": {
+    "adult": false,
+    "description": "Fear of insanity.",
+    "name": "Dementophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 128,
+    "source_page": 889
+  },
+  "demonophobia": {
+    "adult": false,
+    "description": "Fear of demons.",
+    "name": "Demonophobia or Daemonophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 129,
+    "source_page": 889
+  },
+  "demophobia": {
+    "adult": false,
+    "description": "Fear of crowds. (Agoraphobia)",
+    "name": "Demophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 130,
+    "source_page": 890
+  },
+  "dendrophobia": {
+    "adult": false,
+    "description": "Fear of trees.",
+    "name": "Dendrophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 131,
+    "source_page": 890
+  },
+  "dermatophobia": {
+    "adult": false,
+    "description": "Fear of skin lesions.",
+    "name": "Dermatophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 132,
+    "source_page": 890
+  },
+  "dermatosiophobia": {
+    "adult": false,
+    "description": "Fear of skin disease.",
+    "name": "Dermatosiophobia, Dermatophobia, or Dermatopathophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 133,
+    "source_page": 890
+  },
+  "dextrophobia": {
+    "adult": false,
+    "description": "Fear of objects at the right side of the body.",
+    "name": "Dextrophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 134,
+    "source_page": 890
+  },
+  "diabetophobia": {
+    "adult": false,
+    "description": "Fear of diabetes.",
+    "name": "Diabetophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 135,
+    "source_page": 890
+  },
+  "didaskaleinophobia": {
+    "adult": false,
+    "description": "Fear of going to school.",
+    "name": "Didaskaleinophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 136,
+    "source_page": 890
+  },
+  "dikephobia": {
+    "adult": false,
+    "description": "Fear of justice.",
+    "name": "Dikephobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 137,
+    "source_page": 890
+  },
+  "dinophobia": {
+    "adult": false,
+    "description": "Fear of dizziness or whirlpools.",
+    "name": "Dinophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 138,
+    "source_page": 890
+  },
+  "diplophobia": {
+    "adult": false,
+    "description": "Fear of double-vision.",
+    "name": "Diplophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 139,
+    "source_page": 890
+  },
+  "dipsophobia": {
+    "adult": false,
+    "description": "Fear of drinking.",
+    "name": "Dipsophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 140,
+    "source_page": 890
+  },
+  "dishabiliophobia": {
+    "adult": false,
+    "description": "Fear of undressing in front of someone.",
+    "name": "Dishabiliophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 141,
+    "source_page": 890
+  },
+  "domatophobia": {
+    "adult": false,
+    "description": "Fear of houses or being in a house.",
+    "name": "Domatophobia or Oikophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 142,
+    "source_page": 890
+  },
+  "doraphobia": {
+    "adult": false,
+    "description": "Fear of fur or skins of animals.",
+    "name": "Doraphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 143,
+    "source_page": 890
+  },
+  "doxophobia": {
+    "adult": false,
+    "description": "Fear of expressing opinions or receiving praise.",
+    "name": "Doxophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 144,
+    "source_page": 890
+  },
+  "dromophobia": {
+    "adult": false,
+    "description": "Fear of crossing streets.",
+    "name": "Dromophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 145,
+    "source_page": 890
+  },
+  "dysmorphophobia": {
+    "adult": false,
+    "description": "Fear of deformity.",
+    "name": "Dysmorphophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 146,
+    "source_page": 890
+  },
+  "dystychiphobia": {
+    "adult": false,
+    "description": "Fear of accidents.",
+    "name": "Dystychiphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 147,
+    "source_page": 890
+  },
+  "ecclesiophobia": {
+    "adult": false,
+    "description": "Fear of church.",
+    "name": "Ecclesiophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 148,
+    "source_page": 890
+  },
+  "ecophobia": {
+    "adult": false,
+    "description": "Fear of home.",
+    "name": "Ecophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 149,
+    "source_page": 890
+  },
+  "eicophobia": {
+    "adult": false,
+    "description": "Fear of home surroundings.",
+    "name": "Eicophobia or Oikophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 150,
+    "source_page": 890
+  },
+  "eisoptrophobia": {
+    "adult": false,
+    "description": "Fear of mirrors or of seeing oneself in a mirror.",
+    "name": "Eisoptrophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 151,
+    "source_page": 890
+  },
+  "eleutherophobia": {
+    "adult": false,
+    "description": "Fear of freedom.",
+    "name": "Eleutherophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 152,
+    "source_page": 890
+  },
+  "elurophobia": {
+    "adult": false,
+    "description": "Fear of cats. (Ailurophobia)",
+    "name": "Elurophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 153,
+    "source_page": 890
+  },
+  "emetophobia": {
+    "adult": false,
+    "description": "Fear of vomiting.",
+    "name": "Emetophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 154,
+    "source_page": 890
+  },
+  "enochlophobia": {
+    "adult": false,
+    "description": "Fear of crowds.",
+    "name": "Enochlophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 155,
+    "source_page": 890
+  },
+  "enosiophobia": {
+    "adult": false,
+    "description": "Fear of having committed an unpardonable sin, or of criticism.",
+    "name": "Enosiophobia or Enissophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 156,
+    "source_page": 890
+  },
+  "entomophobia": {
+    "adult": false,
+    "description": "Fear of insects.",
+    "name": "Entomophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 157,
+    "source_page": 890
+  },
+  "eosophobia": {
+    "adult": false,
+    "description": "Fear of dawn or daylight.",
+    "name": "Eosophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 158,
+    "source_page": 890
+  },
+  "ephebiphobia": {
+    "adult": false,
+    "description": "Fear of teenagers.",
+    "name": "Ephebiphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 159,
+    "source_page": 890
+  },
+  "epistaxiophobia": {
+    "adult": false,
+    "description": "Fear of nosebleeds.",
+    "name": "Epistaxiophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 160,
+    "source_page": 890
+  },
+  "epistemophobia": {
+    "adult": false,
+    "description": "Fear of knowledge.",
+    "name": "Epistemophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 161,
+    "source_page": 890
+  },
+  "equinophobia": {
+    "adult": false,
+    "description": "Fear of horses.",
+    "name": "Equinophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 162,
+    "source_page": 890
+  },
+  "eremophobia": {
+    "adult": false,
+    "description": "Fear of being by oneself or of loneliness.",
+    "name": "Eremophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 163,
+    "source_page": 890
+  },
+  "ereuthrophobia": {
+    "adult": false,
+    "description": "Fear of blushing.",
+    "name": "Ereuthrophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 164,
+    "source_page": 890
+  },
+  "ergophobia": {
+    "adult": false,
+    "description": "Fear of work.",
+    "name": "Ergophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 165,
+    "source_page": 890
+  },
+  "erotophobia": {
+    "adult": true,
+    "description": "Fear of sexual love or sexual questions.",
+    "name": "Erotophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 166,
+    "source_page": 890
+  },
+  "erythrophobia": {
+    "adult": false,
+    "description": "Fear of red light, blushing, or red.",
+    "name": "Erythrophobia, Erytophobia, or Ereuthophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 169,
+    "source_page": 890
+  },
+  "euphobia": {
+    "adult": false,
+    "description": "Fear of hearing good news.",
+    "name": "Euphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 167,
+    "source_page": 890
+  },
+  "eurotophobia": {
+    "adult": true,
+    "description": "Fear of female genitalia.",
+    "name": "Eurotophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 168,
+    "source_page": 890
+  },
+  "febriphobia": {
+    "adult": false,
+    "description": "Fear of fever.",
+    "name": "Febriphobia, Fibriphobia or Fibriophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 170,
+    "source_page": 890
+  },
+  "felinophobia": {
+    "adult": false,
+    "description": "Fear of cats. (Also: Ailurophobia, Elurophobia, Galeophobia, Gatophobia)",
+    "name": "Felinophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 171,
+    "source_page": 890
+  },
+  "frigophobia": {
+    "adult": false,
+    "description": "Fear of cold things.",
+    "name": "Frigophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 172,
+    "source_page": 890
+  },
+  "galeophobia": {
+    "adult": false,
+    "description": "Fear of cats.",
+    "name": "Galeophobia or Gatophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 173,
+    "source_page": 890
+  },
+  "gamophobia": {
+    "adult": false,
+    "description": "Fear of marriage.",
+    "name": "Gamophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 174,
+    "source_page": 890
+  },
+  "geliophobia": {
+    "adult": false,
+    "description": "Fear of laughter.",
+    "name": "Geliophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 175,
+    "source_page": 890
+  },
+  "geniophobia": {
+    "adult": false,
+    "description": "Fear of chins.",
+    "name": "Geniophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 176,
+    "source_page": 890
+  },
+  "genophobia": {
+    "adult": true,
+    "description": "Fear of sex.",
+    "name": "Genophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 177,
+    "source_page": 890
+  },
+  "genuphobia": {
+    "adult": false,
+    "description": "Fear of knees.",
+    "name": "Genuphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 178,
+    "source_page": 890
+  },
+  "gephyrophobia": {
+    "adult": false,
+    "description": "Fear of crossing bridges.",
+    "name": "Gephyrophobia, Gephydrophobia, or Gephysrophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 179,
+    "source_page": 890
+  },
+  "gerascophobia": {
+    "adult": false,
+    "description": "Fear of growing old.",
+    "name": "Gerascophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 180,
+    "source_page": 890
+  },
+  "gerontophobia": {
+    "adult": false,
+    "description": "Fear of old characters, or of growing old.",
+    "name": "Gerontophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 181,
+    "source_page": 891
+  },
+  "geumaphobia": {
+    "adult": false,
+    "description": "Fear of taste.",
+    "name": "Geumaphobia or Geumophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 182,
+    "source_page": 891
+  },
+  "glossophobia": {
+    "adult": false,
+    "description": "Fear of speaking in public or of trying to speak.",
+    "name": "Glossophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 183,
+    "source_page": 891
+  },
+  "gnosiophobia": {
+    "adult": false,
+    "description": "Fear of knowledge.",
+    "name": "Gnosiophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 184,
+    "source_page": 891
+  },
+  "graphophobia": {
+    "adult": false,
+    "description": "Fear of writing or handwriting.",
+    "name": "Graphophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 185,
+    "source_page": 891
+  },
+  "gymnophobia": {
+    "adult": false,
+    "description": "Fear of nudity.",
+    "name": "Gymnophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 186,
+    "source_page": 891
+  },
+  "gynephobia": {
+    "adult": false,
+    "description": "Fear of women.",
+    "name": "Gynephobia or Gynophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 187,
+    "source_page": 891
+  },
+  "hagiophobia": {
+    "adult": false,
+    "description": "Fear of saints or holy things.",
+    "name": "Hagiophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 188,
+    "source_page": 891
+  },
+  "hamartophobia": {
+    "adult": false,
+    "description": "Fear of sinning.",
+    "name": "Hamartophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 189,
+    "source_page": 891
+  },
+  "haphephobia": {
+    "adult": false,
+    "description": "Fear of being touched.",
+    "name": "Haphephobia or Haptephobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 190,
+    "source_page": 891
+  },
+  "harpaxophobia": {
+    "adult": false,
+    "description": "Fear of being robbed.",
+    "name": "Harpaxophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 191,
+    "source_page": 891
+  },
+  "hedonophobia": {
+    "adult": false,
+    "description": "Fear of feeling pleasure.",
+    "name": "Hedonophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 192,
+    "source_page": 891
+  },
+  "heliophobia": {
+    "adult": false,
+    "description": "Fear of the sun.",
+    "name": "Heliophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 193,
+    "source_page": 891
+  },
+  "helminthophobia": {
+    "adult": false,
+    "description": "Fear of being infested with worms.",
+    "name": "Helminthophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 194,
+    "source_page": 891
+  },
+  "hemophobia": {
+    "adult": false,
+    "description": "Fear of blood.",
+    "name": "Hemophobia, Hemaphobia, or Hematophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 195,
+    "source_page": 891
+  },
+  "heresyphobia": {
+    "adult": false,
+    "description": "Fear of challenges to official doctrine or of radical deviation.",
+    "name": "Heresyphobia or Hereiophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 196,
+    "source_page": 891
+  },
+  "herpetophobia": {
+    "adult": false,
+    "description": "Fear of reptiles or creepy, crawly things.",
+    "name": "Herpetophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 197,
+    "source_page": 891
+  },
+  "heterophobia": {
+    "adult": true,
+    "description": "Fear of the opposite sex.",
+    "name": "Heterophobia or Sexophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 198,
+    "source_page": 891
+  },
+  "hierophobia": {
+    "adult": false,
+    "description": "Fear of priests or sacred things.",
+    "name": "Hierophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 199,
+    "source_page": 891
+  },
+  "hippophobia": {
+    "adult": false,
+    "description": "Fear of horses.",
+    "name": "Hippophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 200,
+    "source_page": 891
+  },
+  "hippopotomonstrosesquippedaliophobia": {
+    "adult": false,
+    "description": "Fear of long words.",
+    "name": "Hippopotomonstrosesquippedaliophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 201,
+    "source_page": 891
+  },
+  "hobophobia": {
+    "adult": false,
+    "description": "Fear of bums or beggars.",
+    "name": "Hobophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 202,
+    "source_page": 891
+  },
+  "hodophobia": {
+    "adult": false,
+    "description": "Fear of road travel.",
+    "name": "Hodophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 203,
+    "source_page": 891
+  },
+  "homichlophobia": {
+    "adult": false,
+    "description": "Fear of fog.",
+    "name": "Homichlophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 205,
+    "source_page": 891
+  },
+  "homilophobia": {
+    "adult": false,
+    "description": "Fear of sermons.",
+    "name": "Homilophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 206,
+    "source_page": 891
+  },
+  "hominophobia": {
+    "adult": false,
+    "description": "Fear of men.",
+    "name": "Hominophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 207,
+    "source_page": 891
+  },
+  "hormephobia": {
+    "adult": false,
+    "description": "Fear of shock.",
+    "name": "Hormephobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 204,
+    "source_page": 891
+  },
+  "hydrargyophobia": {
+    "adult": false,
+    "description": "Fear of mercurial medicines.",
+    "name": "Hydrargyophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 208,
+    "source_page": 891
+  },
+  "hydrophobia": {
+    "adult": false,
+    "description": "Fear of water, or of rabies.",
+    "name": "Hydrophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 209,
+    "source_page": 891
+  },
+  "hydrophobophobia": {
+    "adult": false,
+    "description": "Fear of rabies.",
+    "name": "Hydrophobophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 210,
+    "source_page": 891
+  },
+  "hyelophobia": {
+    "adult": false,
+    "description": "Fear of glass.",
+    "name": "Hyelophobia or Hyalophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 211,
+    "source_page": 891
+  },
+  "hygrophobia": {
+    "adult": false,
+    "description": "Fear of liquids, dampness, or moisture.",
+    "name": "Hygrophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 212,
+    "source_page": 891
+  },
+  "hylephobia": {
+    "adult": false,
+    "description": "Fear of materialism, or epilepsy.",
+    "name": "Hylephobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 213,
+    "source_page": 891
+  },
+  "hylophobia": {
+    "adult": false,
+    "description": "Fear of forests.",
+    "name": "Hylophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 214,
+    "source_page": 891
+  },
+  "hypengyophobia": {
+    "adult": false,
+    "description": "Fear of responsibility.",
+    "name": "Hypengyophobia or Hypegiaphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 215,
+    "source_page": 891
+  },
+  "hypnophobia": {
+    "adult": false,
+    "description": "Fear of sleep.",
+    "name": "Hypnophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 216,
+    "source_page": 891
+  },
+  "hypsiphobia": {
+    "adult": false,
+    "description": "Fear of height.",
+    "name": "Hypsiphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 217,
+    "source_page": 891
+  },
+  "ichthyophobia": {
+    "adult": false,
+    "description": "Fear of fish.",
+    "name": "Ichthyophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 218,
+    "source_page": 891
+  },
+  "ideophobia": {
+    "adult": false,
+    "description": "Fear of ideas.",
+    "name": "Ideophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 219,
+    "source_page": 891
+  },
+  "illyngophobia": {
+    "adult": false,
+    "description": "Fear of vertigo or feeling dizzy when looking down.",
+    "name": "Illyngophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 220,
+    "source_page": 891
+  },
+  "insectophobia": {
+    "adult": false,
+    "description": "Fear of insects.",
+    "name": "Insectophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 222,
+    "source_page": 891
+  },
+  "iophobia": {
+    "adult": false,
+    "description": "Fear of poison.",
+    "name": "Iophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 221,
+    "source_page": 891
+  },
+  "isolophobia": {
+    "adult": false,
+    "description": "Fear of solitude, being alone.",
+    "name": "Isolophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 223,
+    "source_page": 891
+  },
+  "isopterophobia": {
+    "adult": false,
+    "description": "Fear of wood-eating insects.",
+    "name": "Isopterophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 224,
+    "source_page": 891
+  },
+  "ithyphallophobia": {
+    "adult": true,
+    "description": "Fear of seeing, thinking about, or having an erect Manhood.",
+    "name": "Ithyphallophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 225,
+    "source_page": 891
+  },
+  "kainolophobia": {
+    "adult": false,
+    "description": "Fear of novelty.",
+    "name": "Kainolophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 226,
+    "source_page": 891
+  },
+  "kainophobia": {
+    "adult": false,
+    "description": "Fear of anything new, novelty.",
+    "name": "Kainophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 227,
+    "source_page": 891
+  },
+  "kakorrhaphiophobia": {
+    "adult": false,
+    "description": "Fear of failure or defeat.",
+    "name": "Kakorrhaphiophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 228,
+    "source_page": 891
+  },
+  "katagelophobia": {
+    "adult": false,
+    "description": "Fear of ridicule.",
+    "name": "Katagelophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 229,
+    "source_page": 891
+  },
+  "kathisophobia": {
+    "adult": false,
+    "description": "Fear of sitting down.",
+    "name": "Kathisophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 230,
+    "source_page": 891
+  },
+  "kenophobia": {
+    "adult": false,
+    "description": "Fear of voids or empty spaces.",
+    "name": "Kenophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 231,
+    "source_page": 891
+  },
+  "keraunophobia": {
+    "adult": false,
+    "description": "Fear of thunder and lightning.",
+    "name": "Keraunophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 232,
+    "source_page": 892
+  },
+  "kinetophobia": {
+    "adult": false,
+    "description": "Fear of movement or motion.",
+    "name": "Kinetophobia or Kinesophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 233,
+    "source_page": 892
+  },
+  "kleptophobia": {
+    "adult": false,
+    "description": "Fear of stealing.",
+    "name": "Kleptophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 234,
+    "source_page": 892
+  },
+  "koinoniphobia": {
+    "adult": false,
+    "description": "Fear of rooms.",
+    "name": "Koinoniphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 235,
+    "source_page": 892
+  },
+  "kolpophobia": {
+    "adult": true,
+    "description": "Fear of genitals, particularly female.",
+    "name": "Kolpophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 236,
+    "source_page": 892
+  },
+  "koniophobia": {
+    "adult": false,
+    "description": "Fear of dust.",
+    "name": "Koniophobia or Amathophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 238,
+    "source_page": 892
+  },
+  "kopophobia": {
+    "adult": false,
+    "description": "Fear of fatigue.",
+    "name": "Kopophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 237,
+    "source_page": 892
+  },
+  "kosmikophobia": {
+    "adult": false,
+    "description": "Fear of cosmic phenomenon.",
+    "name": "Kosmikophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 239,
+    "source_page": 892
+  },
+  "kymophobia": {
+    "adult": false,
+    "description": "Fear of waves.",
+    "name": "Kymophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 240,
+    "source_page": 892
+  },
+  "kynophobia": {
+    "adult": false,
+    "description": "Fear of rabies.",
+    "name": "Kynophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 241,
+    "source_page": 892
+  },
+  "kyphophobia": {
+    "adult": false,
+    "description": "Fear of stooping.",
+    "name": "Kyphophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 242,
+    "source_page": 892
+  },
+  "lachanophobia": {
+    "adult": false,
+    "description": "Fear of vegetables.",
+    "name": "Lachanophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 243,
+    "source_page": 892
+  },
+  "laliophobia": {
+    "adult": false,
+    "description": "Fear of speaking.",
+    "name": "Laliophobia or Lalophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 244,
+    "source_page": 892
+  },
+  "leprophobia": {
+    "adult": false,
+    "description": "Fear of leprosy.",
+    "name": "Leprophobia or Lepraphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 245,
+    "source_page": 892
+  },
+  "leukophobia": {
+    "adult": false,
+    "description": "Fear of the color white.",
+    "name": "Leukophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 246,
+    "source_page": 892
+  },
+  "levophobia": {
+    "adult": false,
+    "description": "Fear of things to the left side of the body.",
+    "name": "Levophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 247,
+    "source_page": 892
+  },
+  "ligyrophobia": {
+    "adult": false,
+    "description": "Fear of loud noises.",
+    "name": "Ligyrophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 248,
+    "source_page": 892
+  },
+  "lilapsophobia": {
+    "adult": false,
+    "description": "Fear of hurricanes.",
+    "name": "Lilapsophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 249,
+    "source_page": 892
+  },
+  "limnophobia": {
+    "adult": false,
+    "description": "Fear of lakes.",
+    "name": "Limnophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 250,
+    "source_page": 892
+  },
+  "linonophobia": {
+    "adult": false,
+    "description": "Fear of string.",
+    "name": "Linonophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 251,
+    "source_page": 892
+  },
+  "liticaphobia": {
+    "adult": false,
+    "description": "Fear of lawsuits.",
+    "name": "Liticaphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 252,
+    "source_page": 892
+  },
+  "lockiophobia": {
+    "adult": false,
+    "description": "Fear of childbirth.",
+    "name": "Lockiophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 253,
+    "source_page": 892
+  },
+  "logophobia": {
+    "adult": false,
+    "description": "Fear of words.",
+    "name": "Logophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 254,
+    "source_page": 892
+  },
+  "lygophobia": {
+    "adult": false,
+    "description": "Fear of darkness.",
+    "name": "Lygophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 255,
+    "source_page": 892
+  },
+  "lyssophobia": {
+    "adult": false,
+    "description": "Fear of rabies or of becoming mad.",
+    "name": "Lyssophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 256,
+    "source_page": 892
+  },
+  "macrophobia": {
+    "adult": false,
+    "description": "Fear of long waits.",
+    "name": "Macrophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 257,
+    "source_page": 892
+  },
+  "mageirocophobia": {
+    "adult": false,
+    "description": "Fear of cooking.",
+    "name": "Mageirocophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 258,
+    "source_page": 892
+  },
+  "maieusiophobia": {
+    "adult": false,
+    "description": "Fear of childbirth.",
+    "name": "Maieusiophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 259,
+    "source_page": 892
+  },
+  "malaxophobia": {
+    "adult": true,
+    "description": "Fear of love-play.",
+    "name": "Malaxophobia or Sarmassophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 260,
+    "source_page": 892
+  },
+  "maniaphobia": {
+    "adult": false,
+    "description": "Fear of insanity.",
+    "name": "Maniaphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 261,
+    "source_page": 892
+  },
+  "mastigophobia": {
+    "adult": false,
+    "description": "Fear of punishment.",
+    "name": "Mastigophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 262,
+    "source_page": 892
+  },
+  "mechanophobia": {
+    "adult": false,
+    "description": "Fear of machines.",
+    "name": "Mechanophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 263,
+    "source_page": 892
+  },
+  "medomalacuphobia": {
+    "adult": true,
+    "description": "Fear of losing an erection.",
+    "name": "Medomalacuphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 264,
+    "source_page": 892
+  },
+  "medorthophobia": {
+    "adult": true,
+    "description": "Fear of an erect Manhood.",
+    "name": "Medorthophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 265,
+    "source_page": 892
+  },
+  "megalophobia": {
+    "adult": false,
+    "description": "Fear of large things.",
+    "name": "Megalophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 266,
+    "source_page": 892
+  },
+  "melanophobia": {
+    "adult": false,
+    "description": "Fear of the color black.",
+    "name": "Melanophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 268,
+    "source_page": 892
+  },
+  "melissophobia": {
+    "adult": false,
+    "description": "Fear of bees.",
+    "name": "Melissophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 267,
+    "source_page": 892
+  },
+  "melophobia": {
+    "adult": false,
+    "description": "Fear or hatred of music.",
+    "name": "Melophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 269,
+    "source_page": 892
+  },
+  "meningitophobia": {
+    "adult": false,
+    "description": "Fear of brain disease.",
+    "name": "Meningitophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 270,
+    "source_page": 892
+  },
+  "menophobia": {
+    "adult": false,
+    "description": "Fear of menstruation.",
+    "name": "Menophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 271,
+    "source_page": 892
+  },
+  "merinthophobia": {
+    "adult": false,
+    "description": "Fear of being bound or tied up.",
+    "name": "Merinthophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 272,
+    "source_page": 892
+  },
+  "metallophobia": {
+    "adult": false,
+    "description": "Fear of metal.",
+    "name": "Metallophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 273,
+    "source_page": 892
+  },
+  "metathesiophobia": {
+    "adult": false,
+    "description": "Fear of changes.",
+    "name": "Metathesiophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 274,
+    "source_page": 892
+  },
+  "meteorophobia": {
+    "adult": false,
+    "description": "Fear of meteors.",
+    "name": "Meteorophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 275,
+    "source_page": 892
+  },
+  "methyphobia": {
+    "adult": false,
+    "description": "Fear of alcohol.",
+    "name": "Methyphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 276,
+    "source_page": 892
+  },
+  "metrophobia": {
+    "adult": false,
+    "description": "Fear or hatred of poetry.",
+    "name": "Metrophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 277,
+    "source_page": 892
+  },
+  "microphobia": {
+    "adult": false,
+    "description": "Fear of small things.",
+    "name": "Microphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 278,
+    "source_page": 892
+  },
+  "mnemophobia": {
+    "adult": false,
+    "description": "Fear of memories.",
+    "name": "Mnemophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 279,
+    "source_page": 892
+  },
+  "molysmophobia": {
+    "adult": false,
+    "description": "Fear of dirt or contamination.",
+    "name": "Molysmophobia or Molysomophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 280,
+    "source_page": 892
+  },
+  "monopathophobia": {
+    "adult": false,
+    "description": "Fear of definite disease.",
+    "name": "Monopathophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 282,
+    "source_page": 892
+  },
+  "monophobia": {
+    "adult": false,
+    "description": "Fear of solitude or being alone.",
+    "name": "Monophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 281,
+    "source_page": 892
+  },
+  "mottephobia": {
+    "adult": false,
+    "description": "Fear of moths.",
+    "name": "Mottephobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 283,
+    "source_page": 893
+  },
+  "musophobia": {
+    "adult": false,
+    "description": "Fear of mice.",
+    "name": "Musophobia or Murophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 284,
+    "source_page": 893
+  },
+  "mycophobia": {
+    "adult": false,
+    "description": "Fear or aversion to mushrooms.",
+    "name": "Mycophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 285,
+    "source_page": 893
+  },
+  "mycrophobia": {
+    "adult": false,
+    "description": "Fear of small things.",
+    "name": "Mycrophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 286,
+    "source_page": 893
+  },
+  "myctophobia": {
+    "adult": false,
+    "description": "Fear of darkness.",
+    "name": "Myctophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 287,
+    "source_page": 893
+  },
+  "myrmecophobia": {
+    "adult": false,
+    "description": "Fear of ants.",
+    "name": "Myrmecophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 288,
+    "source_page": 893
+  },
+  "mysophobia": {
+    "adult": false,
+    "description": "Fear of germs or contamination or dirt.",
+    "name": "Mysophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 289,
+    "source_page": 893
+  },
+  "mythophobia": {
+    "adult": false,
+    "description": "Fear of myths stories, or false statements.",
+    "name": "Mythophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 290,
+    "source_page": 893
+  },
+  "myxophobia": {
+    "adult": false,
+    "description": "Fear of slime. (Blennophobia)",
+    "name": "Myxophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 291,
+    "source_page": 893
+  },
+  "nebulaphobia": {
+    "adult": false,
+    "description": "Fear of fog. (Homichlophobia)",
+    "name": "Nebulaphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 292,
+    "source_page": 893
+  },
+  "necrophobia": {
+    "adult": false,
+    "description": "Fear of death or dead things.",
+    "name": "Necrophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 293,
+    "source_page": 893
+  },
+  "nelophobia": {
+    "adult": false,
+    "description": "Fear of glass.",
+    "name": "Nelophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 294,
+    "source_page": 893
+  },
+  "neophobia": {
+    "adult": false,
+    "description": "Fear of anything new.",
+    "name": "Neophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 295,
+    "source_page": 893
+  },
+  "nephophobia": {
+    "adult": false,
+    "description": "Fear of clouds.",
+    "name": "Nephophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 296,
+    "source_page": 893
+  },
+  "noctiphobia": {
+    "adult": false,
+    "description": "Fear of the night.",
+    "name": "Noctiphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 297,
+    "source_page": 893
+  },
+  "nomatophobia": {
+    "adult": false,
+    "description": "Fear of names.",
+    "name": "Nomatophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 298,
+    "source_page": 893
+  },
+  "nosophobia": {
+    "adult": false,
+    "description": "Fear of becoming ill.",
+    "name": "Nosophobia or Nosemaphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 299,
+    "source_page": 893
+  },
+  "nostophobia": {
+    "adult": false,
+    "description": "Fear of returning home.",
+    "name": "Nostophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 300,
+    "source_page": 893
+  },
+  "novercaphobia": {
+    "adult": false,
+    "description": "Fear of your step-mother.",
+    "name": "Novercaphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 301,
+    "source_page": 893
+  },
+  "nudophobia": {
+    "adult": false,
+    "description": "Fear of nudity.",
+    "name": "Nudophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 302,
+    "source_page": 893
+  },
+  "numerophobia": {
+    "adult": false,
+    "description": "Fear of numbers.",
+    "name": "Numerophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 303,
+    "source_page": 893
+  },
+  "nyctohylophobia": {
+    "adult": false,
+    "description": "Fear of dark wooded areas such as forests at night",
+    "name": "Nyctohylophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 304,
+    "source_page": 893
+  },
+  "nyctophobia": {
+    "adult": false,
+    "description": "Fear of the dark or of night.",
+    "name": "Nyctophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 305,
+    "source_page": 893
+  },
+  "obesophobia": {
+    "adult": false,
+    "description": "Fear of gaining weight.(Pocrescophobia)",
+    "name": "Obesophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 306,
+    "source_page": 893
+  },
+  "ochlophobia": {
+    "adult": false,
+    "description": "Fear of crowds or mobs.",
+    "name": "Ochlophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 307,
+    "source_page": 893
+  },
+  "ochophobia": {
+    "adult": false,
+    "description": "Fear of vehicles : a chariot, for example.",
+    "name": "Ochophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 308,
+    "source_page": 893
+  },
+  "octophobia": {
+    "adult": false,
+    "description": "Fear of the figure 8.",
+    "name": "Octophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 309,
+    "source_page": 893
+  },
+  "odontophobia": {
+    "adult": false,
+    "description": "Fear of teeth.",
+    "name": "Odontophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 310,
+    "source_page": 893
+  },
+  "odynophobia": {
+    "adult": false,
+    "description": "Fear of pain.",
+    "name": "Odynophobia, Odynephobia, or Algophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 311,
+    "source_page": 893
+  },
+  "oenophobia": {
+    "adult": false,
+    "description": "Fear of wine.",
+    "name": "Oenophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 312,
+    "source_page": 893
+  },
+  "oikophobia": {
+    "adult": false,
+    "description": "Fear of home surroundings, house.",
+    "name": "Oikophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 313,
+    "source_page": 893
+  },
+  "olfactophobia": {
+    "adult": false,
+    "description": "Fear of smells.",
+    "name": "Olfactophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 314,
+    "source_page": 893
+  },
+  "ombrophobia": {
+    "adult": false,
+    "description": "Fear of rain or of being rained on.",
+    "name": "Ombrophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 315,
+    "source_page": 893
+  },
+  "ommetaphobia": {
+    "adult": false,
+    "description": "Fear of eyes.",
+    "name": "Ommetaphobia or Ommatophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 316,
+    "source_page": 893
+  },
+  "oneirogmophobia": {
+    "adult": true,
+    "description": "Fear of wet dreams.",
+    "name": "Oneirogmophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 318,
+    "source_page": 893
+  },
+  "oneirophobia": {
+    "adult": false,
+    "description": "Fear of dreams.",
+    "name": "Oneirophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 317,
+    "source_page": 893
+  },
+  "onomatophobia": {
+    "adult": false,
+    "description": "Fear of hearing a certain word or of names.",
+    "name": "Onomatophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 319,
+    "source_page": 893
+  },
+  "ophidiophobia": {
+    "adult": false,
+    "description": "Fear of snakes.",
+    "name": "Ophidiophobia or Snakephobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 320,
+    "source_page": 893
+  },
+  "ophthalmophobia": {
+    "adult": false,
+    "description": "Fear of being stared at.",
+    "name": "Ophthalmophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 321,
+    "source_page": 893
+  },
+  "optophobia": {
+    "adult": false,
+    "description": "Fear of opening one’s eyes.",
+    "name": "Optophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 322,
+    "source_page": 893
+  },
+  "ornithophobia": {
+    "adult": false,
+    "description": "Fear of birds.",
+    "name": "Ornithophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 323,
+    "source_page": 893
+  },
+  "orthophobia": {
+    "adult": false,
+    "description": "Fear of property.",
+    "name": "Orthophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 324,
+    "source_page": 893
+  },
+  "osmophobia": {
+    "adult": false,
+    "description": "Fear of smells or odors.",
+    "name": "Osmophobia or Osphresiophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 325,
+    "source_page": 893
+  },
+  "ostraconophobia": {
+    "adult": false,
+    "description": "Fear of shellfish.",
+    "name": "Ostraconophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 326,
+    "source_page": 893
+  },
+  "ouranophobia": {
+    "adult": false,
+    "description": "Fear of paradise.",
+    "name": "Ouranophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 327,
+    "source_page": 893
+  },
+  "pagophobia": {
+    "adult": false,
+    "description": "Fear of ice or frost.",
+    "name": "Pagophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 328,
+    "source_page": 893
+  },
+  "panophobia": {
+    "adult": false,
+    "description": "Fear of everything.",
+    "name": "Panophobia or Pantophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 330,
+    "source_page": 893
+  },
+  "panthophobia": {
+    "adult": false,
+    "description": "Fear of suffering and disease.",
+    "name": "Panthophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 329,
+    "source_page": 893
+  },
+  "papyrophobia": {
+    "adult": false,
+    "description": "Fear of paper.",
+    "name": "Papyrophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 331,
+    "source_page": 893
+  },
+  "paralipophobia": {
+    "adult": false,
+    "description": "Fear of neglecting duty or responsibility.",
+    "name": "Paralipophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 332,
+    "source_page": 893
+  },
+  "paraphobia": {
+    "adult": true,
+    "description": "Fear of sexual perversion.",
+    "name": "Paraphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 333,
+    "source_page": 893
+  },
+  "parasitophobia": {
+    "adult": false,
+    "description": "Fear of parasites.",
+    "name": "Parasitophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 334,
+    "source_page": 894
+  },
+  "parthenophobia": {
+    "adult": true,
+    "description": "Fear of virgins or young girls.",
+    "name": "Parthenophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 335,
+    "source_page": 894
+  },
+  "parturiphobia": {
+    "adult": false,
+    "description": "Fear of childbirth.",
+    "name": "Parturiphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 338,
+    "source_page": 894
+  },
+  "pathophobia": {
+    "adult": false,
+    "description": "Fear of disease.",
+    "name": "Pathophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 336,
+    "source_page": 894
+  },
+  "patroiophobia": {
+    "adult": false,
+    "description": "Fear of heredity.",
+    "name": "Patroiophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 337,
+    "source_page": 894
+  },
+  "peccatophobia": {
+    "adult": false,
+    "description": "Fear of sinning. (imaginary crime)",
+    "name": "Peccatophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 339,
+    "source_page": 894
+  },
+  "pediculophobia": {
+    "adult": false,
+    "description": "Fear of lice.",
+    "name": "Pediculophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 340,
+    "source_page": 894
+  },
+  "pediophobia": {
+    "adult": false,
+    "description": "Fear of dolls.",
+    "name": "Pediophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 341,
+    "source_page": 894
+  },
+  "pedophobia": {
+    "adult": false,
+    "description": "Fear of children.",
+    "name": "Pedophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 342,
+    "source_page": 894
+  },
+  "peladophobia": {
+    "adult": false,
+    "description": "Fear of bald characters.",
+    "name": "Peladophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 343,
+    "source_page": 894
+  },
+  "peniaphobia": {
+    "adult": false,
+    "description": "Fear of poverty.",
+    "name": "Peniaphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 344,
+    "source_page": 894
+  },
+  "pentheraphobia": {
+    "adult": false,
+    "description": "Fear of mother-in-law. (Novercaphobia)",
+    "name": "Pentheraphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 345,
+    "source_page": 894
+  },
+  "phagophobia": {
+    "adult": false,
+    "description": "Fear of swallowing, eating, or being eaten.",
+    "name": "Phagophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 346,
+    "source_page": 894
+  },
+  "phalacrophobia": {
+    "adult": false,
+    "description": "Fear of becoming bald.",
+    "name": "Phalacrophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 347,
+    "source_page": 894
+  },
+  "phallophobia": {
+    "adult": true,
+    "description": "Fear of a Manhood, especially erect.",
+    "name": "Phallophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 348,
+    "source_page": 894
+  },
+  "phasmophobia": {
+    "adult": false,
+    "description": "Fear of ghosts.",
+    "name": "Phasmophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 349,
+    "source_page": 894
+  },
+  "phengophobia": {
+    "adult": false,
+    "description": "Fear of daylight or sunshine.",
+    "name": "Phengophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 350,
+    "source_page": 894
+  },
+  "philemaphobia": {
+    "adult": false,
+    "description": "Fear of kissing.",
+    "name": "Philemaphobia or Philematophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 351,
+    "source_page": 894
+  },
+  "philophobia": {
+    "adult": false,
+    "description": "Fear of falling or being in love.",
+    "name": "Philophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 352,
+    "source_page": 894
+  },
+  "philosophobia": {
+    "adult": false,
+    "description": "Fear of philosophy.",
+    "name": "Philosophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 353,
+    "source_page": 894
+  },
+  "phobophobia": {
+    "adult": false,
+    "description": "Fear of phobias.",
+    "name": "Phobophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 354,
+    "source_page": 894
+  },
+  "phonophobia": {
+    "adult": false,
+    "description": "Fear of noises, voices, or one’s own voice.",
+    "name": "Phonophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 357,
+    "source_page": 894
+  },
+  "photoaugliaphobia": {
+    "adult": false,
+    "description": "Fear of glaring lights.",
+    "name": "Photoaugliaphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 355,
+    "source_page": 894
+  },
+  "photophobia": {
+    "adult": false,
+    "description": "Fear of light.",
+    "name": "Photophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 356,
+    "source_page": 894
+  },
+  "phronemophobia": {
+    "adult": false,
+    "description": "Fear of thinking.",
+    "name": "Phronemophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 358,
+    "source_page": 894
+  },
+  "phthiriophobia": {
+    "adult": false,
+    "description": "Fear of lice.",
+    "name": "Phthiriophobia or Pediculophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 359,
+    "source_page": 894
+  },
+  "phthisiophobia": {
+    "adult": false,
+    "description": "Fear of tuberculosis.",
+    "name": "Phthisiophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 360,
+    "source_page": 894
+  },
+  "plutophobia": {
+    "adult": false,
+    "description": "Fear of wealth.",
+    "name": "Plutophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 361,
+    "source_page": 894
+  },
+  "pluviophobia": {
+    "adult": false,
+    "description": "Fear of rain or of being rained on.",
+    "name": "Pluviophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 362,
+    "source_page": 894
+  },
+  "pneumatiphobia": {
+    "adult": false,
+    "description": "Fear of spirits.",
+    "name": "Pneumatiphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 363,
+    "source_page": 894
+  },
+  "pnigophobia": {
+    "adult": false,
+    "description": "Fear of choking or being smothered.",
+    "name": "Pnigophobia or Pnigerophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 364,
+    "source_page": 894
+  },
+  "pocrescophobia": {
+    "adult": false,
+    "description": "Fear of gaining weight.",
+    "name": "Pocrescophobia or Obesophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 365,
+    "source_page": 894
+  },
+  "pogonophobia": {
+    "adult": false,
+    "description": "Fear of beards.",
+    "name": "Pogonophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 366,
+    "source_page": 894
+  },
+  "poinephobia": {
+    "adult": false,
+    "description": "Fear of punishment.",
+    "name": "Poinephobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 369,
+    "source_page": 894
+  },
+  "politicophobia": {
+    "adult": false,
+    "description": "Fear or abnormal dislike of politicians.",
+    "name": "Politicophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 367,
+    "source_page": 894
+  },
+  "polyphobia": {
+    "adult": false,
+    "description": "Fear of many things. Character has 2d20 random phobias.",
+    "name": "Polyphobia",
+    "out_of_scope": false,
+    "polyphobia": true,
+    "roll": 368,
+    "source_page": 894
+  },
+  "ponophobia": {
+    "adult": false,
+    "description": "Fear of overworking or of pain.",
+    "name": "Ponophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 370,
+    "source_page": 894
+  },
+  "porphyrophobia": {
+    "adult": false,
+    "description": "Fear of the color purple.",
+    "name": "Porphyrophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 371,
+    "source_page": 894
+  },
+  "potamophobia": {
+    "adult": false,
+    "description": "Fear of rivers or running water.",
+    "name": "Potamophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 372,
+    "source_page": 894
+  },
+  "potophobia": {
+    "adult": false,
+    "description": "Fear of alcohol.",
+    "name": "Potophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 373,
+    "source_page": 894
+  },
+  "proctophobia": {
+    "adult": false,
+    "description": "Fear of rectum.",
+    "name": "Proctophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 374,
+    "source_page": 894
+  },
+  "prosophobia": {
+    "adult": false,
+    "description": "Fear of progress.",
+    "name": "Prosophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 375,
+    "source_page": 894
+  },
+  "psellismophobia": {
+    "adult": false,
+    "description": "Fear of stuttering.",
+    "name": "Psellismophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 376,
+    "source_page": 894
+  },
+  "psychophobia": {
+    "adult": false,
+    "description": "Fear of minds.",
+    "name": "Psychophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 377,
+    "source_page": 894
+  },
+  "psychrophobia": {
+    "adult": false,
+    "description": "Fear of cold.",
+    "name": "Psychrophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 378,
+    "source_page": 894
+  },
+  "pteromerhanophobia": {
+    "adult": false,
+    "description": "Fear of flying.",
+    "name": "Pteromerhanophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 379,
+    "source_page": 894
+  },
+  "pteronophobia": {
+    "adult": false,
+    "description": "Fear of being tickled by feathers.",
+    "name": "Pteronophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 380,
+    "source_page": 894
+  },
+  "pupaphobia": {
+    "adult": false,
+    "description": "fear of puppets",
+    "name": "Pupaphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 381,
+    "source_page": 894
+  },
+  "pyrexiophobia": {
+    "adult": false,
+    "description": "Fear of fever.",
+    "name": "Pyrexiophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 382,
+    "source_page": 894
+  },
+  "pyrophobia": {
+    "adult": false,
+    "description": "Fear of fire.",
+    "name": "Pyrophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 383,
+    "source_page": 894
+  },
+  "ranidaphobia": {
+    "adult": false,
+    "description": "Fear of frogs.",
+    "name": "Ranidaphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 384,
+    "source_page": 894
+  },
+  "rectophobia": {
+    "adult": false,
+    "description": "Fear of rectums or rectal diseases.",
+    "name": "Rectophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 385,
+    "source_page": 895
+  },
+  "rhabdophobia": {
+    "adult": false,
+    "description": "Fear of being severely punished or beaten by a rod, severely criticized, or fear of magic wands.",
+    "name": "Rhabdophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 386,
+    "source_page": 895
+  },
+  "rhypophobia": {
+    "adult": false,
+    "description": "Fear of defecation.",
+    "name": "Rhypophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 387,
+    "source_page": 895
+  },
+  "rhytiphobia": {
+    "adult": false,
+    "description": "Fear of getting wrinkles.",
+    "name": "Rhytiphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 388,
+    "source_page": 895
+  },
+  "rupophobia": {
+    "adult": false,
+    "description": "Fear of dirt.",
+    "name": "Rupophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 389,
+    "source_page": 895
+  },
+  "sarmassophobia": {
+    "adult": true,
+    "description": "Fear of love-play.",
+    "name": "Sarmassophobia or Malaxophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 390,
+    "source_page": 895
+  },
+  "scabiophobia": {
+    "adult": false,
+    "description": "Fear of scabies.",
+    "name": "Scabiophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 391,
+    "source_page": 895
+  },
+  "scatophobia": {
+    "adult": false,
+    "description": "Fear of fecal matter.",
+    "name": "Scatophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 392,
+    "source_page": 895
+  },
+  "scelerophibia": {
+    "adult": false,
+    "description": "Fear of bad characters, burglars.",
+    "name": "Scelerophibia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 393,
+    "source_page": 895
+  },
+  "sciophobia": {
+    "adult": false,
+    "description": "Fear of shadows.",
+    "name": "Sciophobia or Sciaphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 394,
+    "source_page": 895
+  },
+  "scoleciphobia": {
+    "adult": false,
+    "description": "Fear of worms.",
+    "name": "Scoleciphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 395,
+    "source_page": 895
+  },
+  "scolionophobia": {
+    "adult": false,
+    "description": "Fear of school.",
+    "name": "Scolionophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 396,
+    "source_page": 895
+  },
+  "scopophobia": {
+    "adult": false,
+    "description": "Fear of being seen or stared at.",
+    "name": "Scopophobia or Scoptophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 397,
+    "source_page": 895
+  },
+  "scotomaphobia": {
+    "adult": false,
+    "description": "Fear of blindness in visual field.",
+    "name": "Scotomaphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 398,
+    "source_page": 895
+  },
+  "scotophobia": {
+    "adult": false,
+    "description": "Fear of darkness.",
+    "name": "Scotophobia or Achluophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 399,
+    "source_page": 895
+  },
+  "scriptophobia": {
+    "adult": false,
+    "description": "Fear of writing in public.",
+    "name": "Scriptophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 400,
+    "source_page": 895
+  },
+  "selachophobia": {
+    "adult": false,
+    "description": "Fear of sharks.",
+    "name": "Selachophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 401,
+    "source_page": 895
+  },
+  "selaphobia": {
+    "adult": false,
+    "description": "Fear of light flashes.",
+    "name": "Selaphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 402,
+    "source_page": 895
+  },
+  "selenophobia": {
+    "adult": false,
+    "description": "Fear of the moon.",
+    "name": "Selenophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 403,
+    "source_page": 895
+  },
+  "seplophobia": {
+    "adult": false,
+    "description": "Fear of decaying matter.",
+    "name": "Seplophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 404,
+    "source_page": 895
+  },
+  "sesquipedalophobia": {
+    "adult": false,
+    "description": "Fear of long words.",
+    "name": "Sesquipedalophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 405,
+    "source_page": 895
+  },
+  "sexophobia": {
+    "adult": true,
+    "description": "Fear of the opposite sex.",
+    "name": "Sexophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 406,
+    "source_page": 895
+  },
+  "siderophobia": {
+    "adult": false,
+    "description": "Fear of stars.",
+    "name": "Siderophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 407,
+    "source_page": 895
+  },
+  "sinistrophobia": {
+    "adult": false,
+    "description": "Fear of things to the left, left-handed.",
+    "name": "Sinistrophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 408,
+    "source_page": 895
+  },
+  "sitophobia": {
+    "adult": false,
+    "description": "Fear of food or eating.",
+    "name": "Sitophobia, Sitiophobia, or Cibophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 409,
+    "source_page": 895
+  },
+  "snakephobia": {
+    "adult": false,
+    "description": "Fear of snakes.",
+    "name": "Snakephobia or Ophidophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 410,
+    "source_page": 895
+  },
+  "soceraphobia": {
+    "adult": false,
+    "description": "Fear of parents-in-law.",
+    "name": "Soceraphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 411,
+    "source_page": 895
+  },
+  "social_phobia": {
+    "adult": false,
+    "description": "Fear of being evaluated negatively in social situations.",
+    "name": "Social Phobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 412,
+    "source_page": 895
+  },
+  "sociophobia": {
+    "adult": false,
+    "description": "Fear of society or characters in general.",
+    "name": "Sociophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 413,
+    "source_page": 895
+  },
+  "somniphobia": {
+    "adult": false,
+    "description": "Fear of sleep.",
+    "name": "Somniphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 414,
+    "source_page": 895
+  },
+  "sophophobia": {
+    "adult": false,
+    "description": "Fear of learning.",
+    "name": "Sophophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 415,
+    "source_page": 895
+  },
+  "soteriophobia": {
+    "adult": false,
+    "description": "Fear of dependence on others.",
+    "name": "Soteriophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 416,
+    "source_page": 895
+  },
+  "spectrophobia": {
+    "adult": false,
+    "description": "Fear of specters or ghosts.",
+    "name": "Spectrophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 417,
+    "source_page": 895
+  },
+  "spermatophobia": {
+    "adult": true,
+    "description": "Fear of loads of splooge, commonly called cum.",
+    "name": "Spermatophobia or Spermophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 418,
+    "source_page": 895
+  },
+  "spheksophobia": {
+    "adult": false,
+    "description": "Fear of wasps.",
+    "name": "Spheksophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 419,
+    "source_page": 895
+  },
+  "stasibasiphobia": {
+    "adult": false,
+    "description": "Fear of standing or walking.",
+    "name": "Stasibasiphobia, Stasiphobia, or Ambulophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 420,
+    "source_page": 895
+  },
+  "staurophobia": {
+    "adult": false,
+    "description": "Fear of crosses.",
+    "name": "Staurophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 421,
+    "source_page": 895
+  },
+  "stenophobia": {
+    "adult": false,
+    "description": "Fear of narrow things or places.",
+    "name": "Stenophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 422,
+    "source_page": 895
+  },
+  "suriphobia": {
+    "adult": false,
+    "description": "Fear of mice.",
+    "name": "Suriphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 423,
+    "source_page": 895
+  },
+  "symbolophobia": {
+    "adult": false,
+    "description": "Fear of symbolism.",
+    "name": "Symbolophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 424,
+    "source_page": 895
+  },
+  "symmetrophobia": {
+    "adult": false,
+    "description": "Fear of symmetry.",
+    "name": "Symmetrophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 425,
+    "source_page": 895
+  },
+  "syngenesophobia": {
+    "adult": false,
+    "description": "Fear of relatives.",
+    "name": "Syngenesophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 426,
+    "source_page": 895
+  },
+  "tachophobia": {
+    "adult": false,
+    "description": "Fear of speed.",
+    "name": "Tachophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 427,
+    "source_page": 895
+  },
+  "taeniophobia": {
+    "adult": false,
+    "description": "Fear of tapeworms.",
+    "name": "Taeniophobia or Teniophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 428,
+    "source_page": 895
+  },
+  "taphephobia_taphophobia": {
+    "adult": false,
+    "description": "Fear of being buried alive.",
+    "name": "Taphephobia Taphophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 429,
+    "source_page": 895
+  },
+  "tapinophobia": {
+    "adult": false,
+    "description": "Fear of being contagious.",
+    "name": "Tapinophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 430,
+    "source_page": 895
+  },
+  "taurophobia": {
+    "adult": false,
+    "description": "Fear of bulls.",
+    "name": "Taurophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 431,
+    "source_page": 895
+  },
+  "teleophobia": {
+    "adult": false,
+    "description": "Fear of definite plans or religious ceremony.",
+    "name": "Teleophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 432,
+    "source_page": 895
+  },
+  "teratophobia": {
+    "adult": false,
+    "description": "Fear of bearing a deformed child, fear of monsters, or deformed characters.",
+    "name": "Teratophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 433,
+    "source_page": 895
+  },
+  "testophobia": {
+    "adult": false,
+    "description": "Fear of taking tests.",
+    "name": "Testophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 434,
+    "source_page": 895
+  },
+  "tetanophobia": {
+    "adult": false,
+    "description": "Fear of lockjaw, tetanus.",
+    "name": "Tetanophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 435,
+    "source_page": 896
+  },
+  "textophobia": {
+    "adult": false,
+    "description": "Fear of certain fabrics.",
+    "name": "Textophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 436,
+    "source_page": 896
+  },
+  "thaasophobia": {
+    "adult": false,
+    "description": "Fear of sitting.",
+    "name": "Thaasophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 437,
+    "source_page": 896
+  },
+  "thalassophobia": {
+    "adult": false,
+    "description": "Fear of the sea.",
+    "name": "Thalassophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 438,
+    "source_page": 896
+  },
+  "thanatophobia": {
+    "adult": false,
+    "description": "Fear of death or dying.",
+    "name": "Thanatophobia or Thantophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 439,
+    "source_page": 896
+  },
+  "theatrophobia": {
+    "adult": false,
+    "description": "Fear of theaters.",
+    "name": "Theatrophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 440,
+    "source_page": 896
+  },
+  "theologicophobia": {
+    "adult": false,
+    "description": "Fear of theology.",
+    "name": "Theologicophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 441,
+    "source_page": 896
+  },
+  "theophobia": {
+    "adult": false,
+    "description": "Fear of gods or religion.",
+    "name": "Theophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 442,
+    "source_page": 896
+  },
+  "thermophobia": {
+    "adult": false,
+    "description": "Fear of heat.",
+    "name": "Thermophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 443,
+    "source_page": 896
+  },
+  "tocophobia": {
+    "adult": false,
+    "description": "Fear of pregnancy or childbirth.",
+    "name": "Tocophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 444,
+    "source_page": 896
+  },
+  "tonitrophobia": {
+    "adult": false,
+    "description": "Fear of thunder.",
+    "name": "Tonitrophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 445,
+    "source_page": 896
+  },
+  "topophobia": {
+    "adult": false,
+    "description": "Fear of certain places or situations, such as stage-fright.",
+    "name": "Topophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 446,
+    "source_page": 896
+  },
+  "toxiphobia": {
+    "adult": false,
+    "description": "Fear of poison or of being poisoned accidentally.",
+    "name": "Toxiphobia, Toxophobia, or Toxicophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 447,
+    "source_page": 896
+  },
+  "traumatophobia": {
+    "adult": false,
+    "description": "Fear of injury.",
+    "name": "Traumatophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 448,
+    "source_page": 896
+  },
+  "tremophobia": {
+    "adult": false,
+    "description": "Fear of trembling.",
+    "name": "Tremophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 449,
+    "source_page": 896
+  },
+  "trichopathophobia": {
+    "adult": false,
+    "description": "Fear of hair.",
+    "name": "Trichopathophobia, Trichophobia, Hypertrichophobia, or Chaetophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 450,
+    "source_page": 896
+  },
+  "triskaidekaphobia": {
+    "adult": false,
+    "description": "Fear of the number 13.",
+    "name": "Triskaidekaphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 451,
+    "source_page": 896
+  },
+  "tropophobia": {
+    "adult": false,
+    "description": "Fear of moving or making changes.",
+    "name": "Tropophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 452,
+    "source_page": 896
+  },
+  "tuberculophobia": {
+    "adult": false,
+    "description": "Fear of tuberculosis.",
+    "name": "Tuberculophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 453,
+    "source_page": 896
+  },
+  "tyrannophobia": {
+    "adult": false,
+    "description": "Fear of tyrants.",
+    "name": "Tyrannophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 454,
+    "source_page": 896
+  },
+  "uranophobia": {
+    "adult": false,
+    "description": "Fear of paradise.",
+    "name": "Uranophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 455,
+    "source_page": 896
+  },
+  "urophobia": {
+    "adult": false,
+    "description": "Fear of urine or urinating.",
+    "name": "Urophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 456,
+    "source_page": 896
+  },
+  "venustraphobia": {
+    "adult": false,
+    "description": "Fear of beautiful women.",
+    "name": "Venustraphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 457,
+    "source_page": 896
+  },
+  "verbophobia": {
+    "adult": false,
+    "description": "Fear of words.",
+    "name": "Verbophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 458,
+    "source_page": 896
+  },
+  "vestiphobia": {
+    "adult": false,
+    "description": "Fear of clothing.",
+    "name": "Vestiphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 459,
+    "source_page": 896
+  },
+  "virginitiphobia": {
+    "adult": true,
+    "description": "Fear of rape.",
+    "name": "Virginitiphobia",
+    "out_of_scope": true,
+    "polyphobia": false,
+    "roll": 460,
+    "source_page": 896
+  },
+  "vitricophobia": {
+    "adult": false,
+    "description": "Fear of step-father.",
+    "name": "Vitricophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 461,
+    "source_page": 896
+  },
+  "wiccaphobia": {
+    "adult": false,
+    "description": "Fear of witches (female sorcerers) and witchcraft.",
+    "name": "Wiccaphobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 462,
+    "source_page": 896
+  },
+  "xanthophobia": {
+    "adult": false,
+    "description": "Fear of the color yellow or the word yellow.",
+    "name": "Xanthophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 463,
+    "source_page": 896
+  },
+  "xenoglossophobia": {
+    "adult": false,
+    "description": "Fear of foreign languages.",
+    "name": "Xenoglossophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 464,
+    "source_page": 896
+  },
+  "xenophobia": {
+    "adult": false,
+    "description": "Fear of strangers or foreigners.",
+    "name": "Xenophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 465,
+    "source_page": 896
+  },
+  "xerophobia": {
+    "adult": false,
+    "description": "Fear of dryness.",
+    "name": "Xerophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 466,
+    "source_page": 896
+  },
+  "xylophobia": {
+    "adult": false,
+    "description": "Fear of wooden objects or forests.",
+    "name": "Xylophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 467,
+    "source_page": 896
+  },
+  "zelophobia": {
+    "adult": false,
+    "description": "Fear of jealousy.",
+    "name": "Zelophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 468,
+    "source_page": 896
+  },
+  "zeusophobia": {
+    "adult": false,
+    "description": "Fear of a god or gods.",
+    "name": "Zeusophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 469,
+    "source_page": 896
+  },
+  "zoophobia": {
+    "adult": false,
+    "description": "Fear of animals.",
+    "name": "Zoophobia",
+    "out_of_scope": false,
+    "polyphobia": false,
+    "roll": 470,
+    "source_page": 896
+  }
+}

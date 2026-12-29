@@ -1,0 +1,1478 @@
+{
+  "acrobat": {
+    "adult": false,
+    "canonical_name": "Acrobat",
+    "daily_wages": null,
+    "guild_hint": "None",
+    "has_fixed_points": false,
+    "partial_skills": true,
+    "source_page": 207
+  },
+  "animal_conditioner": {
+    "adult": false,
+    "canonical_name": "Animal Conditioner",
+    "daily_wages": null,
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 207
+  },
+  "appraiser": {
+    "adult": false,
+    "canonical_name": "Appraiser",
+    "daily_wages": "12 s.p.",
+    "guild_hint": "Jewelers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 208
+  },
+  "armorer": {
+    "adult": false,
+    "canonical_name": "Armorer",
+    "daily_wages": "12 s.p.",
+    "guild_hint": "Jewelers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 208
+  },
+  "artist": {
+    "adult": false,
+    "canonical_name": "Artist",
+    "daily_wages": "4 s.p.",
+    "guild_hint": "Smiths’ Guild",
+    "has_fixed_points": false,
+    "partial_skills": false,
+    "source_page": 209
+  },
+  "assassin": {
+    "adult": false,
+    "canonical_name": "Assassin",
+    "daily_wages": null,
+    "guild_hint": "None",
+    "has_fixed_points": false,
+    "partial_skills": true,
+    "source_page": 211
+  },
+  "bailiff": {
+    "adult": false,
+    "canonical_name": "Bailiff",
+    "daily_wages": null,
+    "guild_hint": "Bakers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 212
+  },
+  "baker": {
+    "adult": false,
+    "canonical_name": "Baker",
+    "daily_wages": null,
+    "guild_hint": "Bakers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 212
+  },
+  "bandit": {
+    "adult": false,
+    "canonical_name": "Bandit",
+    "daily_wages": "8 s.p.",
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 213
+  },
+  "barber": {
+    "adult": false,
+    "canonical_name": "Barber",
+    "daily_wages": "8 s.p.",
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 213
+  },
+  "bard": {
+    "adult": false,
+    "canonical_name": "Bard",
+    "daily_wages": "5 s.p.",
+    "guild_hint": "Barbers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 214
+  },
+  "baron_baroness": {
+    "adult": false,
+    "canonical_name": "Baron/Baroness",
+    "daily_wages": "50 s.p.",
+    "guild_hint": "Musicians’ Guild",
+    "has_fixed_points": false,
+    "partial_skills": true,
+    "source_page": 215
+  },
+  "barrister": {
+    "adult": false,
+    "canonical_name": "Barrister",
+    "daily_wages": "50 s.p.",
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 216
+  },
+  "beadle": {
+    "adult": false,
+    "canonical_name": "Beadle",
+    "daily_wages": null,
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 217
+  },
+  "beggar": {
+    "adult": false,
+    "canonical_name": "Beggar",
+    "daily_wages": null,
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 217
+  },
+  "berserker": {
+    "adult": false,
+    "canonical_name": "Berserker",
+    "daily_wages": null,
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 217
+  },
+  "blacksmith": {
+    "adult": false,
+    "canonical_name": "Blacksmith",
+    "daily_wages": null,
+    "guild_hint": "Smiths’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 218
+  },
+  "bladesmith": {
+    "adult": false,
+    "canonical_name": "Bladesmith",
+    "daily_wages": null,
+    "guild_hint": "Smiths’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 219
+  },
+  "bookbinder": {
+    "adult": false,
+    "canonical_name": "Bookbinder",
+    "daily_wages": "8 s.p.",
+    "guild_hint": "Bookbinders’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 220
+  },
+  "bounty_hunter": {
+    "adult": false,
+    "canonical_name": "Bounty Hunter",
+    "daily_wages": "8 s.p.",
+    "guild_hint": "Bookbinders’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 220
+  },
+  "bowyer": {
+    "adult": false,
+    "canonical_name": "Bowyer",
+    "daily_wages": "7 s.p.",
+    "guild_hint": "Bowyers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 221
+  },
+  "brazier": {
+    "adult": false,
+    "canonical_name": "Brazier",
+    "daily_wages": "7 s.p.",
+    "guild_hint": "Bowyers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 221
+  },
+  "brewer": {
+    "adult": false,
+    "canonical_name": "Brewer",
+    "daily_wages": "6 s.p.",
+    "guild_hint": "Brewers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 222
+  },
+  "brickmaker": {
+    "adult": false,
+    "canonical_name": "Brickmaker",
+    "daily_wages": null,
+    "guild_hint": "Brickmakers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 223
+  },
+  "brotheler": {
+    "adult": true,
+    "canonical_name": "Brotheler",
+    "daily_wages": null,
+    "guild_hint": "Brickmakers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 223
+  },
+  "butcher": {
+    "adult": false,
+    "canonical_name": "Butcher",
+    "daily_wages": "9 s.p.",
+    "guild_hint": "Cabinetmakers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 225
+  },
+  "cabinetmaker": {
+    "adult": false,
+    "canonical_name": "Cabinetmaker",
+    "daily_wages": "9 s.p.",
+    "guild_hint": "Cabinetmakers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 225
+  },
+  "carpenter": {
+    "adult": false,
+    "canonical_name": "Carpenter",
+    "daily_wages": "7 s.p.",
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 226
+  },
+  "carter_teamster": {
+    "adult": false,
+    "canonical_name": "Carter/Teamster",
+    "daily_wages": "7 s.p.",
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 226
+  },
+  "cartwright": {
+    "adult": false,
+    "canonical_name": "Cartwright",
+    "daily_wages": "6 s.p.",
+    "guild_hint": "Cartwrights’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 227
+  },
+  "carver": {
+    "adult": false,
+    "canonical_name": "Carver",
+    "daily_wages": "6 s.p.",
+    "guild_hint": "Cartwrights’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 227
+  },
+  "chambermaid": {
+    "adult": false,
+    "canonical_name": "Chambermaid",
+    "daily_wages": "4 s.p.",
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 228
+  },
+  "chancellor": {
+    "adult": false,
+    "canonical_name": "Chancellor",
+    "daily_wages": null,
+    "guild_hint": "Chandlers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 229
+  },
+  "chandler": {
+    "adult": false,
+    "canonical_name": "Chandler",
+    "daily_wages": null,
+    "guild_hint": "Chandlers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 229
+  },
+  "charioteer": {
+    "adult": false,
+    "canonical_name": "Charioteer",
+    "daily_wages": "6 s.p.",
+    "guild_hint": "Cheesemakers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 230
+  },
+  "cheesemaker": {
+    "adult": false,
+    "canonical_name": "Cheesemaker",
+    "daily_wages": "6 s.p.",
+    "guild_hint": "Cheesemakers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 230
+  },
+  "chieftain": {
+    "adult": false,
+    "canonical_name": "Chieftain",
+    "daily_wages": null,
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 231
+  },
+  "claspmaker": {
+    "adult": false,
+    "canonical_name": "Claspmaker",
+    "daily_wages": null,
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 231
+  },
+  "clerk": {
+    "adult": false,
+    "canonical_name": "Clerk",
+    "daily_wages": "25 s.p.",
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 233
+  },
+  "clockmaker": {
+    "adult": false,
+    "canonical_name": "Clockmaker",
+    "daily_wages": "25 s.p.",
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 233
+  },
+  "cobbler": {
+    "adult": false,
+    "canonical_name": "Cobbler",
+    "daily_wages": null,
+    "guild_hint": "Smiths’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 234
+  },
+  "collier": {
+    "adult": false,
+    "canonical_name": "Collier",
+    "daily_wages": null,
+    "guild_hint": "Colliers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 235
+  },
+  "cook": {
+    "adult": false,
+    "canonical_name": "Cook",
+    "daily_wages": null,
+    "guild_hint": "Colliers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 235
+  },
+  "cooper": {
+    "adult": false,
+    "canonical_name": "Cooper",
+    "daily_wages": "8 s.p.",
+    "guild_hint": "Coopers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 236
+  },
+  "coppersmith": {
+    "adult": false,
+    "canonical_name": "Coppersmith",
+    "daily_wages": "8 s.p.",
+    "guild_hint": "Coopers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 236
+  },
+  "courtesan": {
+    "adult": true,
+    "canonical_name": "Courtesan",
+    "daily_wages": "100 s.p.",
+    "guild_hint": "None",
+    "has_fixed_points": false,
+    "partial_skills": true,
+    "source_page": 237
+  },
+  "cowherd": {
+    "adult": false,
+    "canonical_name": "Cowherd",
+    "daily_wages": "100 s.p.",
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 237
+  },
+  "cupbearer": {
+    "adult": false,
+    "canonical_name": "Cupbearer",
+    "daily_wages": "100 s.p.",
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 237
+  },
+  "cutler": {
+    "adult": false,
+    "canonical_name": "Cutler",
+    "daily_wages": "7 s.p.",
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 238
+  },
+  "dairymaid": {
+    "adult": false,
+    "canonical_name": "Dairymaid",
+    "daily_wages": "7 s.p.",
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 238
+  },
+  "dancer": {
+    "adult": false,
+    "canonical_name": "Dancer",
+    "daily_wages": "5 s.p.",
+    "guild_hint": "Dancers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 239
+  },
+  "delouser": {
+    "adult": false,
+    "canonical_name": "Delouser",
+    "daily_wages": "5 s.p.",
+    "guild_hint": "Dancers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 239
+  },
+  "dicemaker": {
+    "adult": false,
+    "canonical_name": "Dicemaker",
+    "daily_wages": "6 s.p.",
+    "guild_hint": "Dicemakers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 240
+  },
+  "dockwalloper": {
+    "adult": false,
+    "canonical_name": "Dockwalloper",
+    "daily_wages": "5 s.p.",
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 241
+  },
+  "doctor": {
+    "adult": false,
+    "canonical_name": "Doctor",
+    "daily_wages": "5 s.p.",
+    "guild_hint": "None",
+    "has_fixed_points": false,
+    "partial_skills": true,
+    "source_page": 241
+  },
+  "draper": {
+    "adult": false,
+    "canonical_name": "Draper",
+    "daily_wages": null,
+    "guild_hint": "Drapers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 242
+  },
+  "druid": {
+    "adult": false,
+    "canonical_name": "Druid",
+    "daily_wages": null,
+    "guild_hint": null,
+    "has_fixed_points": false,
+    "partial_skills": true,
+    "source_page": 245
+  },
+  "duke_duchess": {
+    "adult": false,
+    "canonical_name": "Duke/Duchess",
+    "daily_wages": "100 s.p.",
+    "guild_hint": "None",
+    "has_fixed_points": false,
+    "partial_skills": true,
+    "source_page": 246
+  },
+  "dyer": {
+    "adult": false,
+    "canonical_name": "Dyer",
+    "daily_wages": null,
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 247
+  },
+  "enameler": {
+    "adult": false,
+    "canonical_name": "Enameler",
+    "daily_wages": null,
+    "guild_hint": "Enamelers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 248
+  },
+  "engineer": {
+    "adult": false,
+    "canonical_name": "Engineer",
+    "daily_wages": null,
+    "guild_hint": "Enamelers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 248
+  },
+  "engraver": {
+    "adult": false,
+    "canonical_name": "Engraver",
+    "daily_wages": null,
+    "guild_hint": "Engravers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 249
+  },
+  "farmer": {
+    "adult": false,
+    "canonical_name": "Farmer",
+    "daily_wages": null,
+    "guild_hint": "Engravers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 249
+  },
+  "fisherman": {
+    "adult": false,
+    "canonical_name": "Fisherman",
+    "daily_wages": "6 s.p.",
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 250
+  },
+  "fishmonger": {
+    "adult": false,
+    "canonical_name": "Fishmonger",
+    "daily_wages": null,
+    "guild_hint": "Fishmongers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 251
+  },
+  "fletcher": {
+    "adult": false,
+    "canonical_name": "Fletcher",
+    "daily_wages": null,
+    "guild_hint": "Fishmongers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 251
+  },
+  "forester": {
+    "adult": false,
+    "canonical_name": "Forester",
+    "daily_wages": "5 s.p.",
+    "guild_hint": "Fullers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 252
+  },
+  "fuller": {
+    "adult": false,
+    "canonical_name": "Fuller",
+    "daily_wages": null,
+    "guild_hint": "Smiths’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 219
+  },
+  "furrier": {
+    "adult": false,
+    "canonical_name": "Furrier",
+    "daily_wages": "8 s.p.",
+    "guild_hint": "Furriers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 253
+  },
+  "gardener": {
+    "adult": false,
+    "canonical_name": "Gardener",
+    "daily_wages": "8 s.p.",
+    "guild_hint": "Furriers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 253
+  },
+  "gemcutter": {
+    "adult": false,
+    "canonical_name": "Gemcutter",
+    "daily_wages": "50 s.p.",
+    "guild_hint": "Gilders’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 254
+  },
+  "gilder": {
+    "adult": false,
+    "canonical_name": "Gilder",
+    "daily_wages": "50 s.p.",
+    "guild_hint": "Gilders’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 254
+  },
+  "girdler": {
+    "adult": false,
+    "canonical_name": "Girdler",
+    "daily_wages": null,
+    "guild_hint": "Girdlers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 255
+  },
+  "gladiator": {
+    "adult": false,
+    "canonical_name": "Gladiator",
+    "daily_wages": null,
+    "guild_hint": "Girdlers’ Guild",
+    "has_fixed_points": false,
+    "partial_skills": true,
+    "source_page": 255
+  },
+  "glassblower": {
+    "adult": false,
+    "canonical_name": "Glassblower",
+    "daily_wages": "14 s.p.",
+    "guild_hint": "Glassblowers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 257
+  },
+  "glover": {
+    "adult": false,
+    "canonical_name": "Glover",
+    "daily_wages": "14 s.p.",
+    "guild_hint": "Glassblowers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 257
+  },
+  "goldsmith": {
+    "adult": false,
+    "canonical_name": "Goldsmith",
+    "daily_wages": "5 s.p.",
+    "guild_hint": "Smiths’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 258
+  },
+  "grocer": {
+    "adult": false,
+    "canonical_name": "Grocer",
+    "daily_wages": "5 s.p.",
+    "guild_hint": "Smiths’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 258
+  },
+  "groom": {
+    "adult": false,
+    "canonical_name": "Groom",
+    "daily_wages": "6 s.p.",
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 259
+  },
+  "hatter": {
+    "adult": false,
+    "canonical_name": "Hatter",
+    "daily_wages": "6 s.p.",
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 259
+  },
+  "healer": {
+    "adult": false,
+    "canonical_name": "Healer",
+    "daily_wages": "6 s.p.",
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 260
+  },
+  "herbalist": {
+    "adult": false,
+    "canonical_name": "Herbalist",
+    "daily_wages": "6 s.p.",
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 260
+  },
+  "hewer": {
+    "adult": false,
+    "canonical_name": "Hewer",
+    "daily_wages": null,
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 261
+  },
+  "hierophant": {
+    "adult": false,
+    "canonical_name": "Hierophant",
+    "daily_wages": null,
+    "guild_hint": "Chandlers’ Guild",
+    "has_fixed_points": false,
+    "partial_skills": false,
+    "source_page": 229
+  },
+  "hunter": {
+    "adult": false,
+    "canonical_name": "Hunter",
+    "daily_wages": "8 s.p.",
+    "guild_hint": "Bookbinders’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 220
+  },
+  "inkmaker": {
+    "adult": false,
+    "canonical_name": "Inkmaker",
+    "daily_wages": "6 s.p.",
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 263
+  },
+  "innkeeper_hosteler": {
+    "adult": false,
+    "canonical_name": "Innkeeper/Hosteler",
+    "daily_wages": "20 s.p.",
+    "guild_hint": "Innkeepers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 264
+  },
+  "interpreter": {
+    "adult": false,
+    "canonical_name": "Interpreter",
+    "daily_wages": "20 s.p.",
+    "guild_hint": "Innkeepers’ Guild",
+    "has_fixed_points": false,
+    "partial_skills": true,
+    "source_page": 264
+  },
+  "ironmonger": {
+    "adult": false,
+    "canonical_name": "Ironmonger",
+    "daily_wages": "25 s.p.",
+    "guild_hint": "Ironmongers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 265
+  },
+  "jeweler": {
+    "adult": false,
+    "canonical_name": "Jeweler",
+    "daily_wages": "25 s.p.",
+    "guild_hint": "Ironmongers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 265
+  },
+  "juggler": {
+    "adult": false,
+    "canonical_name": "Juggler",
+    "daily_wages": null,
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 266
+  },
+  "king_queen": {
+    "adult": false,
+    "canonical_name": "King/Queen",
+    "daily_wages": null,
+    "guild_hint": "None",
+    "has_fixed_points": false,
+    "partial_skills": true,
+    "source_page": 266
+  },
+  "knacker": {
+    "adult": false,
+    "canonical_name": "Knacker",
+    "daily_wages": "18 s.p.",
+    "guild_hint": "Knackers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 267
+  },
+  "knight": {
+    "adult": false,
+    "canonical_name": "Knight",
+    "daily_wages": null,
+    "guild_hint": "None",
+    "has_fixed_points": false,
+    "partial_skills": true,
+    "source_page": 266
+  },
+  "laborer": {
+    "adult": false,
+    "canonical_name": "Laborer",
+    "daily_wages": "4 s.p.",
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 269
+  },
+  "lacemaker": {
+    "adult": false,
+    "canonical_name": "Lacemaker",
+    "daily_wages": "4 s.p.",
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 269
+  },
+  "laundress": {
+    "adult": false,
+    "canonical_name": "Laundress",
+    "daily_wages": "4 s.p.",
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 269
+  },
+  "linkboy": {
+    "adult": false,
+    "canonical_name": "Linkboy",
+    "daily_wages": "16 s.p.",
+    "guild_hint": "Smiths’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 270
+  },
+  "locksmith": {
+    "adult": false,
+    "canonical_name": "Locksmith",
+    "daily_wages": "16 s.p.",
+    "guild_hint": "Smiths’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 270
+  },
+  "lord_lady": {
+    "adult": false,
+    "canonical_name": "Lord/Lady",
+    "daily_wages": null,
+    "guild_hint": "None",
+    "has_fixed_points": false,
+    "partial_skills": true,
+    "source_page": 271
+  },
+  "mage": {
+    "adult": false,
+    "canonical_name": "Mage",
+    "daily_wages": null,
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 274
+  },
+  "marbler": {
+    "adult": false,
+    "canonical_name": "Marbler",
+    "daily_wages": "18 s.p.",
+    "guild_hint": "Masons’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 275
+  },
+  "mason": {
+    "adult": false,
+    "canonical_name": "Mason",
+    "daily_wages": "18 s.p.",
+    "guild_hint": "Masons’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 275
+  },
+  "mercenary": {
+    "adult": false,
+    "canonical_name": "Mercenary",
+    "daily_wages": null,
+    "guild_hint": "None",
+    "has_fixed_points": false,
+    "partial_skills": true,
+    "source_page": 276
+  },
+  "messenger": {
+    "adult": false,
+    "canonical_name": "Messenger",
+    "daily_wages": null,
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 276
+  },
+  "militiaman": {
+    "adult": false,
+    "canonical_name": "Militiaman",
+    "daily_wages": null,
+    "guild_hint": "None",
+    "has_fixed_points": false,
+    "partial_skills": true,
+    "source_page": 277
+  },
+  "miller": {
+    "adult": false,
+    "canonical_name": "Miller",
+    "daily_wages": null,
+    "guild_hint": "Millers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 278
+  },
+  "miner": {
+    "adult": false,
+    "canonical_name": "Miner",
+    "daily_wages": null,
+    "guild_hint": "Millers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 278
+  },
+  "minter": {
+    "adult": false,
+    "canonical_name": "Minter",
+    "daily_wages": "7 s.p.",
+    "guild_hint": "Miners’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 279
+  },
+  "money_lender": {
+    "adult": false,
+    "canonical_name": "Money-Lender",
+    "daily_wages": null,
+    "guild_hint": "Minters’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 280
+  },
+  "mountaineer": {
+    "adult": false,
+    "canonical_name": "Mountaineer",
+    "daily_wages": "4 s.p.",
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 281
+  },
+  "musician_minstrel": {
+    "adult": false,
+    "canonical_name": "Musician/Minstrel",
+    "daily_wages": "4 s.p.",
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 281
+  },
+  "navigator": {
+    "adult": false,
+    "canonical_name": "Navigator",
+    "daily_wages": null,
+    "guild_hint": "Musicians’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 282
+  },
+  "papermaker": {
+    "adult": false,
+    "canonical_name": "Papermaker",
+    "daily_wages": "6 s.p.",
+    "guild_hint": "Pawnshopmans’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 283
+  },
+  "pawnshopman": {
+    "adult": false,
+    "canonical_name": "Pawnshopman",
+    "daily_wages": "6 s.p.",
+    "guild_hint": "Pawnshopmans’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 283
+  },
+  "perfumer": {
+    "adult": false,
+    "canonical_name": "Perfumer",
+    "daily_wages": "16 s.p.",
+    "guild_hint": "Smiths’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 284
+  },
+  "pewterer": {
+    "adult": false,
+    "canonical_name": "Pewterer",
+    "daily_wages": "16 s.p.",
+    "guild_hint": "Smiths’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 284
+  },
+  "pick_pocket_cutpurse": {
+    "adult": false,
+    "canonical_name": "Pick Pocket/Cutpurse",
+    "daily_wages": "6 s.p.",
+    "guild_hint": "Potters’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 285
+  },
+  "potter": {
+    "adult": false,
+    "canonical_name": "Potter",
+    "daily_wages": "6 s.p.",
+    "guild_hint": "Potters’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 285
+  },
+  "poulterer": {
+    "adult": false,
+    "canonical_name": "Poulterer",
+    "daily_wages": "6 s.p.",
+    "guild_hint": "Poulterers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 286
+  },
+  "prince_princess": {
+    "adult": false,
+    "canonical_name": "Prince/Princess",
+    "daily_wages": "6 s.p.",
+    "guild_hint": "Poulterers’ Guild",
+    "has_fixed_points": false,
+    "partial_skills": true,
+    "source_page": 286
+  },
+  "public_executioner": {
+    "adult": false,
+    "canonical_name": "Public Executioner",
+    "daily_wages": null,
+    "guild_hint": "Pursemaker",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 287
+  },
+  "pursemaker": {
+    "adult": false,
+    "canonical_name": "Pursemaker",
+    "daily_wages": null,
+    "guild_hint": "Pursemaker",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 287
+  },
+  "ranger": {
+    "adult": false,
+    "canonical_name": "Ranger",
+    "daily_wages": null,
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 288
+  },
+  "reeve": {
+    "adult": false,
+    "canonical_name": "Reeve",
+    "daily_wages": null,
+    "guild_hint": "Bakers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 212
+  },
+  "ropemaker": {
+    "adult": false,
+    "canonical_name": "Ropemaker",
+    "daily_wages": "9 s.p.",
+    "guild_hint": "Ropemakers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 289
+  },
+  "ruffian": {
+    "adult": false,
+    "canonical_name": "Ruffian",
+    "daily_wages": null,
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 290
+  },
+  "saddler": {
+    "adult": false,
+    "canonical_name": "Saddler",
+    "daily_wages": "10 s.p.",
+    "guild_hint": "Saddlers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 291
+  },
+  "sage": {
+    "adult": false,
+    "canonical_name": "Sage",
+    "daily_wages": "10 s.p.",
+    "guild_hint": "Saddlers’ Guild",
+    "has_fixed_points": false,
+    "partial_skills": true,
+    "source_page": 291
+  },
+  "sailmaker": {
+    "adult": false,
+    "canonical_name": "Sailmaker",
+    "daily_wages": null,
+    "guild_hint": "Sailmakers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 292
+  },
+  "sailor": {
+    "adult": false,
+    "canonical_name": "Sailor",
+    "daily_wages": "10 s.p.",
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 293
+  },
+  "scholar": {
+    "adult": false,
+    "canonical_name": "Scholar",
+    "daily_wages": "10 s.p.",
+    "guild_hint": "None",
+    "has_fixed_points": false,
+    "partial_skills": false,
+    "source_page": 293
+  },
+  "schoolmaster": {
+    "adult": false,
+    "canonical_name": "Schoolmaster",
+    "daily_wages": "5 s.p.",
+    "guild_hint": "None",
+    "has_fixed_points": false,
+    "partial_skills": true,
+    "source_page": 294
+  },
+  "scribe": {
+    "adult": false,
+    "canonical_name": "Scribe",
+    "daily_wages": "5 s.p.",
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 294
+  },
+  "sheather": {
+    "adult": false,
+    "canonical_name": "Sheather",
+    "daily_wages": "21 s.p.",
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 295
+  },
+  "shepherd": {
+    "adult": false,
+    "canonical_name": "Shepherd",
+    "daily_wages": "32 s.p.",
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 296
+  },
+  "sheriff": {
+    "adult": false,
+    "canonical_name": "Sheriff",
+    "daily_wages": "32 s.p.",
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 296
+  },
+  "shipwright": {
+    "adult": false,
+    "canonical_name": "Shipwright",
+    "daily_wages": "32 s.p.",
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 296
+  },
+  "silversmith": {
+    "adult": false,
+    "canonical_name": "Silversmith",
+    "daily_wages": null,
+    "guild_hint": "Smiths’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 297
+  },
+  "skinner": {
+    "adult": false,
+    "canonical_name": "Skinner",
+    "daily_wages": null,
+    "guild_hint": "Smiths’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 297
+  },
+  "slave": {
+    "adult": false,
+    "canonical_name": "Slave",
+    "daily_wages": null,
+    "guild_hint": "Brickmakers’ Guild",
+    "has_fixed_points": false,
+    "partial_skills": false,
+    "source_page": 223
+  },
+  "slave_trader": {
+    "adult": false,
+    "canonical_name": "Slave-Trader",
+    "daily_wages": "6 s.p.",
+    "guild_hint": "Soapmakers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 299
+  },
+  "soapmaker": {
+    "adult": false,
+    "canonical_name": "Soapmaker",
+    "daily_wages": "6 s.p.",
+    "guild_hint": "Soapmakers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 299
+  },
+  "soldier": {
+    "adult": false,
+    "canonical_name": "Soldier",
+    "daily_wages": "10 s.p.",
+    "guild_hint": "None",
+    "has_fixed_points": false,
+    "partial_skills": true,
+    "source_page": 300
+  },
+  "sorcerer": {
+    "adult": false,
+    "canonical_name": "Sorcerer",
+    "daily_wages": null,
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 302
+  },
+  "spy": {
+    "adult": false,
+    "canonical_name": "Spy",
+    "daily_wages": "5 s.p.",
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 303
+  },
+  "squire": {
+    "adult": false,
+    "canonical_name": "Squire",
+    "daily_wages": null,
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 268
+  },
+  "stabler": {
+    "adult": false,
+    "canonical_name": "Stabler",
+    "daily_wages": null,
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 298
+  },
+  "swineherd": {
+    "adult": false,
+    "canonical_name": "Swineherd",
+    "daily_wages": null,
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 298
+  },
+  "tailor": {
+    "adult": false,
+    "canonical_name": "Tailor",
+    "daily_wages": "5 s.p.",
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 304
+  },
+  "tanner": {
+    "adult": false,
+    "canonical_name": "Tanner",
+    "daily_wages": null,
+    "guild_hint": "Girdlers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 255
+  },
+  "tavernkeeper": {
+    "adult": false,
+    "canonical_name": "Tavernkeeper",
+    "daily_wages": "8 s.p.",
+    "guild_hint": "Thatchers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 306
+  },
+  "thatcher": {
+    "adult": false,
+    "canonical_name": "Thatcher",
+    "daily_wages": "8 s.p.",
+    "guild_hint": "Thatchers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 306
+  },
+  "tilemaker": {
+    "adult": false,
+    "canonical_name": "Tilemaker",
+    "daily_wages": "8 s.p.",
+    "guild_hint": "Tilemakers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 307
+  },
+  "tinker": {
+    "adult": false,
+    "canonical_name": "Tinker",
+    "daily_wages": "8 s.p.",
+    "guild_hint": "Tilemakers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 307
+  },
+  "trapper": {
+    "adult": false,
+    "canonical_name": "Trapper",
+    "daily_wages": "9 s.p.",
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 308
+  },
+  "vintner": {
+    "adult": false,
+    "canonical_name": "Vintner",
+    "daily_wages": "9 s.p.",
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 308
+  },
+  "wainwright": {
+    "adult": false,
+    "canonical_name": "Wainwright",
+    "daily_wages": "11 s.p.",
+    "guild_hint": "Wainwrights’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 309
+  },
+  "weaponsmith": {
+    "adult": false,
+    "canonical_name": "Weaponsmith",
+    "daily_wages": "11 s.p.",
+    "guild_hint": "Wainwrights’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 309
+  },
+  "weaver_embroiderer": {
+    "adult": false,
+    "canonical_name": "Weaver/Embroiderer",
+    "daily_wages": null,
+    "guild_hint": "Drapers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 242
+  },
+  "wench": {
+    "adult": true,
+    "canonical_name": "Wench",
+    "daily_wages": null,
+    "guild_hint": "None",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 298
+  },
+  "wheelwright": {
+    "adult": false,
+    "canonical_name": "Wheelwright",
+    "daily_wages": "9 s.p.",
+    "guild_hint": "Wheelwrights’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 311
+  },
+  "whore": {
+    "adult": true,
+    "canonical_name": "Whore",
+    "daily_wages": null,
+    "guild_hint": "Brickmakers’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 223
+  },
+  "wine_crier": {
+    "adult": false,
+    "canonical_name": "Wine-Crier",
+    "daily_wages": null,
+    "guild_hint": "Brewers’ Guild or Vintners’ Guild",
+    "has_fixed_points": true,
+    "partial_skills": false,
+    "source_page": 313
+  }
+}

@@ -1,0 +1,2299 @@
+{
+  "acting_drama": {
+    "name": "Acting, Drama",
+    "abilities": [
+      "Intelligence",
+      "Charisma"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "agriculture": {
+    "name": "Agriculture",
+    "abilities": [
+      "Common Sense"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "aim": {
+    "name": "Aim",
+    "abilities": [
+      "Hand-Eye Coordination",
+      "Vision"
+    ],
+    "learning_curve": 13,
+    "prerequisite": null,
+    "source_page": 318,
+    "learning_practice_unit": "aim_combat",
+    "description_page": 323
+  },
+  "ambidexterity": {
+    "name": "Ambidexterity",
+    "abilities": [
+      "Hand-Eye Coordination"
+    ],
+    "learning_curve": 0,
+    "prerequisite": "Hand-Eye score of 145",
+    "source_page": 318,
+    "check": false,
+    "description_page": 323,
+    "requirements": [
+      {
+        "type": "ability_score",
+        "ability": "Hand-Eye Coordination",
+        "minimum": 145
+      },
+      {
+        "type": "creation_points",
+        "minimum": 5
+      }
+    ]
+  },
+  "anatomy": {
+    "name": "Anatomy",
+    "abilities": [
+      "Intelligence"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "animal_conditioning": {
+    "name": "Animal Conditioning",
+    "abilities": [
+      "Drive",
+      "Intuition"
+    ],
+    "learning_curve": 0,
+    "prerequisite": "Animal Handling + 5",
+    "source_page": 318,
+    "requirements": [
+      {
+        "type": "skill_modifier",
+        "skill_id": "animal_handling",
+        "minimum": 5
+      }
+    ]
+  },
+  "animal_handling": {
+    "name": "Animal Handling",
+    "abilities": [
+      "Intuition"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 324
+  },
+  "appraise": {
+    "name": "Appraise",
+    "abilities": [
+      "Analytic"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "architecture": {
+    "name": "Architecture",
+    "abilities": [
+      "Math",
+      "Spatial"
+    ],
+    "learning_curve": 21,
+    "prerequisite": null,
+    "source_page": 318,
+    "learning_curve_decrease": 2,
+    "learning_practice_unit": "study_month",
+    "description_page": 325
+  },
+  "armor_general_type": {
+    "name": "Armor, General Type",
+    "abilities": null,
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "armor_specific": {
+    "name": "Armor, Specific",
+    "abilities": null,
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "armorsmithing": {
+    "name": "Armorsmithing",
+    "abilities": [
+      "Spatial"
+    ],
+    "learning_curve": 17,
+    "prerequisite": "Blacksmithing + 8",
+    "source_page": 318,
+    "requirements": [
+      {
+        "type": "skill_modifier",
+        "skill_id": "blacksmithing",
+        "minimum": 8
+      }
+    ]
+  },
+  "balance": {
+    "name": "Balance",
+    "abilities": [
+      "Agility"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "basketweaving": {
+    "name": "Basketweaving",
+    "abilities": [
+      "Common Sense",
+      "Hand-Eye Coordination"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "blacksmithing": {
+    "name": "Blacksmithing",
+    "abilities": [
+      "Strength",
+      "Spatial"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "bladesmithing": {
+    "name": "Bladesmithing",
+    "abilities": null,
+    "learning_curve": null,
+    "prerequisite": null,
+    "source_page": 238
+  },
+  "blindfighting": {
+    "name": "Blindfighting",
+    "abilities": [
+      "Hand-Eye Coordination",
+      "Reaction Speed",
+      "Intuition"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "bookbinding": {
+    "name": "Bookbinding",
+    "abilities": [
+      "Common Sense"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "bowyer": {
+    "name": "Bowyer",
+    "abilities": [
+      "Spatial"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "brass_smithing": {
+    "name": "Brass-smithing",
+    "abilities": [
+      "Strength",
+      "Spatial"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "brawling": {
+    "name": "Brawling",
+    "abilities": [
+      "Agility"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "brewing": {
+    "name": "Brewing",
+    "abilities": [
+      "Common Sense"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "brickmaking": {
+    "name": "Brickmaking",
+    "abilities": [
+      "Common Sense"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "candlemaking": {
+    "name": "Candlemaking",
+    "abilities": [
+      "Common Sense"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "carpentry": {
+    "name": "Carpentry",
+    "abilities": [
+      "Spatial"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "cartography": {
+    "name": "Cartography",
+    "abilities": [
+      "Spatial"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "carving": {
+    "name": "Carving",
+    "abilities": null,
+    "learning_curve": null,
+    "prerequisite": null,
+    "source_page": 240
+  },
+  "catching": {
+    "name": "Catching",
+    "abilities": [
+      "Hand-Eye Coordination"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "charioteering": {
+    "name": "Charioteering",
+    "abilities": [
+      "Dexterity"
+    ],
+    "learning_curve": 0,
+    "prerequisite": "Riding +15",
+    "source_page": 318,
+    "requirements": [
+      {
+        "type": "skill_modifier",
+        "skill_id": "riding",
+        "minimum": 15
+      }
+    ]
+  },
+  "cheesemaking": {
+    "name": "Cheesemaking",
+    "abilities": [
+      "Common Sense"
+    ],
+    "learning_curve": null,
+    "prerequisite": null,
+    "source_page": 336
+  },
+  "chemistry": {
+    "name": "Chemistry",
+    "abilities": [
+      "Math",
+      "Analytic",
+      "Intuition"
+    ],
+    "learning_curve": 0,
+    "prerequisite": "see skill description",
+    "source_page": 318,
+    "requirements": [
+      {
+        "type": "skill_modifier",
+        "skill_id": "research_library",
+        "minimum": 10
+      },
+      {
+        "type": "skill_modifier",
+        "skill_id": "herbalism",
+        "minimum": 5
+      },
+      {
+        "type": "skill_modifier",
+        "skill_id": "toxicology",
+        "minimum": 5
+      },
+      {
+        "type": "skill_modifier",
+        "skill_id": "nature_plants",
+        "minimum": 5
+      },
+      {
+        "type": "skill_modifier",
+        "skill_id": "nature_minerals",
+        "minimum": 5
+      }
+    ],
+    "description_page": 335
+  },
+  "cleaning": {
+    "name": "Cleaning",
+    "abilities": [
+      "Common Sense"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "climb": {
+    "name": "Climb",
+    "abilities": [
+      "Physical Fitness",
+      "Agility"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "clockmaking": {
+    "name": "Clockmaking",
+    "abilities": [
+      "Spatial"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "cobbling": {
+    "name": "Cobbling",
+    "abilities": [
+      "Common Sense"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "comedy_buffoonery": {
+    "name": "Comedy, Buffoonery",
+    "abilities": [
+      "Charisma"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "comedy_physical": {
+    "name": "Comedy, Physical",
+    "abilities": [
+      "Charisma",
+      "Agility"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "comedy_pun": {
+    "name": "Comedy, Pun",
+    "abilities": [
+      "Charisma"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "constellations": {
+    "name": "Constellations",
+    "abilities": [
+      "Reflection",
+      "Spatial",
+      "Vision"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "contortion": {
+    "name": "Contortion",
+    "abilities": [
+      "Physical Fitness",
+      "Agility"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "cooking": {
+    "name": "Cooking",
+    "abilities": [
+      "Common Sense"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "coppersmithing": {
+    "name": "Coppersmithing",
+    "abilities": [
+      "Strength",
+      "Spatial"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "cosmetics": {
+    "name": "Cosmetics",
+    "abilities": [
+      "Spatial",
+      "Intuition"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "cosmos_general_planes": {
+    "name": "Cosmos, General Planes",
+    "abilities": [
+      "Intelligence"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318,
+    "practice_bonus": 2,
+    "learning_practice_unit": "formal_course",
+    "description_page": 341
+  },
+  "cosmos_specific_plane": {
+    "name": "Cosmos, Specific Plane",
+    "abilities": [
+      "Intelligence"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318,
+    "practice_bonus": 2,
+    "learning_practice_unit": "formal_course_plane",
+    "description_page": 341,
+    "practice_secondary_bonus": 2
+  },
+  "dance": {
+    "name": "Dance",
+    "abilities": [
+      "Kinetic",
+      "Agility"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "delousing": {
+    "name": "Delousing",
+    "abilities": [
+      "Hand-Eye Coordination"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "diagnosing": {
+    "name": "Diagnosing",
+    "abilities": [
+      "Intelligence",
+      "Wisdom"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "direction_sense": {
+    "name": "Direction Sense",
+    "abilities": [
+      "Intuition"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "disarm": {
+    "name": "Disarm",
+    "abilities": [
+      "Hand-Eye Coordination",
+      "Agility"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "disguise": {
+    "name": "Disguise",
+    "abilities": [
+      "Charisma",
+      "Common Sense"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "dismemberment": {
+    "name": "Dismemberment",
+    "abilities": null,
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 343,
+    "check": false,
+    "overview_page": 318
+  },
+  "divination_alectromancy": {
+    "name": "Divination, Alectromancy",
+    "abilities": [
+      "Intuition"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "divination_anthropomancy": {
+    "name": "Divination, Anthropomancy",
+    "abilities": [
+      "Intuition"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "divination_aspidomancy": {
+    "name": "Divination, Aspidomancy",
+    "abilities": [
+      "Intuition"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "divination_astrology": {
+    "name": "Divination, Astrology",
+    "abilities": [
+      "Intuition"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "divination_austromancy": {
+    "name": "Divination, Austromancy",
+    "abilities": [
+      "Intuition"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "divination_axinomancy": {
+    "name": "Divination, Axinomancy",
+    "abilities": [
+      "Intuition"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 318
+  },
+  "divination_belomancy": {
+    "name": "Divination, Belomancy",
+    "abilities": [
+      "Intuition"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "divination_ceraunoscopy": {
+    "name": "Divination, Ceraunoscopy",
+    "abilities": [
+      "Intuition"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "divination_chiromancy": {
+    "name": "Divination, Chiromancy",
+    "abilities": [
+      "Intuition"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "divination_cleromancy": {
+    "name": "Divination, Cleromancy",
+    "abilities": [
+      "Intuition"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "divination_crystalomancy": {
+    "name": "Divination, Crystalomancy",
+    "abilities": [
+      "Intuition"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "divination_dririmancy": {
+    "name": "Divination, Dririmancy",
+    "abilities": [
+      "Intuition"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "divination_gastromancy": {
+    "name": "Divination, Gastromancy",
+    "abilities": [
+      "Intuition"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "divination_gyromancy": {
+    "name": "Divination, Gyromancy",
+    "abilities": [
+      "Intuition"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "divination_hydromancy": {
+    "name": "Divination, Hydromancy",
+    "abilities": [
+      "Intuition"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "divination_libanomancy": {
+    "name": "Divination, Libanomancy",
+    "abilities": [
+      "Intuition"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "divination_lithomancy": {
+    "name": "Divination, Lithomancy",
+    "abilities": [
+      "Intuition"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "divination_lunomancy": {
+    "name": "Divination, Lunomancy",
+    "abilities": [
+      "Intuition"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "divination_necromancy": {
+    "name": "Divination, Necromancy",
+    "abilities": [
+      "Intuition"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "divination_numerology": {
+    "name": "Divination, Numerology",
+    "abilities": [
+      "Intuition"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "divination_omphalomancy": {
+    "name": "Divination, Omphalomancy",
+    "abilities": [
+      "Intuition"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "divination_oneiromancy": {
+    "name": "Divination, Oneiromancy",
+    "abilities": [
+      "Intuition"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "divination_onomancy": {
+    "name": "Divination, Onomancy",
+    "abilities": [
+      "Intuition"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "divination_oomancy": {
+    "name": "Divination, Oomancy",
+    "abilities": [
+      "Intuition"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "divination_ornithomancy": {
+    "name": "Divination, Ornithomancy",
+    "abilities": [
+      "Intuition"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "divination_pyromancy": {
+    "name": "Divination, Pyromancy",
+    "abilities": [
+      "Intuition"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "divination_scatomancy": {
+    "name": "Divination, Scatomancy",
+    "abilities": [
+      "Intuition"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "divination_sortilege": {
+    "name": "Divination, Sortilege",
+    "abilities": [
+      "Intuition"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "divination_stichomancy": {
+    "name": "Divination, Stichomancy",
+    "abilities": [
+      "Intuition"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "divination_urimancy": {
+    "name": "Divination, Urimancy",
+    "abilities": [
+      "Intuition"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "divination_xenomancy": {
+    "name": "Divination, Xenomancy",
+    "abilities": [
+      "Intuition"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "dying": {
+    "name": "Dying",
+    "abilities": [
+      "Hand-Eye Coordination"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "enameling": {
+    "name": "Enameling",
+    "abilities": [
+      "Hand-Eye Coordination"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "engraving": {
+    "name": "Engraving",
+    "abilities": [
+      "Hand-Eye Coordination"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "etiquette": {
+    "name": "Etiquette",
+    "abilities": [
+      "Intuition",
+      "Common Sense",
+      "Reflection"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "fishing": {
+    "name": "Fishing",
+    "abilities": [
+      "Common Sense"
+    ],
+    "learning_curve": 0,
+    "prerequisite": "Nature, Fish + 2",
+    "source_page": 319,
+    "requirements": [
+      {
+        "type": "skill_modifier",
+        "skill_id": "nature_fish",
+        "minimum": 2
+      }
+    ]
+  },
+  "fletching": {
+    "name": "Fletching",
+    "abilities": [
+      "Spatial"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "foresting": {
+    "name": "Foresting",
+    "abilities": [
+      "Common Sense"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "forgery": {
+    "name": "Forgery",
+    "abilities": [
+      "Hand-Eye Coordination",
+      "Language"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319,
+    "requirements": [
+      {
+        "type": "literacy"
+      }
+    ],
+    "description_page": 350
+  },
+  "gambling": {
+    "name": "Gambling",
+    "abilities": [
+      "Math",
+      "Common Sense"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "gemcutting": {
+    "name": "Gemcutting",
+    "abilities": [
+      "Spatial"
+    ],
+    "learning_curve": 14,
+    "prerequisite": null,
+    "source_page": 319,
+    "learning_curve_decrease": 2,
+    "learning_practice_unit": "gem_success",
+    "description_page": 351
+  },
+  "genealogy": {
+    "name": "Genealogy",
+    "abilities": [
+      "Common Sense"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "girdlemaking": {
+    "name": "Girdlemaking",
+    "abilities": [
+      "Common Sense"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "glassblowing": {
+    "name": "Glassblowing",
+    "abilities": [
+      "Spatial"
+    ],
+    "learning_curve": 14,
+    "prerequisite": null,
+    "source_page": 319,
+    "learning_curve_decrease": 2,
+    "learning_practice_unit": "glass_success",
+    "description_page": 352
+  },
+  "glovemaking": {
+    "name": "Glovemaking",
+    "abilities": [
+      "Spatial"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "goldsmithing": {
+    "name": "Goldsmithing",
+    "abilities": [
+      "Spatial"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "grooming": {
+    "name": "Grooming",
+    "abilities": [
+      "Common Sense"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "haggling": {
+    "name": "Haggling",
+    "abilities": [
+      "Rhetorical",
+      "Intuition"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "hairstyling": {
+    "name": "Hairstyling",
+    "abilities": [
+      "Hand-Eye Coordination",
+      "Spatial"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "hatmaking": {
+    "name": "Hatmaking",
+    "abilities": [
+      "Common Sense"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "heraldry": {
+    "name": "Heraldry",
+    "abilities": [
+      "Common Sense"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "herbalism": {
+    "name": "Herbalism",
+    "abilities": [
+      "Intelligence"
+    ],
+    "learning_curve": 0,
+    "prerequisite": "Nature, Plants + 5",
+    "source_page": 319,
+    "requirements": [
+      {
+        "type": "skill_modifier",
+        "skill_id": "nature_plants",
+        "minimum": 5
+      }
+    ]
+  },
+  "hewing": {
+    "name": "Hewing",
+    "abilities": [
+      "Strength"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "hide": {
+    "name": "Hide",
+    "abilities": [
+      "Agility",
+      "Common Sense"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "history_cultural": {
+    "name": "History, Cultural",
+    "abilities": [
+      "Intelligence"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319,
+    "practice_bonus": 2,
+    "learning_practice_unit": "formal_course",
+    "description_page": 356
+  },
+  "history_legendary": {
+    "name": "History, Legendary",
+    "abilities": [
+      "Intelligence"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319,
+    "practice_bonus": 2,
+    "learning_practice_unit": "formal_course",
+    "description_page": 356
+  },
+  "history_local": {
+    "name": "History, Local",
+    "abilities": [
+      "Intelligence"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319,
+    "practice_bonus": 2,
+    "learning_practice_unit": "formal_course",
+    "description_page": 356
+  },
+  "history_military": {
+    "name": "History, Military",
+    "abilities": [
+      "Intelligence"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319,
+    "practice_bonus": 2,
+    "learning_practice_unit": "formal_course",
+    "description_page": 356
+  },
+  "hunting": {
+    "name": "Hunting",
+    "abilities": [
+      "Hand-Eye Coordination",
+      "Vision"
+    ],
+    "learning_curve": 0,
+    "prerequisite": "Silence + 2",
+    "source_page": 319,
+    "requirements": [
+      {
+        "type": "skill_modifier",
+        "skill_id": "silence",
+        "minimum": 2
+      }
+    ]
+  },
+  "hurl": {
+    "name": "Hurl",
+    "abilities": [
+      "Hand-Eye Coordination",
+      "Vision"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 319
+  },
+  "impaling": {
+    "name": "Impaling",
+    "abilities": null,
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 357,
+    "check": false,
+    "overview_page": 320
+  },
+  "inkmaking": {
+    "name": "Inkmaking",
+    "abilities": [
+      "Common Sense"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 320
+  },
+  "intimidation": {
+    "name": "Intimidation",
+    "abilities": [
+      "Physique",
+      "Charisma"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 320
+  },
+  "juggling": {
+    "name": "Juggling",
+    "abilities": [
+      "Hand-Eye Coordination"
+    ],
+    "learning_curve": 13,
+    "prerequisite": null,
+    "source_page": 358,
+    "learning_curve_decrease": 2,
+    "learning_practice_unit": "juggling_month",
+    "description_page": 358
+  },
+  "jump": {
+    "name": "Jump",
+    "abilities": [
+      "Physical Fitness"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 320
+  },
+  "language_read_write": {
+    "name": "Language, Read/Write",
+    "abilities": [
+      "Language"
+    ],
+    "learning_curve": 24,
+    "prerequisite": null,
+    "source_page": 320,
+    "learning_curve_decrease": 6,
+    "learning_practice_unit": "language_year",
+    "description_page": 360
+  },
+  "language_speak": {
+    "name": "Language, Speak",
+    "abilities": [
+      "Language"
+    ],
+    "learning_curve": 21,
+    "prerequisite": null,
+    "source_page": 320,
+    "learning_curve_decrease": 5,
+    "learning_practice_unit": "language_year",
+    "description_page": 360
+  },
+  "law": {
+    "name": "Law",
+    "abilities": [
+      "Intelligence"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 320
+  },
+  "lock_picking": {
+    "name": "Lock-picking",
+    "abilities": [
+      "Hand-Eye Coordination"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 320
+  },
+  "locksmithing": {
+    "name": "Locksmithing",
+    "abilities": [
+      "Spatial"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 320
+  },
+  "logic": {
+    "name": "Logic",
+    "abilities": [
+      "Analytic"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 320
+  },
+  "mangling": {
+    "name": "Mangling",
+    "abilities": null,
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 361,
+    "check": false,
+    "overview_page": 320
+  },
+  "massage": {
+    "name": "Massage",
+    "abilities": [
+      "Kinetic",
+      "Hand-Eye Coordination"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 320
+  },
+  "math_algebra": {
+    "name": "Math, Algebra",
+    "abilities": [
+      "Math"
+    ],
+    "learning_curve": 0,
+    "prerequisite": "Math, Fundamental + 5",
+    "source_page": 320,
+    "requirements": [
+      {
+        "type": "skill_modifier",
+        "skill_id": "math_fundamental",
+        "minimum": 5
+      },
+      {
+        "type": "ability_score",
+        "ability": "Math",
+        "minimum": 91,
+        "table_limit": 300
+      }
+    ]
+  },
+  "math_fundamental": {
+    "name": "Math, Fundamental",
+    "abilities": [
+      "Math"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 320
+  },
+  "math_geometry": {
+    "name": "Math, Geometry",
+    "abilities": [
+      "Math"
+    ],
+    "learning_curve": 0,
+    "prerequisite": "Math, Algebra + 5",
+    "source_page": 320,
+    "requirements": [
+      {
+        "type": "skill_modifier",
+        "skill_id": "math_algebra",
+        "minimum": 5
+      },
+      {
+        "type": "ability_score",
+        "ability": "Math",
+        "minimum": 109,
+        "table_limit": 300
+      }
+    ]
+  },
+  "math_trigonometry": {
+    "name": "Math, Trigonometry",
+    "abilities": [
+      "Math"
+    ],
+    "learning_curve": 0,
+    "prerequisite": "Math, Geometry + 5",
+    "source_page": 320,
+    "requirements": [
+      {
+        "type": "skill_modifier",
+        "skill_id": "math_geometry",
+        "minimum": 5
+      },
+      {
+        "type": "ability_score",
+        "ability": "Math",
+        "minimum": 127,
+        "table_limit": 300
+      }
+    ]
+  },
+  "milking": {
+    "name": "Milking",
+    "abilities": [
+      "Hand-Eye Coordination",
+      "Common Sense"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 320
+  },
+  "milling": {
+    "name": "Milling",
+    "abilities": [
+      "Common Sense"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 320
+  },
+  "mining": {
+    "name": "Mining",
+    "abilities": [
+      "Common Sense"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 320
+  },
+  "minting": {
+    "name": "Minting",
+    "abilities": [
+      "Common Sense"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 320
+  },
+  "mountaineering": {
+    "name": "Mountaineering",
+    "abilities": [
+      "Physical Fitness",
+      "Strength",
+      "Agility"
+    ],
+    "learning_curve": 0,
+    "prerequisite": "Climb + 8",
+    "source_page": 320,
+    "requirements": [
+      {
+        "type": "skill_modifier",
+        "skill_id": "climb",
+        "minimum": 8
+      }
+    ]
+  },
+  "mounted_archery": {
+    "name": "Mounted Archery",
+    "abilities": [
+      "Hand-Eye Coordination",
+      "Agility",
+      "Vision"
+    ],
+    "learning_curve": 0,
+    "prerequisite": "Riding + 8",
+    "source_page": 320,
+    "requirements": [
+      {
+        "type": "skill_modifier",
+        "skill_id": "riding",
+        "minimum": 8
+      }
+    ],
+    "check": false,
+    "description_page": 363
+  },
+  "music_counterpoint": {
+    "name": "Music, Counterpoint",
+    "abilities": [
+      "Math",
+      "Analytic"
+    ],
+    "learning_curve": 0,
+    "prerequisite": "Music, Theory + 8",
+    "source_page": 320,
+    "requirements": [
+      {
+        "type": "skill_modifier",
+        "skill_id": "music_theory",
+        "minimum": 8
+      }
+    ]
+  },
+  "music_theory": {
+    "name": "Music, Theory",
+    "abilities": [
+      "Math"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 320
+  },
+  "musical_instrument": {
+    "name": "Musical Instrument",
+    "abilities": [
+      "Hand-Eye Coordination",
+      "Spatial"
+    ],
+    "learning_curve": 21,
+    "prerequisite": null,
+    "source_page": 320,
+    "learning_curve_decrease": 2,
+    "learning_practice_unit": "instrument_month",
+    "description_page": 365
+  },
+  "nature_animals": {
+    "name": "Nature, Animals",
+    "abilities": [
+      "Intelligence"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 320
+  },
+  "nature_beasts": {
+    "name": "Nature, Beasts",
+    "abilities": [
+      "Intelligence"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 320
+  },
+  "nature_birds": {
+    "name": "Nature, Birds",
+    "abilities": [
+      "Intelligence"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 320
+  },
+  "nature_fish": {
+    "name": "Nature, Fish",
+    "abilities": [
+      "Intelligence"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 320
+  },
+  "nature_geography": {
+    "name": "Nature, Geography",
+    "abilities": [
+      "Intelligence"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 320
+  },
+  "nature_humanoids": {
+    "name": "Nature, Humanoids",
+    "abilities": [
+      "Intelligence"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 320
+  },
+  "nature_minerals": {
+    "name": "Nature, Minerals",
+    "abilities": [
+      "Intelligence"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 320
+  },
+  "nature_mycology": {
+    "name": "Nature, Mycology",
+    "abilities": [
+      "Intelligence"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 320
+  },
+  "nature_plants": {
+    "name": "Nature, Plants",
+    "abilities": [
+      "Intelligence"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 320
+  },
+  "nature_trees": {
+    "name": "Nature, Trees",
+    "abilities": [
+      "Intelligence"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 320
+  },
+  "painting": {
+    "name": "Painting",
+    "abilities": [
+      "Hand-Eye Coordination",
+      "Spatial"
+    ],
+    "learning_curve": 13,
+    "prerequisite": null,
+    "source_page": 320,
+    "learning_curve_decrease": 1,
+    "learning_practice_unit": "painting",
+    "description_page": 368
+  },
+  "papermaking": {
+    "name": "Papermaking",
+    "abilities": [
+      "Spatial"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 320
+  },
+  "parry": {
+    "name": "Parry",
+    "abilities": [
+      "Hand-Eye Coordination",
+      "Agility"
+    ],
+    "learning_curve": 13,
+    "prerequisite": null,
+    "source_page": 320
+  },
+  "perfumemaking": {
+    "name": "Perfumemaking",
+    "abilities": [
+      "Common Sense"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 320
+  },
+  "persuasion": {
+    "name": "Persuasion",
+    "abilities": [
+      "Charisma"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 320
+  },
+  "pewtersmithing": {
+    "name": "Pewtersmithing",
+    "abilities": [
+      "Common Sense"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 320
+  },
+  "philosophy": {
+    "name": "Philosophy",
+    "abilities": [
+      "Intelligence"
+    ],
+    "learning_curve": 0,
+    "prerequisite": "Logic +2",
+    "source_page": 320,
+    "requirements": [
+      {
+        "type": "skill_modifier",
+        "skill_id": "logic",
+        "minimum": 2
+      }
+    ]
+  },
+  "pick_pocket": {
+    "name": "Pick Pocket",
+    "abilities": [
+      "Hand-Eye Coordination"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 320
+  },
+  "pottery": {
+    "name": "Pottery",
+    "abilities": [
+      "Common Sense"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 320
+  },
+  "pursemaking": {
+    "name": "Pursemaking",
+    "abilities": [
+      "Common Sense"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 320
+  },
+  "read_lips": {
+    "name": "Read Lips",
+    "abilities": [
+      "Intuition"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 320
+  },
+  "religion_cultural": {
+    "name": "Religion, Cultural",
+    "abilities": [
+      "Intelligence"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 320
+  },
+  "religion_specific": {
+    "name": "Religion, Specific",
+    "abilities": [
+      "Intelligence"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 320
+  },
+  "remember_detail": {
+    "name": "Remember Detail",
+    "abilities": [
+      "Reflection"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 320
+  },
+  "research_library": {
+    "name": "Research, Library",
+    "abilities": [
+      "Intelligence"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 320
+  },
+  "riding": {
+    "name": "Riding",
+    "abilities": [
+      "Agility"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 320
+  },
+  "ritual_complex": {
+    "name": "Ritual, Complex",
+    "abilities": [
+      "Hand-Eye Coordination",
+      "Intelligence"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 320
+  },
+  "rope_use": {
+    "name": "Rope Use",
+    "abilities": [
+      "Hand-Eye Coordination"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 321
+  },
+  "ropemaking": {
+    "name": "Ropemaking",
+    "abilities": [
+      "Common Sense"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 320
+  },
+  "saddlemaking": {
+    "name": "Saddlemaking",
+    "abilities": [
+      "Common Sense"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 321
+  },
+  "sailing": {
+    "name": "Sailing",
+    "abilities": [
+      "Intelligence",
+      "Vision"
+    ],
+    "learning_curve": 13,
+    "prerequisite": null,
+    "source_page": 321,
+    "learning_curve_decrease": 1,
+    "learning_practice_unit": "voyage",
+    "description_page": 372
+  },
+  "sailmaking": {
+    "name": "Sailmaking",
+    "abilities": [
+      "Spatial"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 321
+  },
+  "sculpture": {
+    "name": "Sculpture",
+    "abilities": [
+      "Hand-Eye Coordination",
+      "Intuition"
+    ],
+    "learning_curve": 13,
+    "prerequisite": null,
+    "source_page": 321,
+    "learning_curve_decrease": 1,
+    "learning_practice_unit": "sculpture",
+    "description_page": 373
+  },
+  "search": {
+    "name": "Search",
+    "abilities": [
+      "Intuition",
+      "Common Sense",
+      "Vision"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 321
+  },
+  "seduction": {
+    "name": "Seduction",
+    "abilities": [
+      "Bodily Attractiveness",
+      "Charisma"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 321
+  },
+  "sexual_adeptness": {
+    "name": "Sexual Adeptness",
+    "abilities": [
+      "Bodily Attractiveness",
+      "Facial",
+      "Kinetic"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 321
+  },
+  "sheathmaking": {
+    "name": "Sheathmaking",
+    "abilities": [
+      "Common Sense"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 321
+  },
+  "shipwright": {
+    "name": "Shipwright",
+    "abilities": [
+      "Spatial"
+    ],
+    "learning_curve": 14,
+    "prerequisite": null,
+    "source_page": 321,
+    "learning_curve_decrease": 3,
+    "learning_curve_decrease_secondary": 1,
+    "learning_practice_unit": "ship_built",
+    "description_page": 377
+  },
+  "sight": {
+    "name": "Sight",
+    "abilities": [
+      "Vision"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 321
+  },
+  "silence": {
+    "name": "Silence",
+    "abilities": [
+      "Agility",
+      "Common Sense"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 378,
+    "overview_page": 321
+  },
+  "silversmithing": {
+    "name": "Silversmithing",
+    "abilities": [
+      "Strength",
+      "Spatial"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 321
+  },
+  "skinning": {
+    "name": "Skinning",
+    "abilities": [
+      "Common Sense"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 321
+  },
+  "smell": {
+    "name": "Smell",
+    "abilities": null,
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 321
+  },
+  "soapmaking": {
+    "name": "Soapmaking",
+    "abilities": [
+      "Common Sense"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 321
+  },
+  "sound": {
+    "name": "Sound",
+    "abilities": null,
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 321
+  },
+  "spellcasting_combat": {
+    "name": "Spellcasting, Combat",
+    "abilities": [
+      "Drive"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 321
+  },
+  "spellcasting_familiarity": {
+    "name": "Spellcasting, Familiarity",
+    "abilities": [
+      "Intelligence"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 321,
+    "requirements": [
+      {
+        "type": "caster_occupation"
+      }
+    ]
+  },
+  "spellcasting_specific": {
+    "name": "Spellcasting, Specific",
+    "abilities": null,
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 321,
+    "check": false,
+    "description_page": 381,
+    "requirements": [
+      {
+        "type": "caster_occupation"
+      }
+    ]
+  },
+  "spitting": {
+    "name": "Spitting",
+    "abilities": [
+      "Enunciation"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 321
+  },
+  "sprint": {
+    "name": "Sprint",
+    "abilities": [
+      "Physical Fitness"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 321
+  },
+  "stonemasonry": {
+    "name": "Stonemasonry",
+    "abilities": [
+      "Strength",
+      "Spatial"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 321
+  },
+  "storytelling": {
+    "name": "Storytelling",
+    "abilities": [
+      "Charisma"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 321
+  },
+  "surgery": {
+    "name": "Surgery",
+    "abilities": [
+      "Hand-Eye Coordination",
+      "Intelligence"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 321
+  },
+  "swim": {
+    "name": "Swim",
+    "abilities": [
+      "Physical Fitness",
+      "Strength"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 321
+  },
+  "symbology": {
+    "name": "Symbology",
+    "abilities": [
+      "Intelligence"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 321
+  },
+  "tailoring": {
+    "name": "Tailoring",
+    "abilities": [
+      "Hand-Eye Coordination",
+      "Spatial"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 321
+  },
+  "tanning": {
+    "name": "Tanning",
+    "abilities": [
+      "Common Sense"
+    ],
+    "learning_curve": 13,
+    "prerequisite": null,
+    "source_page": 321,
+    "learning_curve_decrease": 2,
+    "learning_practice_unit": "tanning_success",
+    "description_page": 387
+  },
+  "taste": {
+    "name": "Taste",
+    "abilities": null,
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 321
+  },
+  "teaching": {
+    "name": "Teaching",
+    "abilities": [
+      "Intelligence",
+      "Intuition",
+      "Common Sense"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 321
+  },
+  "thatching": {
+    "name": "Thatching",
+    "abilities": [
+      "Common Sense"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 321
+  },
+  "tilemaking": {
+    "name": "Tilemaking",
+    "abilities": [
+      "Common Sense"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 321
+  },
+  "tinkering": {
+    "name": "Tinkering",
+    "abilities": [
+      "Common Sense"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 321
+  },
+  "touch": {
+    "name": "Touch",
+    "abilities": null,
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 321
+  },
+  "toxicology": {
+    "name": "Toxicology",
+    "abilities": [
+      "Intelligence"
+    ],
+    "learning_curve": 0,
+    "prerequisite": "Nature, Plants + 5",
+    "source_page": 321,
+    "requirements": [
+      {
+        "type": "skill_modifier",
+        "skill_id": "nature_plants",
+        "minimum": 5
+      }
+    ]
+  },
+  "tracking": {
+    "name": "Tracking",
+    "abilities": [
+      "Intelligence"
+    ],
+    "learning_curve": 0,
+    "prerequisite": "Wilderness Lore + 3",
+    "source_page": 321,
+    "requirements": [
+      {
+        "type": "skill_modifier",
+        "skill_id": "wilderness_lore",
+        "minimum": 3
+      }
+    ]
+  },
+  "transcribing": {
+    "name": "Transcribing",
+    "abilities": [
+      "Language"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 321
+  },
+  "trapping": {
+    "name": "Trapping",
+    "abilities": [
+      "Common Sense"
+    ],
+    "learning_curve": 0,
+    "prerequisite": "Nature, Animals + 2",
+    "source_page": 321,
+    "requirements": [
+      {
+        "type": "skill_modifier",
+        "skill_id": "nature_animals",
+        "minimum": 2
+      }
+    ]
+  },
+  "trickery": {
+    "name": "Trickery",
+    "abilities": [
+      "Charisma"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 321
+  },
+  "tumble": {
+    "name": "Tumble",
+    "abilities": [
+      "Agility"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 321
+  },
+  "urinating": {
+    "name": "Urinating",
+    "abilities": [
+      "Health",
+      "Hand-Eye Coordination"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 321
+  },
+  "ventriloquism": {
+    "name": "Ventriloquism",
+    "abilities": [
+      "Intelligence",
+      "Enunciation"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 321
+  },
+  "wainwrighting": {
+    "name": "Wainwrighting",
+    "abilities": [
+      "Common Sense"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 321
+  },
+  "weapon_general_type": {
+    "name": "Weapon, General Type",
+    "abilities": null,
+    "learning_curve": 14,
+    "prerequisite": null,
+    "source_page": 321
+  },
+  "weapon_mastery": {
+    "name": "Weapon Mastery",
+    "abilities": null,
+    "learning_curve": 0,
+    "prerequisite": "Skill w/weapon",
+    "source_page": 321,
+    "requirements": [
+      {
+        "type": "weapon_points",
+        "skill_id": "weapon_specific",
+        "minimum": 15
+      },
+      {
+        "type": "creation_points",
+        "minimum": 5
+      }
+    ]
+  },
+  "weapon_specific": {
+    "name": "Weapon, Specific",
+    "abilities": null,
+    "learning_curve": 13,
+    "prerequisite": null,
+    "source_page": 321,
+    "learning_practice_unit": "melee_combat",
+    "description_page": 394
+  },
+  "weapon_trick": {
+    "name": "Weapon Trick",
+    "abilities": [
+      "Hand-Eye Coordination"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 321
+  },
+  "weaponsmithing": {
+    "name": "Weaponsmithing",
+    "abilities": [
+      "Spatial"
+    ],
+    "learning_curve": 16,
+    "prerequisite": "Blacksmithing + 8",
+    "source_page": 321,
+    "requirements": [
+      {
+        "type": "skill_modifier",
+        "skill_id": "blacksmithing",
+        "minimum": 8
+      }
+    ],
+    "learning_curve_decrease": 2,
+    "learning_practice_unit": "weapon_success",
+    "description_page": 395
+  },
+  "weather_prediction": {
+    "name": "Weather Prediction",
+    "abilities": [
+      "Common Sense",
+      "Reflection"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 321
+  },
+  "weaving": {
+    "name": "Weaving",
+    "abilities": [
+      "Common Sense"
+    ],
+    "learning_curve": {
+      "hand": 16,
+      "loom": 13
+    },
+    "prerequisite": null,
+    "source_page": 321,
+    "learning_curve_decrease": 2,
+    "description_page": 396,
+    "learning_practice_unit": "weaving_attempt"
+  },
+  "wheelwrighting": {
+    "name": "Wheelwrighting",
+    "abilities": [
+      "Spatial"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 321
+  },
+  "wilderness_lore": {
+    "name": "Wilderness Lore",
+    "abilities": [
+      "Intelligence"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 321
+  },
+  "wrestling": {
+    "name": "Wrestling",
+    "abilities": [
+      "Strength",
+      "Agility"
+    ],
+    "learning_curve": 0,
+    "prerequisite": null,
+    "source_page": 321
+  }
+}

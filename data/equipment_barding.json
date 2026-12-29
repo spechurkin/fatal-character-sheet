@@ -1,0 +1,44 @@
+{
+  "caparison": {
+    "name": "Caparison",
+    "price_sp": 20,
+    "weight": 5.0,
+    "armor_bonus": 1,
+    "page": 468
+  },
+  "caparison_chainmail": {
+    "name": "Caparison w/Chainmail",
+    "price_sp": 4020,
+    "weight": 85.0,
+    "armor_bonus": 12,
+    "page": 468
+  },
+  "chainmail_4_in_1": {
+    "name": "Chainmail, 4-in-1",
+    "price_sp": 4000,
+    "weight": 80.0,
+    "armor_bonus": 10,
+    "page": 468
+  },
+  "chamfron": {
+    "name": "Chamfron (face)",
+    "price_sp": 50,
+    "weight": 5.0,
+    "armor_bonus": 1,
+    "page": 468
+  },
+  "crinet": {
+    "name": "Crinet (neck)",
+    "price_sp": 100,
+    "weight": 10.0,
+    "armor_bonus": 1,
+    "page": 468
+  },
+  "crupper": {
+    "name": "Crupper (flank)",
+    "price_sp": 50,
+    "weight": 20.0,
+    "armor_bonus": 3,
+    "page": 468
+  }
+}

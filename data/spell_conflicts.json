@@ -1,0 +1,94 @@
+[
+  {
+    "name": "For an Erection",
+    "level": 1,
+    "discipline": "air",
+    "page": 582,
+    "index_level": 1,
+    "index_discipline": "water",
+    "index_page": 839
+  },
+  {
+    "name": "Cloak",
+    "level": 9,
+    "discipline": "earth",
+    "page": 550,
+    "index_level": 9,
+    "index_discipline": "water",
+    "index_page": 846
+  },
+  {
+    "name": "Greater Vulnerability to Ethicality",
+    "level": 7,
+    "discipline": "earth",
+    "page": 595,
+    "index_level": 6,
+    "index_discipline": "earth",
+    "index_page": 844
+  },
+  {
+    "name": "Greater Vulnerability to Immorality",
+    "level": 7,
+    "discipline": "earth",
+    "page": 596,
+    "index_level": 6,
+    "index_discipline": "earth",
+    "index_page": 844
+  },
+  {
+    "name": "Greater Vulnerability to Morality",
+    "level": 7,
+    "discipline": "earth",
+    "page": 596,
+    "index_level": 6,
+    "index_discipline": "earth",
+    "index_page": 844
+  },
+  {
+    "name": "Greater Vulnerability to Unethicality",
+    "level": 7,
+    "discipline": "earth",
+    "page": 597,
+    "index_level": 6,
+    "index_discipline": "earth",
+    "index_page": 844
+  },
+  {
+    "name": "Love Spell III",
+    "level": 3,
+    "discipline": "fire",
+    "page": 618,
+    "index_level": 3,
+    "index_discipline": "ether",
+    "index_page": 841
+  },
+  {
+    "name": "Mass Teleportation",
+    "level": 9,
+    "discipline": "earth",
+    "page": 635,
+    "index_level": 9,
+    "index_discipline": "water",
+    "index_page": 846
+  },
+  {
+    "name": "Random Dismemberment",
+    "level": 4,
+    "discipline": "earth",
+    "page": 670,
+    "index_level": 5,
+    "index_discipline": "earth",
+    "index_page": 843
+  },
+  {
+    "name": "Hearing Voices",
+    "level": 4,
+    "discipline": "ether",
+    "magic": "chaos",
+    "page": 600,
+    "index_level": 4,
+    "index_discipline": "ether",
+    "index_magic": "ceremonial",
+    "index_page": 842
+  }
+]

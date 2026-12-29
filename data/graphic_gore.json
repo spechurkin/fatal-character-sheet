@@ -1,0 +1,1554 @@
+{
+  "hacking_face": {
+    "attack_type": "hacking",
+    "part": "face",
+    "source_page": 488,
+    "adult": false,
+    "rows": [
+      {
+        "roll": "<9",
+        "min": -999,
+        "max": 8,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The nose has been dismembered. Blood gushes all over the face of the foe, and their eyes well-up with tears, making it impossible for them to focus on their attacker for 1d10 rounds. Facial Charisma - 50%."
+      },
+      {
+        "roll": "9-16",
+        "min": 9,
+        "max": 16,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The mouth has been split on each side of the lips, parallel to the lips, and the hacking weapon severs the jawbone. The foe's jaw falls to the ground. Facial Charisma - 50%."
+      },
+      {
+        "roll": "17-22",
+        "min": 17,
+        "max": 22,
+        "adult": false,
+        "instant_death": false,
+        "effect": "An eye has been hacked. Stereoscopic Vision is gone unless healed magically. Roll 1d10 to determine whether the (1-5) left or (6-10) right eye was hacked."
+      },
+      {
+        "roll": ">22",
+        "min": 23,
+        "max": 999,
+        "adult": false,
+        "instant_death": true,
+        "effect": "Roll 1d10. The upper head has been either (1-5) partially or (6-10) fully dismembered from the lower head. The hacking attack entered the head through the face. If the upper head is only partially dismembered, then the hacking weapon exited the rear of the head, but either the foe's (1-5) left or (6-10) right side of their skull remains intact. In either case, the foe dies instantly, and brains splatter forth."
+      }
+    ]
+  },
+  "hacking_foot": {
+    "attack_type": "hacking",
+    "part": "foot",
+    "source_page": 486,
+    "adult": false,
+    "rows": [
+      {
+        "roll": "<7",
+        "min": -999,
+        "max": 6,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The big toe is dismembered. Bodily Attractiveness - 3%, Agility - 50%, Sprint Speed - 70%."
+      },
+      {
+        "roll": "7-10",
+        "min": 7,
+        "max": 10,
+        "adult": false,
+        "instant_death": false,
+        "effect": "1d4 toes are dismembered. Bodily Attractiveness - 5%, Agility - 60%, Sprint Speed - 75%."
+      },
+      {
+        "roll": "11-14",
+        "min": 11,
+        "max": 14,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The big toe and 1d4 toes are dismembered. Bodily Attractiveness - 7%, Agility - 70%, Sprint Speed - 80%."
+      },
+      {
+        "roll": "15-18",
+        "min": 15,
+        "max": 18,
+        "adult": false,
+        "instant_death": false,
+        "effect": "All toes are dismembered. Bodily Attractiveness - 8%, Agility - 75%, Sprint Speed - 85%."
+      },
+      {
+        "roll": "19-22",
+        "min": 19,
+        "max": 22,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The heel is dismembered, however, the remaining part of the foot is still attached and flops about."
+      },
+      {
+        "roll": "23-26",
+        "min": 23,
+        "max": 26,
+        "adult": false,
+        "instant_death": false,
+        "effect": "Bodily Attractiveness - 9%, Agility - 80%, Sprint Speed - 90%. The hacking weapon parts the foot lengthwise into 2 equal or nearly equal pieces, from the toe to the ankle like a loaf of bread. Bodily Attractiveness - 9%, Agility - 80%, Sprint Speed - 90%."
+      },
+      {
+        "roll": ">26",
+        "min": 27,
+        "max": 999,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The hacking weapon dismembers the outer half of the foot. Bodily Attractiveness - 9%, Agility - 80%, Sprint Speed - 85%."
+      }
+    ]
+  },
+  "hacking_groin_female": {
+    "attack_type": "hacking",
+    "part": "groin_female",
+    "source_page": 486,
+    "adult": true,
+    "rows": [
+      {
+        "roll": "<6",
+        "min": -999,
+        "max": 5,
+        "adult": true,
+        "instant_death": false,
+        "effect": "Roll Result Chapter 10: Combat The pubic bone is hacked from the front. If pregnant, then she experiences a bloody and instantaneous miscarriage. Bodily Attractiveness - 50%."
+      },
+      {
+        "roll": "6-10",
+        "min": 6,
+        "max": 10,
+        "adult": true,
+        "instant_death": false,
+        "effect": "The pubic bone is split from the front. If pregnant, then she experiences a bloody and instantaneous miscarriage. Within 1d10 minutes, the aborted fetus is covered by ants or appropriate flying insects such as horse flies. Bodily Attractiveness - 50%."
+      },
+      {
+        "roll": "11-16",
+        "min": 11,
+        "max": 16,
+        "adult": true,
+        "instant_death": false,
+        "effect": "The pubic bone is split from the front, and the hacking weapon opens the uterus. If pregnant, then she experiences a bloody and instantaneous miscarriage, and if the fetus is older than 3 months, then the baby is (1d100)% likely to emerge, at least partially, with the weapon. Within 1d10 minutes, the aborted fetus is covered by ants or appropriate flying insects such as horse flies. Bodily Attractiveness - 50%."
+      },
+      {
+        "roll": "17-21",
+        "min": 17,
+        "max": 21,
+        "adult": true,
+        "instant_death": false,
+        "effect": "The labia majora, or outer vaginal lips, are hacked, but the labia minora and clitoris are unharmed. Bodily Attractiveness - 50%."
+      },
+      {
+        "roll": "22-26",
+        "min": 22,
+        "max": 26,
+        "adult": true,
+        "instant_death": false,
+        "effect": "The outer and inner vaginal lips are hacked, but the clitoris is unharmed. Bodily Attractiveness - 50%."
+      },
+      {
+        "roll": ">26",
+        "min": 27,
+        "max": 999,
+        "adult": true,
+        "instant_death": false,
+        "effect": "The outer and inner vaginal lips, as well as the clitoris, are hacked. Bodily Attractiveness - 50%."
+      }
+    ]
+  },
+  "hacking_groin_male": {
+    "attack_type": "hacking",
+    "part": "groin_male",
+    "source_page": 487,
+    "adult": true,
+    "rows": [
+      {
+        "roll": "<6",
+        "min": -999,
+        "max": 5,
+        "adult": true,
+        "instant_death": false,
+        "effect": "The pubic bone is hacked from the front. Bodily Attractiveness - 20%."
+      },
+      {
+        "roll": "6-8",
+        "min": 6,
+        "max": 8,
+        "adult": true,
+        "instant_death": false,
+        "effect": "The pubic bone is split from the front. Bodily Attractiveness - 20%."
+      },
+      {
+        "roll": "9-11",
+        "min": 9,
+        "max": 11,
+        "adult": true,
+        "instant_death": false,
+        "effect": "The scrotum is hacked open, and even though the testicles were not hit directly, they are hanging out of the scrotum. Bodily Attractiveness - 20%."
+      },
+      {
+        "roll": "12-14",
+        "min": 12,
+        "max": 14,
+        "adult": true,
+        "instant_death": false,
+        "effect": "A testicle is dismembered. Bodily Attractiveness - 20%."
+      },
+      {
+        "roll": "15-17",
+        "min": 15,
+        "max": 17,
+        "adult": true,
+        "instant_death": false,
+        "effect": "A testicle and the vas deferens are dismembered. Bodily Attractiveness - 20%."
+      },
+      {
+        "roll": "18-20",
+        "min": 18,
+        "max": 20,
+        "adult": true,
+        "instant_death": false,
+        "effect": "Both testicles, and their scrotum, are dismembered. Bodily Attractiveness - 20%."
+      },
+      {
+        "roll": "21-23",
+        "min": 21,
+        "max": 23,
+        "adult": true,
+        "instant_death": false,
+        "effect": "The manhood is dismembered along the base. Bodily Attractiveness - 20%."
+      },
+      {
+        "roll": "24-26",
+        "min": 24,
+        "max": 26,
+        "adult": true,
+        "instant_death": false,
+        "effect": "The dickhead is decapitated at its dick-neck. Bodily Attractiveness - 20%."
+      },
+      {
+        "roll": ">26",
+        "min": 27,
+        "max": 999,
+        "adult": true,
+        "instant_death": false,
+        "effect": "The testicles, scrotum, and manhood are dismembered. Bodily Attractiveness - 20%."
+      }
+    ]
+  },
+  "hacking_hand": {
+    "attack_type": "hacking",
+    "part": "hand",
+    "source_page": 488,
+    "adult": false,
+    "rows": [
+      {
+        "roll": "<7",
+        "min": -999,
+        "max": 6,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The pinky finger is dismembered. Bodily Attractiveness - 1% and Hand-Eye Coordination - 3%."
+      },
+      {
+        "roll": "7-10",
+        "min": 7,
+        "max": 10,
+        "adult": false,
+        "instant_death": false,
+        "effect": "1d4 fingers are dismembered in succession, beginning with the pinky. Bodily Attractiveness - 1% and Hand- Eye Coordination - (3x)%. Let the exponent x equal the number of fingers lost."
+      },
+      {
+        "roll": "11-14",
+        "min": 11,
+        "max": 14,
+        "adult": false,
+        "instant_death": false,
+        "effect": "(1d6 / 2) fingers are dismembered in succession, beginning with the thumb. Bodily Attractiveness - 1% and Hand-Eye Coordination - (4x)%. Let the exponent x equal the number of fingers lost."
+      },
+      {
+        "roll": "15-18",
+        "min": 15,
+        "max": 18,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The hand is split down the middle. Roll 1d6 to determine where the weapon entered: (1-2) between the index and middle finger, (3-4) the middle and ring finger, and (5-6) the ring and pinky. Bodily Attractiveness - 5%"
+      },
+      {
+        "roll": "19-22",
+        "min": 19,
+        "max": 22,
+        "adult": false,
+        "instant_death": false,
+        "effect": "All fingers, including the thumb, are dismembered. Bodily Attractiveness - 5% and Hand-Eye Coordination - 90%. Consult the Useless/Missing Body Part table."
+      },
+      {
+        "roll": "23-26",
+        "min": 23,
+        "max": 26,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The outer half of the hand has been dismembered. Bodily Attractiveness - 5% and Hand-Eye Coordination - 90%. Consult the Useless/Missing Body Part table."
+      },
+      {
+        "roll": ">26",
+        "min": 27,
+        "max": 999,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The entire hand has been dismembered. Blood flows twice as much from the wrist as determined by continual bleeding under Body Part Points. Consult the Useless/Missing Body Part table."
+      }
+    ]
+  },
+  "hacking_head": {
+    "attack_type": "hacking",
+    "part": "head",
+    "source_page": 489,
+    "adult": false,
+    "rows": [
+      {
+        "roll": "<10",
+        "min": -999,
+        "max": 9,
+        "adult": false,
+        "instant_death": true,
+        "effect": "The hacking weapon enters the skull from the top, and aligned from front to back so that the corpus callosum is severed and the left and right hemispheres of the brain are separated. Cerebrospinal fluid spills forth from the open skull, and the foe dies instantly."
+      },
+      {
+        "roll": "10-20",
+        "min": 10,
+        "max": 20,
+        "adult": false,
+        "instant_death": true,
+        "effect": "The hacking weapon enters the skull from the back, slicing into the brain through the occipital lobe. The eyes of the foes pop out of their sockets, followed by some of the frontal cortex. The foe dies instantly."
+      },
+      {
+        "roll": ">20",
+        "min": 21,
+        "max": 999,
+        "adult": false,
+        "instant_death": true,
+        "effect": "Roll 1d10. The hacking weapon enters the skull from the (1-5) left or (6-10) right side of the head of the foe, slicing through their temporal lobe. The foe dies instantly."
+      }
+    ]
+  },
+  "hacking_lower_arm": {
+    "attack_type": "hacking",
+    "part": "lower_arm",
+    "source_page": 488,
+    "adult": false,
+    "rows": [
+      {
+        "roll": "<10",
+        "min": -999,
+        "max": 9,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The lower arm has been dismembered (1d100)% of the way from the wrist up to the elbow. Consult the Useless/Missing Body Part table."
+      },
+      {
+        "roll": "10-20",
+        "min": 10,
+        "max": 20,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The lower arm has been split vertically, and the hacking weapon is embedded in the ulna, splitting the bone into (1d4 + 1) pieces. The arm will be useless for 1d10 weeks. Strength - 30%, Bodily Attractiveness - 20%, Hand-Eye Coordination - 90%, and Agility - 10%."
+      },
+      {
+        "roll": ">20",
+        "min": 21,
+        "max": 999,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The lower arm has been dismembered at the elbow. Consult the Useless/Missing Body Part table."
+      }
+    ]
+  },
+  "hacking_lower_leg": {
+    "attack_type": "hacking",
+    "part": "lower_leg",
+    "source_page": 486,
+    "adult": false,
+    "rows": [
+      {
+        "roll": "<8",
+        "min": -999,
+        "max": 7,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The calf muscle is mostly removed, but still dangles by a thread and flops around. The rest of the lower leg is unharmed. Bodily Attractiveness - 30%, Agility - 50%."
+      },
+      {
+        "roll": "8-13",
+        "min": 8,
+        "max": 13,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The calf muscle is removed. Bodily Attractiveness - 30%, Agility - 50%."
+      },
+      {
+        "roll": "14-20",
+        "min": 14,
+        "max": 20,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The lower leg is parted vertically, splitting the bone into (1d4 + 1) pieces. Consult the Useless/Missing Body Part table. Bodily Attractiveness - 30%, Agility - 50%."
+      },
+      {
+        "roll": "21-25",
+        "min": 21,
+        "max": 25,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The lower leg is dismembered (1d100)% up the fibula. Consult the Useless/Missing Body Part table."
+      },
+      {
+        "roll": ">25",
+        "min": 26,
+        "max": 999,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The calcaneal tendon is severed. This is the thickest, strongest, and most exposed tendon. It used to connect the calf muscle to the heel bone. Consult the Useless/Missing Body Part table."
+      }
+    ]
+  },
+  "hacking_lower_torso": {
+    "attack_type": "hacking",
+    "part": "lower_torso",
+    "source_page": 487,
+    "adult": false,
+    "rows": [
+      {
+        "roll": "<10",
+        "min": -999,
+        "max": 9,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The bladder is hacked; blood and urine spill forth. The foe will be unable to stand or move their torso for 1d10 days times the number of damage points taken. Bodily Attractiveness - 20%."
+      },
+      {
+        "roll": "10-20",
+        "min": 10,
+        "max": 20,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The kidney is hacked; blood and urine spill forth. The foe will be unable to stand or move their torso for 1d10 days times the number of damage points taken. Bodily Attractiveness - 20%."
+      },
+      {
+        "roll": ">20",
+        "min": 21,
+        "max": 999,
+        "adult": false,
+        "instant_death": false,
+        "effect": "If the blade is as long as the diameter of the foe's lower torso, then the lower torso has been separated from the upper torso. The foe dies in 1d10 minutes due to loss of blood. During those minutes, the dismembered foe cannot move, since the spinal cord was severed. If the blade is not as long as the diameter of the foe's lower torso, then the blade hacked through the spine, completely severing it. Bodily Attractiveness - 80%."
+      }
+    ]
+  },
+  "hacking_upper_arm": {
+    "attack_type": "hacking",
+    "part": "upper_arm",
+    "source_page": 488,
+    "adult": false,
+    "rows": [
+      {
+        "roll": "<10",
+        "min": -999,
+        "max": 9,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The upper arm has been dismembered (1d100)% of the way from the elbow to the shoulder. Consult the Useless/Missing Body Part table."
+      },
+      {
+        "roll": "10-20",
+        "min": 10,
+        "max": 20,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The upper arm has been split vertically, and the hacking weapon is embedded in the humerus, splitting the bone into (1d4 + 1) pieces. The arm will be useless for 1d10 weeks. Strength - 60%, Bodily Attractiveness - 50%, Hand-Eye Coordination - 90%, and Agility - 30%."
+      },
+      {
+        "roll": ">20",
+        "min": 21,
+        "max": 999,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The upper arm has been dismembered at the shoulder. Consult the Useless/Missing Body Part table."
+      }
+    ]
+  },
+  "hacking_upper_leg": {
+    "attack_type": "hacking",
+    "part": "upper_leg",
+    "source_page": 486,
+    "adult": false,
+    "rows": [
+      {
+        "roll": "<9",
+        "min": -999,
+        "max": 8,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The patella, or kneebone, is dismembered. From now on, if the foe lives and walks, then this leg will have a tendency to bend backward. Bodily Attractiveness - 30%, Agility - 50%."
+      },
+      {
+        "roll": "9-16",
+        "min": 9,
+        "max": 16,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The upper leg is parted vertically, splitting the bone into (1d4 + 1) pieces. Consult the Useless/Missing Body Part table. Bodily Attractiveness - 30%, Agility - 50%."
+      },
+      {
+        "roll": "17-23",
+        "min": 17,
+        "max": 23,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The upper leg is dismembered (1d100)% up the femur Consult the Useless/Missing Body Part table."
+      },
+      {
+        "roll": ">23",
+        "min": 24,
+        "max": 999,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The upper leg is dismembered near the top of the femur. Consult the Useless/Missing Body Part table. Also, the attack damaged the groin. Roll 3d10 and see the appropriate groin table. Consult the Useless/Missing Body Part table."
+      }
+    ]
+  },
+  "hacking_upper_torso": {
+    "attack_type": "hacking",
+    "part": "upper_torso",
+    "source_page": 487,
+    "adult": false,
+    "rows": [
+      {
+        "roll": "<9",
+        "min": -999,
+        "max": 8,
+        "adult": true,
+        "instant_death": false,
+        "effect": "If the foe is female, then her breast has been hacked off. If pregnant, then milk squirts upon impact. Roll 1d10 to determine whether the (1-5) left or (6-10) right breast was hacked. Strength - 40% and Bodily Attractiveness - 50%. If the foe is male, then reroll."
+      },
+      {
+        "roll": "9-16",
+        "min": 9,
+        "max": 16,
+        "adult": false,
+        "instant_death": false,
+        "effect": "A lung was hacked. Roll 1d10 to determine whether it was the foe's (1-5) left or (6-10) right. Divide the number of damage points by the potential BPP and multiply by 100. This is the percentile chance that the hacked lung fills with blood and the foe dies in 1d10 minutes, drowning in their own blood. The foe will be unable to stand or move their torso for 1d10 weeks times the number of damage points taken. Bodily Attractiveness - 50%."
+      },
+      {
+        "roll": "17-22",
+        "min": 17,
+        "max": 22,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The heart is hacked through the rib cage. A rib is splintered and sticks out of their upper torso. The foe dies in 1d6 minutes. Bodily Attractiveness - 50%."
+      },
+      {
+        "roll": ">22",
+        "min": 23,
+        "max": 999,
+        "adult": false,
+        "instant_death": false,
+        "effect": "If the blade is as long as the diameter of the foe's upper torso, then the upper torso has been separated from the lower torso. The foe dies in 1d10 minutes due to loss of blood. During those minutes, the dismembered foe cannot move, since the spinal cord was severed. If the blade is not as long as the diameter of the foe's upper torso, then the blade hacked through the spine and heart, completely severing them. Bodily Attractiveness - 80%."
+      }
+    ]
+  },
+  "pounding_face": {
+    "attack_type": "pounding",
+    "part": "face",
+    "source_page": 491,
+    "adult": false,
+    "rows": [
+      {
+        "roll": "<10",
+        "min": -999,
+        "max": 9,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The nose is broken. Blood gushes all over the face of the foe, and their eyes well-up with tears, making it impossible for them to focus on their attacker for 1d10 rounds. Facial Charisma - 50%."
+      },
+      {
+        "roll": "10-13",
+        "min": 10,
+        "max": 13,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The jaw is broken. The foe's jaw falls to the ground. Facial Charisma - 50%."
+      },
+      {
+        "roll": "14-19",
+        "min": 14,
+        "max": 19,
+        "adult": false,
+        "instant_death": false,
+        "effect": "Teeth are dislodged. Consider the size of the surface area of the weapon that connected with the teeth of the foe, and the Aedile must randomly determine the number of teeth that are dislodged."
+      },
+      {
+        "roll": "20-23",
+        "min": 20,
+        "max": 23,
+        "adult": false,
+        "instant_death": false,
+        "effect": "An eye is pounded. Stereoscopic Vision is gone unless healed magically. Roll 1d10 to determine whether the (1-5) left or (6-10) right eye is pounded."
+      },
+      {
+        "roll": ">23",
+        "min": 24,
+        "max": 999,
+        "adult": false,
+        "instant_death": true,
+        "effect": "The nose is broken, shoved back into the brain, and the foe dies instantly."
+      }
+    ]
+  },
+  "pounding_foot": {
+    "attack_type": "pounding",
+    "part": "foot",
+    "source_page": 489,
+    "adult": false,
+    "rows": [
+      {
+        "roll": "<7",
+        "min": -999,
+        "max": 6,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The big toe is broken. Bodily Attractiveness - 3%, Agility - 30%, Sprint Speed - 70%."
+      },
+      {
+        "roll": "7-10",
+        "min": 7,
+        "max": 10,
+        "adult": false,
+        "instant_death": false,
+        "effect": "1d4 toes are broken. Bodily Attractiveness - 5%, Agility - 60%, Sprint Speed - 75%."
+      },
+      {
+        "roll": "11-14",
+        "min": 11,
+        "max": 14,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The big toe and 1d4 toes are broken. Bodily Attractiveness - 7%, Agility - 70%, Sprint Speed - 80%."
+      },
+      {
+        "roll": "15-18",
+        "min": 15,
+        "max": 18,
+        "adult": false,
+        "instant_death": false,
+        "effect": "All toes are broken. Bodily Attractiveness - 8%, Agility - 75%, Sprint Speed - 85%."
+      },
+      {
+        "roll": "19-22",
+        "min": 19,
+        "max": 22,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The heel is shattered, however, the remaining part of the foot is still attached and flops about."
+      },
+      {
+        "roll": "23-26",
+        "min": 23,
+        "max": 26,
+        "adult": false,
+        "instant_death": false,
+        "effect": "Bodily Attractiveness - 9%, Agility - 80%, Sprint Speed - 90%. The instep is shattered into (1d100 + 1) pieces and will never heal naturally. Bodily Attractiveness - 9%, Agility - 80%, Sprint Speed - 90%."
+      },
+      {
+        "roll": ">26",
+        "min": 27,
+        "max": 999,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The pounding weapon shatters the outer half of the foot. Bodily Attractiveness - 9%, Agility - 80%, Sprint Speed - 85%."
+      }
+    ]
+  },
+  "pounding_groin_female": {
+    "attack_type": "pounding",
+    "part": "groin_female",
+    "source_page": 489,
+    "adult": true,
+    "rows": [
+      {
+        "roll": "<17",
+        "min": -999,
+        "max": 16,
+        "adult": true,
+        "instant_death": false,
+        "effect": "The pubic bone is pounded from the front. If pregnant, then she experiences an instantaneous miscarriage."
+      },
+      {
+        "roll": ">16",
+        "min": 17,
+        "max": 999,
+        "adult": true,
+        "instant_death": false,
+        "effect": "Bodily Attractiveness - 10%. The pubic bone is pounded from the front, and the pounding weapon opens the uterus. If pregnant, then she experiences an instantaneous miscarriage. The female sees stars and is stunned for 1d10 rounds. The clitoris swells to thrice its size for 1d100 days. Bodily Attractiveness - 10%."
+      }
+    ]
+  },
+  "pounding_groin_male": {
+    "attack_type": "pounding",
+    "part": "groin_male",
+    "source_page": 490,
+    "adult": true,
+    "rows": [
+      {
+        "roll": "<5",
+        "min": -999,
+        "max": 4,
+        "adult": true,
+        "instant_death": false,
+        "effect": "The pubic bone is pounded from the front. Bodily Attractiveness - 10%."
+      },
+      {
+        "roll": "5-8",
+        "min": 5,
+        "max": 8,
+        "adult": true,
+        "instant_death": false,
+        "effect": "The pubic bone is pounded from the front and shattered. Bodily Attractiveness - 10%."
+      },
+      {
+        "roll": "9-12",
+        "min": 9,
+        "max": 12,
+        "adult": true,
+        "instant_death": false,
+        "effect": "The scrotum is pounded, and even though a testicle was not hit directly, one emerges from the scrotum, still hanging on its cord. Bodily Attractiveness - 20%."
+      },
+      {
+        "roll": "13-16",
+        "min": 13,
+        "max": 16,
+        "adult": true,
+        "instant_death": false,
+        "effect": "A testicle is squished. There is a 1% chance of death. Bodily Attractiveness - 20%."
+      },
+      {
+        "roll": "17-20",
+        "min": 17,
+        "max": 20,
+        "adult": true,
+        "instant_death": false,
+        "effect": "Both testicles are squished. There is a 2% chance of death. Bodily Attractiveness - 20%."
+      },
+      {
+        "roll": "21-24",
+        "min": 21,
+        "max": 24,
+        "adult": true,
+        "instant_death": false,
+        "effect": "The manhood is squished along its base. When limp, the manhood swells. Bodily Attractiveness - 20%."
+      },
+      {
+        "roll": "25-28",
+        "min": 25,
+        "max": 28,
+        "adult": true,
+        "instant_death": false,
+        "effect": "The glans or head of the penis is squished. Bodily Attractiveness - 20%."
+      },
+      {
+        "roll": ">28",
+        "min": 29,
+        "max": 999,
+        "adult": true,
+        "instant_death": false,
+        "effect": "The manhood and testicles are squished. Bodily Attractiveness - 20%."
+      }
+    ]
+  },
+  "pounding_hand": {
+    "attack_type": "pounding",
+    "part": "hand",
+    "source_page": 490,
+    "adult": false,
+    "rows": [
+      {
+        "roll": "<11",
+        "min": -999,
+        "max": 10,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The pinky finger is broken. Bodily Attractiveness - 1% and Hand-Eye Coordination - 3%."
+      },
+      {
+        "roll": "11-13",
+        "min": 11,
+        "max": 13,
+        "adult": false,
+        "instant_death": false,
+        "effect": "1d4 fingers are broken in succession, beginning with the pinky. Bodily Attractiveness - 1% and Hand-Eye Coordination - (3x)%. Let the exponent x equal the number of fingers broken."
+      },
+      {
+        "roll": "14-16",
+        "min": 14,
+        "max": 16,
+        "adult": false,
+        "instant_death": false,
+        "effect": "(1d6 / 2) fingers are broken in succession, beginning with the thumb. Bodily Attractiveness - 1% and Hand- Eye Coordination - (4x)%. Let the exponent x equal the number of fingers broken."
+      },
+      {
+        "roll": "17-19",
+        "min": 17,
+        "max": 19,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The palm is pounded and its inner bones are broken. Consult the Useless/Missing Body Part table."
+      },
+      {
+        "roll": "20-22",
+        "min": 20,
+        "max": 22,
+        "adult": false,
+        "instant_death": false,
+        "effect": "All fingers, including the thumb, are broken. Bodily Attractiveness - 5% and Hand-Eye Coordination - 90%."
+      },
+      {
+        "roll": ">22",
+        "min": 23,
+        "max": 999,
+        "adult": false,
+        "instant_death": false,
+        "effect": "Consult the Useless/Missing Body Part table. The entire hand has been broken. Consult the Useless/Missing Body Part table."
+      }
+    ]
+  },
+  "pounding_head": {
+    "attack_type": "pounding",
+    "part": "head",
+    "source_page": 491,
+    "adult": false,
+    "rows": [
+      {
+        "roll": "<10",
+        "min": -999,
+        "max": 9,
+        "adult": false,
+        "instant_death": true,
+        "effect": "The skull is cracked open from the top, and the pounding weapon enters the brain, smashing into the parietal lobe. Cerebrospinal fluid spills forth from the open skull, and the foe dies instantly."
+      },
+      {
+        "roll": "10-20",
+        "min": 10,
+        "max": 20,
+        "adult": false,
+        "instant_death": true,
+        "effect": "The skull is cracked open from the back, and the pounding weapon enters the brain through the occipital lobe. The foe dies instantly."
+      },
+      {
+        "roll": ">20",
+        "min": 21,
+        "max": 999,
+        "adult": false,
+        "instant_death": true,
+        "effect": "Roll 1d10. The pounding weapon enters the skull from the (1-5) left or (6-10) right side of the head of the foe, bludgeoning through their temporal lobe. The foe dies instantly."
+      }
+    ]
+  },
+  "pounding_lower_arm": {
+    "attack_type": "pounding",
+    "part": "lower_arm",
+    "source_page": 491,
+    "adult": false,
+    "rows": [
+      {
+        "roll": "<10",
+        "min": -999,
+        "max": 9,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The radius is broken. The arm will be useless for 1d10 weeks. Consult the Useless/Missing Body Part table."
+      },
+      {
+        "roll": "10-20",
+        "min": 10,
+        "max": 20,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The ulna is broken. The arm will be useless for 1d10 weeks. Consult the Useless/Missing Body Part table."
+      },
+      {
+        "roll": ">20",
+        "min": 21,
+        "max": 999,
+        "adult": false,
+        "instant_death": false,
+        "effect": "Both the radius and ulna have been broken. Consult the Useless/Missing Body Part table."
+      }
+    ]
+  },
+  "pounding_lower_leg": {
+    "attack_type": "pounding",
+    "part": "lower_leg",
+    "source_page": 489,
+    "adult": false,
+    "rows": [
+      {
+        "roll": "<9",
+        "min": -999,
+        "max": 8,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The fibula is broken, but the tibia is unharmed. The fibula is the smaller bone in back. Bodily Attractiveness - 10%, Agility - 50%."
+      },
+      {
+        "roll": "9-16",
+        "min": 9,
+        "max": 16,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The tibia is broken, but the fibula is unharmed. The tibia is the larger bone in front, or the main lower leg bone. Bodily Attractiveness - 15%, Agility - 50%."
+      },
+      {
+        "roll": "17-23",
+        "min": 17,
+        "max": 23,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The fibula and tibia are both fractured, but not shattered. Consult the Useless/Missing Body Part table."
+      },
+      {
+        "roll": ">23",
+        "min": 24,
+        "max": 999,
+        "adult": false,
+        "instant_death": false,
+        "effect": "Bodily Attractiveness - 20%, Agility - 50%. The fibula and tibia are both shattered into 2d10 pieces each. Consult the Useless/Missing Body Part table."
+      }
+    ]
+  },
+  "pounding_lower_torso": {
+    "attack_type": "pounding",
+    "part": "lower_torso",
+    "source_page": 490,
+    "adult": false,
+    "rows": [
+      {
+        "roll": "<9",
+        "min": -999,
+        "max": 8,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The gluteus maximus, known more commonly as the ass, is pounded. If the foe is civilized, then for a split- second, they will be reminded of being a naughty child who was spanked. Roll 1d100. If the result 01-10, then the tailbone was broken and it will be painful for the foe to sit for 1d10 months. If the result was 11- 20, then their rectum, known more commonly as their asshole or poop-chute, was pounded."
+      },
+      {
+        "roll": "9-16",
+        "min": 9,
+        "max": 16,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The bladder is pounded; the foe is compelled to urinate like never before. The foe will be unable to stand or move their torso for 1d10 days times the number of damage points taken. Bodily Attractiveness -5%."
+      },
+      {
+        "roll": "17-24",
+        "min": 17,
+        "max": 24,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The kidney is pounded, and the foe must pass a Drive sub-ability check at TH 20 to avoid falling to the ground and being unable to fight for 1d10 seconds. The foe will be unable to stand or move their torso for 1d10 days times the number of damage points taken. Bodily Attractiveness - 5%."
+      },
+      {
+        "roll": ">24",
+        "min": 25,
+        "max": 999,
+        "adult": false,
+        "instant_death": false,
+        "effect": "Roll 1d10 to determine whether the (1-5) left or (6-10) right hip is broken. The foe is unable to walk again."
+      }
+    ]
+  },
+  "pounding_upper_arm": {
+    "attack_type": "pounding",
+    "part": "upper_arm",
+    "source_page": 491,
+    "adult": false,
+    "rows": [
+      {
+        "roll": "<10",
+        "min": -999,
+        "max": 9,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The humus, which is the upper arm bone, is broken. The arm will be useless for 1d10 weeks. Consult the Useless/Missing Body Part table."
+      },
+      {
+        "roll": "10-20",
+        "min": 10,
+        "max": 20,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The humus, which is the upper arm bone, is shattered into (1d4 + 1) pieces. The arm will be useless for 1d10 weeks. Consult the Useless/Missing Body Part table."
+      },
+      {
+        "roll": ">20",
+        "min": 21,
+        "max": 999,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The shoulder has been pounded and is dislocated. The arm will be useless for 1d10 weeks. Consult the Useless/Missing Body Part table."
+      }
+    ]
+  },
+  "pounding_upper_leg": {
+    "attack_type": "pounding",
+    "part": "upper_leg",
+    "source_page": 489,
+    "adult": false,
+    "rows": [
+      {
+        "roll": "<10",
+        "min": -999,
+        "max": 9,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The patella, or kneebone, is shattered into 2d4 pieces. From now on, if the foe lives and walks, then this leg Chapter 10: Combat will have a tendency to bend backward. Bodily Attractiveness - 20%, Agility - 50%."
+      },
+      {
+        "roll": "10-20",
+        "min": 10,
+        "max": 20,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The femur is fractured, but not shattered. Consult the Useless/Missing Body Part table. Bodily Attractiveness - 30%, Agility - 50%."
+      },
+      {
+        "roll": ">20",
+        "min": 21,
+        "max": 999,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The femur is shattered. Consult the Useless/Missing Body Part table."
+      }
+    ]
+  },
+  "pounding_upper_torso": {
+    "attack_type": "pounding",
+    "part": "upper_torso",
+    "source_page": 490,
+    "adult": false,
+    "rows": [
+      {
+        "roll": "<9",
+        "min": -999,
+        "max": 8,
+        "adult": true,
+        "instant_death": false,
+        "effect": "If the foe is female, then her breast has been pounded, and a permanent lump is (1d100)% likely to develop. Roll 1d10 to determine whether the (1-5) left or (6-10) right breast was pounded. Strength - 40% and Bodily Attractiveness - 10%. If the foe is male, then reroll."
+      },
+      {
+        "roll": "9-16",
+        "min": 9,
+        "max": 16,
+        "adult": false,
+        "instant_death": false,
+        "effect": "A rib is broken. Roll 1d10 to determine whether it was the foe's (1-5) left or (6-10) right. The foe will be unable to stand or move their torso for 1d10 weeks times the number of damage points taken. Bodily Attractiveness - 20%."
+      },
+      {
+        "roll": "17-22",
+        "min": 17,
+        "max": 22,
+        "adult": false,
+        "instant_death": false,
+        "effect": "A clavicle or collar-bone is broken, which is known as the most painful bone in the body to break. Roll 1d10 to determine whether the (1-5) left or (6-10) right clavicle was broken. The appropriate arm will be useless for 1d10 months. Penalties from the Useless/Missing Body Part table apply."
+      },
+      {
+        "roll": ">22",
+        "min": 23,
+        "max": 999,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The sternum is smashed and the heart pounded. The foe dies in 1d10 minutes. During these minutes, the foe is unable to move. Bodily Attractiveness - 80%."
+      }
+    ]
+  },
+  "stabbing_face": {
+    "attack_type": "stabbing",
+    "part": "face",
+    "source_page": 493,
+    "adult": false,
+    "rows": [
+      {
+        "roll": "<10",
+        "min": -999,
+        "max": 9,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The nose is stabbed. Blood gushes all over the face of the foe, and their eyes well-up with tears, making it impossible for them to focus on their attacker for 1d10 rounds. Facial Charisma - 50%."
+      },
+      {
+        "roll": "10-16",
+        "min": 10,
+        "max": 16,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The cheek is stabbed. The foe's cheek falls to the ground. Facial Charisma - 50%."
+      },
+      {
+        "roll": "17-22",
+        "min": 17,
+        "max": 22,
+        "adult": false,
+        "instant_death": false,
+        "effect": "Teeth are dislodged. Consider the size of the surface area of the weapon that connected with the teeth of the foe, and the Aedile must randomly determine the number of teeth that are dislodged."
+      },
+      {
+        "roll": ">22",
+        "min": 23,
+        "max": 999,
+        "adult": false,
+        "instant_death": true,
+        "effect": "An eye is stabbed. Stereoscopic Vision is gone unless healed magically. Roll 1d10 to determine whether the (1-5) left or (6-10) right eye is stabbed. There is a 90% chance that the foe dies instantly. Depending on the length of the weapon, the brain may be stabbed as well."
+      }
+    ]
+  },
+  "stabbing_foot": {
+    "attack_type": "stabbing",
+    "part": "foot",
+    "source_page": 491,
+    "adult": false,
+    "rows": [
+      {
+        "roll": "<9",
+        "min": -999,
+        "max": 8,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The big toe is stabbed. Bodily Attractiveness - 3%, Agility - 30%, Sprint Speed - 70%."
+      },
+      {
+        "roll": "9-16",
+        "min": 9,
+        "max": 16,
+        "adult": false,
+        "instant_death": false,
+        "effect": "A toe is stabbed. Bodily Attractiveness - 5%, Agility - 60%, Sprint Speed - 75%."
+      },
+      {
+        "roll": "17-23",
+        "min": 17,
+        "max": 23,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The heel is stabbed, however, the remaining part of the foot is still attached and flops about."
+      },
+      {
+        "roll": ">23",
+        "min": 24,
+        "max": 999,
+        "adult": false,
+        "instant_death": false,
+        "effect": "Bodily Attractiveness - 9%, Agility - 80%, Sprint Speed - 90%. The instep is stabbed and will never heal naturally. Bodily Attractiveness - 9%, Agility - 80%, Sprint Speed - 90%."
+      }
+    ]
+  },
+  "stabbing_groin_female": {
+    "attack_type": "stabbing",
+    "part": "groin_female",
+    "source_page": 492,
+    "adult": true,
+    "rows": [
+      {
+        "roll": "<10",
+        "min": -999,
+        "max": 9,
+        "adult": true,
+        "instant_death": false,
+        "effect": "The pubic bone is stabbed from the front. If pregnant, then she experiences a bloody and instantaneous miscarriage. Bodily Attractiveness - 50%."
+      },
+      {
+        "roll": "10-16",
+        "min": 10,
+        "max": 16,
+        "adult": true,
+        "instant_death": false,
+        "effect": "The stabbing weapon penetrates her just above her pubic bone and opens the uterus. If pregnant, then she experiences a bloody and instantaneous miscarriage, and if the fetus is older than 3 months, then the baby is (1d100)% likely to emerge, at least partially, with the weapon. Within 1d10 minutes, the aborted fetus is covered by ants or appropriate flying insects such as horse flies. Bodily Attractiveness - 50%."
+      },
+      {
+        "roll": "17-29",
+        "min": 17,
+        "max": 29,
+        "adult": true,
+        "instant_death": false,
+        "effect": "The stabbing weapon does not penetrate her groin or torso, but rips off her labia majora, or outer vaginal lips, though the labia minora and clitoris are unharmed. Bodily Attractiveness - 50%."
+      },
+      {
+        "roll": ">29",
+        "min": 30,
+        "max": 999,
+        "adult": true,
+        "instant_death": false,
+        "effect": "The stabbing weapon does not penetrate her groin or torso, but rips off her labia majora (outer vaginal lips), the labia minora (inner vaginal lips), and clitoris. Bodily Attractiveness - 50%."
+      }
+    ]
+  },
+  "stabbing_groin_male": {
+    "attack_type": "stabbing",
+    "part": "groin_male",
+    "source_page": 492,
+    "adult": true,
+    "rows": [
+      {
+        "roll": "<7",
+        "min": -999,
+        "max": 6,
+        "adult": true,
+        "instant_death": false,
+        "effect": "The pubic bone is stabbed from the front. Bodily Attractiveness - 20%."
+      },
+      {
+        "roll": "7-10",
+        "min": 7,
+        "max": 10,
+        "adult": true,
+        "instant_death": false,
+        "effect": "The scrotum is stabbed, and even though the testicles were not hit directly, they are hanging out of the scrotum. Bodily Attractiveness - 20%."
+      },
+      {
+        "roll": "11-14",
+        "min": 11,
+        "max": 14,
+        "adult": true,
+        "instant_death": true,
+        "effect": "A testicle is stabbed. There is a 1% chance that the foe dies instantly. Bodily Attractiveness - 20%."
+      },
+      {
+        "roll": "15-18",
+        "min": 15,
+        "max": 18,
+        "adult": true,
+        "instant_death": true,
+        "effect": "A testicle and the vas deferens are stabbed. There is a 2% chance that the foe dies instantly. Bodily Attractiveness - 20%."
+      },
+      {
+        "roll": "19-22",
+        "min": 19,
+        "max": 22,
+        "adult": true,
+        "instant_death": true,
+        "effect": "Both testicles, and the scrotum, are stabbed. There is a 3% chance that the foe dies instantly. Bodily Attractiveness - 20%."
+      },
+      {
+        "roll": "23-26",
+        "min": 23,
+        "max": 26,
+        "adult": true,
+        "instant_death": false,
+        "effect": "The manhood is stabbed in the shaft. Bodily Attractiveness - 20%."
+      },
+      {
+        "roll": ">26",
+        "min": 27,
+        "max": 999,
+        "adult": true,
+        "instant_death": false,
+        "effect": "The glans, or penis head, is stabbed. Bodily Attractiveness - 20%."
+      }
+    ]
+  },
+  "stabbing_hand": {
+    "attack_type": "stabbing",
+    "part": "hand",
+    "source_page": 493,
+    "adult": false,
+    "rows": [
+      {
+        "roll": "<9",
+        "min": -999,
+        "max": 8,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The pinky finger is stabbed. Bodily Attractiveness - 1% and Hand-Eye Coordination - 3%."
+      },
+      {
+        "roll": "9-12",
+        "min": 9,
+        "max": 12,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The ring finger is stabbed. Bodily Attractiveness - 1% and Hand-Eye Coordination - 3%."
+      },
+      {
+        "roll": "13-16",
+        "min": 13,
+        "max": 16,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The middle finger is stabbed. Bodily Attractiveness - 1% and Hand-Eye Coordination - 3%."
+      },
+      {
+        "roll": "17-20",
+        "min": 17,
+        "max": 20,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The index finger is stabbed. Bodily Attractiveness - 1% and Hand-Eye Coordination - 3%."
+      },
+      {
+        "roll": "21-24",
+        "min": 21,
+        "max": 24,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The thumb is stabbed. Bodily Attractiveness - 1% and Hand-Eye Coordination - 3%."
+      },
+      {
+        "roll": ">24",
+        "min": 25,
+        "max": 999,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The palm is stabbed. Bodily Attractiveness - 5% and Hand-Eye Coordination - 90%. Consult the Useless/Missing Body Part table."
+      }
+    ]
+  },
+  "stabbing_head": {
+    "attack_type": "stabbing",
+    "part": "head",
+    "source_page": 493,
+    "adult": false,
+    "rows": [
+      {
+        "roll": "<10",
+        "min": -999,
+        "max": 9,
+        "adult": false,
+        "instant_death": true,
+        "effect": "The skull is punctured from the top, and the stabbing weapon enters the brain, penetrating into the parietal lobe. Cerebrospinal fluid spills forth from the open skull, and the foe dies instantly."
+      },
+      {
+        "roll": "10-20",
+        "min": 10,
+        "max": 20,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The skull is punctured from the back, and the stabbing weapon enters the brain through the occipital lobe."
+      },
+      {
+        "roll": ">20",
+        "min": 21,
+        "max": 999,
+        "adult": false,
+        "instant_death": true,
+        "effect": "The foe dies instantly. Roll 1d10. The stabbing weapon enters the skull from the (1-5) left or (6-10) right side of the head of the foe, penetrating their temporal lobe. The foe dies instantly."
+      }
+    ]
+  },
+  "stabbing_lower_arm": {
+    "attack_type": "stabbing",
+    "part": "lower_arm",
+    "source_page": 493,
+    "adult": false,
+    "rows": [
+      {
+        "roll": "<10",
+        "min": -999,
+        "max": 9,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The lower arm has been stabbed in the wrist. Unless bandaged, this wound will be fatal within 2d10 minutes due to loss of blood. Bodily Attractiveness - 2%."
+      },
+      {
+        "roll": "10-20",
+        "min": 10,
+        "max": 20,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The lower arm has been stabbed. Consult the Useless/Missing Body Parts table."
+      },
+      {
+        "roll": ">20",
+        "min": 21,
+        "max": 999,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The lower arm has been stabbed in the elbow. Consult the Useless/Missing Body Part table."
+      }
+    ]
+  },
+  "stabbing_lower_leg": {
+    "attack_type": "stabbing",
+    "part": "lower_leg",
+    "source_page": 491,
+    "adult": false,
+    "rows": [
+      {
+        "roll": "<8",
+        "min": -999,
+        "max": 7,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The calf muscle is stabbed. Bodily Attractiveness - 30%, Agility - 50%."
+      },
+      {
+        "roll": "8-13",
+        "min": 8,
+        "max": 13,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The calf muscle is stabbed and is removed with the stabbing weapon. Bodily Attractiveness - 30%, Agility - 50%."
+      },
+      {
+        "roll": "14-20",
+        "min": 14,
+        "max": 20,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The shin is stabbed. Consult the Useless/Missing Body Part table. Bodily Attractiveness - 30%, Agility - 50%."
+      },
+      {
+        "roll": "21-25",
+        "min": 21,
+        "max": 25,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The tibia is stabbed. Consult the Useless/Missing Body Part table."
+      },
+      {
+        "roll": ">25",
+        "min": 26,
+        "max": 999,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The calcaneal tendon is stabbed and severed. This is the thickest, strongest, and most exposed tendon. It used to connect the calf muscle to the heel bone. Consult the Useless/Missing Body Part table."
+      }
+    ]
+  },
+  "stabbing_lower_torso": {
+    "attack_type": "stabbing",
+    "part": "lower_torso",
+    "source_page": 492,
+    "adult": false,
+    "rows": [
+      {
+        "roll": "<10",
+        "min": -999,
+        "max": 9,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The bladder is stabbed; blood and urine spill forth. The foe will be unable to stand or move their torso for 1d10 days times the number of damage points taken. Bodily Attractiveness - 20%."
+      },
+      {
+        "roll": "10-20",
+        "min": 10,
+        "max": 20,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The kidney is stabbed; blood and urine spill forth. The foe will be unable to stand or move their torso for 1d10 days times the number of damage points taken. Bodily Attractiveness - 20%."
+      },
+      {
+        "roll": ">20",
+        "min": 21,
+        "max": 999,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The spinal cord is stabbed. There is a (1d100)% chance that the foe is paralyzed permanently below this Chapter 10: Combat point. Bodily Attractiveness - (1d10)%."
+      }
+    ]
+  },
+  "stabbing_upper_arm": {
+    "attack_type": "stabbing",
+    "part": "upper_arm",
+    "source_page": 493,
+    "adult": false,
+    "rows": [
+      {
+        "roll": "<10",
+        "min": -999,
+        "max": 9,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The upper arm has been stabbed. Consult the Useless/Missing Body Part table."
+      },
+      {
+        "roll": "10-20",
+        "min": 10,
+        "max": 20,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The upper arm has been stabbed in the humerus. The arm will be useless for 1d10 weeks. Strength - 60%, Bodily Attractiveness - 50%, Hand-Eye Coordination - 90%, and Agility - 30%."
+      },
+      {
+        "roll": ">20",
+        "min": 21,
+        "max": 999,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The upper arm has been stabbed at the shoulder. Consult the Useless/Missing Body Part table."
+      }
+    ]
+  },
+  "stabbing_upper_leg": {
+    "attack_type": "stabbing",
+    "part": "upper_leg",
+    "source_page": 492,
+    "adult": false,
+    "rows": [
+      {
+        "roll": "<10",
+        "min": -999,
+        "max": 9,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The patella, or kneebone, is stabbed. From now on, if the foe lives and walks, then this leg will have a tendency to bend backward. Bodily Attractiveness - 30%, Agility - 50%."
+      },
+      {
+        "roll": "10-20",
+        "min": 10,
+        "max": 20,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The hamstrings are stabbed, but not the femur. Consult the Useless/Missing Body Part table. Bodily Attractiveness - 30%, Agility - 50%."
+      },
+      {
+        "roll": ">20",
+        "min": 21,
+        "max": 999,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The femur is stabbed. Consult the Useless/Missing Body Part table."
+      }
+    ]
+  },
+  "stabbing_upper_torso": {
+    "attack_type": "stabbing",
+    "part": "upper_torso",
+    "source_page": 492,
+    "adult": false,
+    "rows": [
+      {
+        "roll": "<10",
+        "min": -999,
+        "max": 9,
+        "adult": true,
+        "instant_death": false,
+        "effect": "If the foe is female, then her breast has been stabbed. If pregnant, then milk squirts upon impact. Roll 1d10 to determine whether the (1-5) left or (6-10) right breast was hacked. Strength - 40% and Bodily Attractiveness - 50%. If the foe is male, then reroll."
+      },
+      {
+        "roll": "10-20",
+        "min": 10,
+        "max": 20,
+        "adult": false,
+        "instant_death": false,
+        "effect": "A lung is stabbed. Roll 1d10 to determine whether it was the foe's (1-5) left or (6-10) right. Divide the number of damage points by the potential BPP and multiply by 100. This is the percentile chance that the stabbed lung fills with blood and the foe dies in 1d10 minutes, drowning in their own blood. The foe will be unable to stand or move their torso for 1d10 weeks times the number of damage points taken. Bodily Attractiveness - 50%."
+      },
+      {
+        "roll": ">20",
+        "min": 21,
+        "max": 999,
+        "adult": false,
+        "instant_death": false,
+        "effect": "The heart is stabbed through the rib cage. The foe dies in 1d6 minutes. Bodily Attractiveness - 50%."
+      }
+    ]
+  }
+}
